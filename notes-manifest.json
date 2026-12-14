@@ -1,284 +1,4 @@
 {
-  "notes/Jyy266/README.md": {
-    "sha256": "8c1bda4c80da4cef67fdcaa9d8acdba2992795f04ef9575e708fe426a4207893",
-    "size": 3984,
-    "title": "人工智能应用 · 高春辉老师课程学习笔记",
-    "headings": [
-      "人工智能应用 · 高春辉老师课程学习笔记",
-      "在线访问",
-      "本次扩充内容",
-      "直接使用",
-      "已包含的功能"
-    ]
-  },
-  "notes/Jyy266/docs/课堂原始记录与待确认事项.md": {
-    "sha256": "ad2b6928fa241f848331521a3b15e8ab1afab30ed9e8f3c64183f1cf93134e7e",
-    "size": 1944,
-    "title": "课堂原始记录与待确认事项",
-    "headings": [
-      "课堂原始记录与待确认事项",
-      "已确认事实",
-      "课程信息",
-      "第一节课",
-      "第二节课"
-    ]
-  },
-  "notes/Jyy266/docs/课程学习路线与实践任务.md": {
-    "sha256": "28ec85faeb8ea1cfadc3a6f013645927c2149c9520e4a67d4ab2d0bfd640bf5a",
-    "size": 6980,
-    "title": "课程学习路线与实践任务",
-    "headings": [
-      "课程学习路线与实践任务",
-      "一、学习地图",
-      "二、第一章：AI 工具与任务选择",
-      "核心概念",
-      "工具选择方法"
-    ]
-  },
-  "notes/Jyy266/docs/资料整理与录题指南.md": {
-    "sha256": "043f10f0cfdb15d9d4f2b7b1334b6a77a85157d4354ff841c893f1c16e5f97b1",
-    "size": 3258,
-    "title": "课堂资料整理与录题指南",
-    "headings": [
-      "课堂资料整理与录题指南",
-      "零、内容原则",
-      "一、一章笔记该写什么",
-      "二、题目录入规范",
-      "单选题"
-    ]
-  },
-  "notes/Guoyy-2026/01-人工智能基础.md": {
-    "sha256": "dcd54ce5b0a87212cdfed6e4b62016e33355766a033b896470b490180f02f3da",
-    "size": 12287,
-    "title": "第 1 课：人工智能基础理论",
-    "headings": [
-      "第 1 课：人工智能基础理论",
-      "课程目标",
-      "1. 一张图看懂概念关系",
-      "2. 人工智能的发展脉络",
-      "3. 机器学习的核心流程"
-    ]
-  },
-  "notes/Guoyy-2026/02-DeepSeek-API.md": {
-    "sha256": "49141db87285c8f6294eb60b50cb3478a2865f7f87cdc26947b0ffcd2476481c",
-    "size": 11099,
-    "title": "第 2 课（上）：DeepSeek API 与模型连接",
-    "headings": [
-      "第 2 课（上）：DeepSeek API 与模型连接",
-      "课程目标",
-      "1. 本课工具与入口",
-      "2. 先纠正概念",
-      "API Key 不是“ChatGPT 登录密码”"
-    ]
-  },
-  "notes/Guoyy-2026/03-GitHub-网页协作.md": {
-    "sha256": "d972e1af2d22b8df6d305b8751f286fc4100cd7a144bfeedefa111b69a78d5c8",
-    "size": 9777,
-    "title": "第 2 课（下）：GitHub 网站与网页协作",
-    "headings": [
-      "第 2 课（下）：GitHub 网站与网页协作",
-      "课程目标",
-      "1. 本课工具与网站",
-      "2. Git 与 GitHub 的区别",
-      "3. 核心概念对照"
-    ]
-  },
-  "notes/Guoyy-2026/04-Skills与Agent.md": {
-    "sha256": "8503fc911805616e7369d30f54fdba7c83d318d225c26bfd2f509897b452f94d",
-    "size": 13050,
-    "title": "第 3 课：Skills 引入与常用 Skill 整理",
-    "headings": [
-      "第 3 课：Skills 引入与常用 Skill 整理",
-      "课程目标",
-      "1. Skill 是什么",
-      "2. Agent 为什么能调用 Skill",
-      "2.1 自动匹配与显式调用"
-    ]
-  },
-  "notes/Guoyy-2026/05-复习速查.md": {
-    "sha256": "72d3689ab15c4032ebc3f030ceed46265fef580d0e7d0989e40842fe2ce75bdf",
-    "size": 6850,
-    "title": "复习速查：三次课程知识串联",
-    "headings": [
-      "复习速查：三次课程知识串联",
-      "1. 10 分钟总复习",
-      "一分钟知识链",
-      "四个技术模块各用一句话说明",
-      "2. 核心术语卡"
-    ]
-  },
-  "notes/Guoyy-2026/README.md": {
-    "sha256": "e9103e9bf5a387ebc16cc78184665b20c18e7a9f59381072b78b0f7de8cc7f21",
-    "size": 6028,
-    "title": "人工智能课程学习笔记",
-    "headings": [
-      "人工智能课程学习笔记",
-      "学习地图",
-      "文件导航",
-      "网页版说明",
-      "课程安排"
-    ]
-  },
-  "notes/Guoyy-2026/学习进度清单.md": {
-    "sha256": "e7a04afab134f5da97a6125e7eb279bde1ee4f0b782226ce4ade871e5a2dfaef",
-    "size": 2981,
-    "title": "学习进度清单",
-    "headings": [
-      "学习进度清单",
-      "第 1 课｜基础理论（11 月 16 日）",
-      "第 2 课（上）｜DeepSeek API（11 月 30 日）",
-      "第 2 课（下）｜GitHub（11 月 30 日）",
-      "第 3 课｜Skills 与 Agent（12 月 7 日）"
-    ]
-  },
-  "notes/Guoyy-2026/assets/marked-LICENSE.txt": {
-    "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c",
-    "size": 2942,
-    "title": "License information",
-    "headings": [
-      "License information",
-      "Contribution License Agreement",
-      "Marked",
-      "Markdown"
-    ]
-  },
-  "notes/Guoyy-2026/examples/requirements.txt": {
-    "sha256": "9758cc439de7a371da04bdc384c7a438a31367f6c85f8f5b4df8eeb28ef879ef",
-    "size": 41,
-    "title": "",
-    "headings": []
-  },
-  "notes/chongying30/README.md": {
-    "sha256": "c0f41e06bcce694d0e39c2ee6c72d91792d6ee8d1d877c0696e0c04606efec39",
-    "size": 1984,
-    "title": "《人工智能应用》学习笔记",
-    "headings": [
-      "《人工智能应用》学习笔记",
-      "内容结构",
-      "技术实现",
-      "本地预览",
-      "打开 http://localhost:8000"
-    ]
-  },
-  "notes/Zengjia12/README.md": {
-    "sha256": "05986f990a1807190577fd6208ed973809c13403fc103a8f9420769d347ff686",
-    "size": 2155,
-    "title": "AI 应用学习笔记",
-    "headings": [
-      "AI 应用学习笔记",
-      "内容",
-      "实现",
-      "本地看",
-      "或"
-    ]
-  },
-  "notes/Zengjia12/content/00-roadmap.md": {
-    "sha256": "cb857c6747bd3c5927550756b472a46a077d813f5e50767d8da942750ae0789d",
-    "size": 1530,
-    "title": "开始之前",
-    "headings": [
-      "开始之前",
-      "顺序",
-      "开始之前得有",
-      "目录别用中文"
-    ]
-  },
-  "notes/Zengjia12/content/01-env.md": {
-    "sha256": "066accfd490e2189272c12a2e754c356ddcfaf70f3a601bfe5bd98a4dbaa47ce",
-    "size": 2891,
-    "title": "环境准备",
-    "headings": [
-      "环境准备",
-      "Node.js",
-      "Git",
-      "VS Code",
-      "终端"
-    ]
-  },
-  "notes/Zengjia12/content/02-deepseek-codex.md": {
-    "sha256": "2878e56a557094ea61174321446939aeabe4aebe8ce068eb461e57b49444c4a8",
-    "size": 6553,
-    "title": "把 DeepSeek 配进 Codex",
-    "headings": [
-      "把 DeepSeek 配进 Codex",
-      "先拿 API Key",
-      "装 Codex",
-      "方式一：一键脚本",
-      "方式二：手动改"
-    ]
-  },
-  "notes/Zengjia12/content/03-create-project.md": {
-    "sha256": "1f686ef840acdf9b028129da7ed78b31c5d485bcd10cccbad23c59b707637fba",
-    "size": 4383,
-    "title": "建一个项目",
-    "headings": [
-      "建一个项目",
-      "建文件夹",
-      "目录长什么样",
-      "三个文件",
-      "路径要写相对路径"
-    ]
-  },
-  "notes/Zengjia12/content/04-ai-pairing.md": {
-    "sha256": "f372fd7e7597801abc549a446ca2568722a6d1978017c03fa8a0dc3d9e000048",
-    "size": 3508,
-    "title": "让 AI 帮你改代码",
-    "headings": [
-      "让 AI 帮你改代码",
-      "把话说完整",
-      "告诉它读哪些文件",
-      "每次只改一件事",
-      "能跑就提交"
-    ]
-  },
-  "notes/Zengjia12/content/05-deploy-github.md": {
-    "sha256": "4019bc00d4dbe4729dd0954cf16fa0cea518f70103b04b3da92406db0537f7b4",
-    "size": 6226,
-    "title": "把项目推到 GitHub",
-    "headings": [
-      "把项目推到 GitHub",
-      "先建仓库",
-      "关联并推送",
-      "密码不行了，要用 Token",
-      "Windows"
-    ]
-  },
-  "notes/Zengjia12/content/06-git-cheatsheet.md": {
-    "sha256": "801f9baab5cc04ad9566519dece7622c1efe60e94f2d23e48b5d4e8174224c80",
-    "size": 4507,
-    "title": "Git 常用命令",
-    "headings": [
-      "Git 常用命令",
-      "每天都用的",
-      "提交前发现改错了",
-      "看看改了什么",
-      "分支"
-    ]
-  },
-  "notes/Zengjia12/content/07-faq.md": {
-    "sha256": "35b61cf7d0faa327676f8909cfeb4451b1b45bb2acd1fa43f9bb360fddb23b5e",
-    "size": 4313,
-    "title": "一些零散问题",
-    "headings": [
-      "一些零散问题",
-      "Key 相关",
-      "Codex 相关",
-      "部署相关",
-      "术语"
-    ]
-  },
-  "notes/yusup-HIT/README.md": {
-    "sha256": "cce526c310f799c62951ab0cfa06bf92bd79d654021db18b00d96d9ca9941616",
-    "size": 1342,
-    "title": "课堂便签 · 课间拾光",
-    "headings": [
-      "课堂便签 · 课间拾光",
-      "功能",
-      "数据说明",
-      "本地运行",
-      "发布"
-    ]
-  },
   "notes/fufu162/README.md": {
     "sha256": "f66133edadfdf000631a5ee763b8aa79e25208185521d7cbd385179ecb82208f",
     "size": 5448,
@@ -289,397 +9,6 @@
       "用 Deep Research 做深度调研",
       "二、怎么留住知识？",
       "用 RAG 和 Obsidian 把资料变成资产"
-    ]
-  },
-  "notes/Yuua123/CONTENT_GUIDE.md": {
-    "sha256": "48a1243b9bbdfb732a3e59f8c0368920dcc8d8b287e8dee098eaae90c1bb5d99",
-    "size": 2040,
-    "title": "内容与写作规范",
-    "headings": [
-      "内容与写作规范",
-      "基本原则",
-      "文件命名",
-      "学习状态",
-      "Front Matter"
-    ]
-  },
-  "notes/Yuua123/README.md": {
-    "sha256": "c7545de324f013d745eef350814235763937557da2e94b11c025d787d76f765c",
-    "size": 3189,
-    "title": "AI 应用课程学习笔记",
-    "headings": [
-      "AI 应用课程学习笔记",
-      "在线浏览",
-      "内容入口",
-      "目录结构",
-      "本地预览"
-    ]
-  },
-  "notes/Yuua123/ROADMAP.md": {
-    "sha256": "338449ee4637f89271520c67230029579fb82fd20fe1e06c50157df309004ddd",
-    "size": 886,
-    "title": "学习路线",
-    "headings": [
-      "学习路线",
-      "总体规划",
-      "学习状态说明"
-    ]
-  },
-  "notes/Yuua123/requirements-docs.txt": {
-    "sha256": "d5965d006a0ae2b3a90bb883c1533d7ac10a35c17187105ce576e2c6840f8a44",
-    "size": 76,
-    "title": "",
-    "headings": []
-  },
-  "notes/Yuua123/docs/index.md": {
-    "sha256": "7f0d7fdcef5820b16967bebd117bfcb714f33ca6c81bb914013386f8f383f2a3",
-    "size": 781,
-    "title": "AI 应用课程学习笔记",
-    "headings": [
-      "AI 应用课程学习笔记",
-      "从这里开始",
-      "使用方式"
-    ]
-  },
-  "notes/Yuua123/docs/roadmap.md": {
-    "sha256": "98fcad8ea1d83f339124c1a0669761ce5960fbd461e7194bc79510e40a52e3f2",
-    "size": 927,
-    "title": "学习路线",
-    "headings": [
-      "学习路线",
-      "学习进度",
-      "状态说明",
-      "规划建议"
-    ]
-  },
-  "notes/Yuua123/docs/labs/index.md": {
-    "sha256": "f9b29d25fb38265bc70289ef7a1c6b00dbeb6a04d0ec949207fdafbc66d556ac",
-    "size": 521,
-    "title": "代码实验",
-    "headings": [
-      "代码实验",
-      "当前状态",
-      "添加实验"
-    ]
-  },
-  "notes/Yuua123/docs/notes/index.md": {
-    "sha256": "1a6282dc61c1041d2328176a23e0a360933603f25630de87accd5cc51bd02cf9",
-    "size": 499,
-    "title": "课程笔记",
-    "headings": [
-      "课程笔记",
-      "当前状态",
-      "添加笔记"
-    ]
-  },
-  "notes/Yuua123/docs/projects/index.md": {
-    "sha256": "8d1d05b2436e3191af22198d87b7c9aaa1e1f5a3bae7bc1b71ab78455bfb4d17",
-    "size": 498,
-    "title": "项目记录",
-    "headings": [
-      "项目记录",
-      "当前状态",
-      "添加项目"
-    ]
-  },
-  "notes/Yuua123/docs/resources/index.md": {
-    "sha256": "297c89fafc1ef5aaae3484ba918e123188834c0646db4369b5dba53d474a3a61",
-    "size": 452,
-    "title": "参考资料",
-    "headings": [
-      "参考资料",
-      "当前状态",
-      "记录规范"
-    ]
-  },
-  "notes/Yuua123/templates/lab-note.md": {
-    "sha256": "b72575a42df59c1e3f9dbbe35f5b507ddf43579eb56d39227a24cde6d8f68ddf",
-    "size": 833,
-    "title": "TODO",
-    "headings": [
-      "TODO",
-      "实验目标",
-      "环境要求",
-      "前置条件",
-      "实现步骤"
-    ]
-  },
-  "notes/Yuua123/templates/lecture-note.md": {
-    "sha256": "bcfc530c23909ae9d1b5a03cd8b447f000601bbb5b83775fbe257f313591af13",
-    "size": 954,
-    "title": "TODO",
-    "headings": [
-      "TODO",
-      "一句话总结",
-      "学习目标",
-      "核心概念",
-      "概念一"
-    ]
-  },
-  "notes/Yuua123/templates/paper-note.md": {
-    "sha256": "34a011acd3986415e7b7f7eb3067dcb7841a86bc21c23f2be903cb4f11ef3ecd",
-    "size": 722,
-    "title": "TODO",
-    "headings": [
-      "TODO",
-      "论文信息",
-      "研究问题",
-      "核心方法",
-      "关键实验"
-    ]
-  },
-  "notes/Yuua123/templates/project-note.md": {
-    "sha256": "a034d264a9bd0bb2fe2f5eb82ffce5ca699d22237c667f4a45bbf1799a89afb2",
-    "size": 902,
-    "title": "TODO",
-    "headings": [
-      "TODO",
-      "项目背景",
-      "用户需求",
-      "技术方案",
-      "数据与隐私"
-    ]
-  },
-  "notes/Yuua123/templates/weekly-review.md": {
-    "sha256": "26ddb36f9653bf96038809f066b7c70110d5565ff5b25ef1f53d3cc81a73d29c",
-    "size": 404,
-    "title": "本周学习复盘",
-    "headings": [
-      "本周学习复盘",
-      "本周完成内容",
-      "关键收获",
-      "遇到的问题",
-      "尚未理解的概念"
-    ]
-  },
-  "notes/CXT-ui/README.md": {
-    "sha256": "98a738188aacd114b2c61801f659b7a4c6c9d914d6ecb3a5675978c3164ebaca",
-    "size": 846,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "在线阅读",
-      "本地文件",
-      "更新方式"
-    ]
-  },
-  "notes/CXT-ui/index.md": {
-    "sha256": "499590435ba918e465fe3c3ad15f871a969962566c35f9266d58a783b80ce827",
-    "size": 36862,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "使用说明",
-      "目录",
-      "一、四次课程学习地图",
-      "二、第一次课：常见 AI 工具的使用与功能"
-    ]
-  },
-  "notes/CXT-ui/人工智能应用课程学习笔记.md": {
-    "sha256": "b887daddfd0db11283faa8c018888acfe4718090ff68467a3ee215c17975700e",
-    "size": 36674,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "使用说明",
-      "目录",
-      "一、四次课程学习地图",
-      "二、第一次课：常见 AI 工具的使用与功能"
-    ]
-  },
-  "notes/eeaecae/README.md": {
-    "sha256": "d1d5b8929bfad9415ded91345112951f439fee448d03f8d35584697f0953d034",
-    "size": 7002,
-    "title": "学习笔记 · Notes",
-    "headings": [
-      "学习笔记 · Notes",
-      "一、站点里有什么",
-      "二、目录结构",
-      "三、本地预览",
-      "打开 http://localhost:8000"
-    ]
-  },
-  "notes/eeaecae/notes/note-method.md": {
-    "sha256": "13102ab7696dfd44be6e493b16828e9ffacb1a399b26574f027965d4b321bb6c",
-    "size": 2383,
-    "title": "第一层：输入——只负责不漏",
-    "headings": [
-      "第一层：输入——只负责不漏",
-      "第二层：重构——建立自己的因果关系",
-      "第三层：输出——接受检验",
-      "自检的三个问题",
-      "一点补充"
-    ]
-  },
-  "notes/eeaecae/notes/pages-deploy.md": {
-    "sha256": "cd92779a2563f01f0452be02cde129b66ffef1cedb8f65c6ed82d750fdfb89c5",
-    "size": 2632,
-    "title": "一、六步流程",
-    "headings": [
-      "一、六步流程",
-      "二、两个容易忽略的细节",
-      "三、404 时的排查顺序",
-      "四、更新与回滚",
-      "五、一点体会"
-    ]
-  },
-  "notes/eeaecae/notes/skill-deploy.md": {
-    "sha256": "f09a31520ac7e9a7d0b3f78fe760652de1eb428a10a5c21aee77412016a0a8a4",
-    "size": 6243,
-    "title": "一、认知先对齐：Skill 不是“训练”，而是一个文件夹",
-    "headings": [
-      "一、认知先对齐：Skill 不是“训练”，而是一个文件夹",
-      "二、装在哪里：用户级还是项目级",
-      "三、四条部署路径",
-      "四、装完之后必须做的三件事",
-      "五、踩过的五个坑"
-    ]
-  },
-  "notes/pidandoubleso/README.md": {
-    "sha256": "93a354bc7656bafe22184960d6eb8491c47d12e6638df355d06585f7dc9f921d",
-    "size": 1127,
-    "title": "AI 应用开发学习笔记",
-    "headings": [
-      "AI 应用开发学习笔记",
-      "网页内容",
-      "本地预览",
-      "GitHub Pages 发布",
-      "安全说明"
-    ]
-  },
-  "notes/pidandoubleso/学习笔记.md": {
-    "sha256": "38f9d56116235ec74b3eef84c4fb46c6070b70baaf5eb16513f698ce6f08aa38",
-    "size": 6473,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "一、这节课要完成什么",
-      "二、创建 DeepSeek API",
-      "操作思路",
-      "密钥安全"
-    ]
-  },
-  "notes/1w1016/00-学习总览.md": {
-    "sha256": "cbeba311d5c160c93af527defe922571be8d00e95297d99d8411d3f1e0b054ae",
-    "size": 6106,
-    "title": "从“会点按钮”到“能解释、能复用”",
-    "headings": [
-      "从“会点按钮”到“能解释、能复用”",
-      "三次课，其实在回答三个问题",
-      "我的知识地图",
-      "1. 接口层：让模型进入应用",
-      "2. 工程层：把代码变成别人能打开的作品"
-    ]
-  },
-  "notes/1w1016/01-GitHub使用教学.md": {
-    "sha256": "67d287dd6cea1ac0dfdee287883c2217d98b843c225f5e8f4ec1a59d0471d97e",
-    "size": 16580,
-    "title": "第 2 讲：GitHub 与 Pages 发布",
-    "headings": [
-      "第 2 讲：GitHub 与 Pages 发布",
-      "1. 先分清 Git 和 GitHub",
-      "仓库、提交和分支",
-      "2. 第一次使用前的配置",
-      "3. 创建并管理本地仓库"
-    ]
-  },
-  "notes/1w1016/02-API-Key与安全调用.md": {
-    "sha256": "09ce18d22d4e74eda457475f9f256bcfe2369735cd7a526ece222520a8a7e45c",
-    "size": 9984,
-    "title": "第 1 讲：API Key 与 AI 应用接入",
-    "headings": [
-      "第 1 讲：API Key 与 AI 应用接入",
-      "1. API Key 到底是什么",
-      "2. 从输入到结果：一次调用发生了什么",
-      "为什么不把 Key 放前端",
-      "3. 创建 Key 时应该怎么做"
-    ]
-  },
-  "notes/1w1016/03-Skills与任务编排.md": {
-    "sha256": "68d3bb98f8d6b4f3f296050c999a44d7744849b8b2063ce14f3e62fe93a98b3e",
-    "size": 10567,
-    "title": "第 3 讲：Skills——把经验封装成流程",
-    "headings": [
-      "第 3 讲：Skills——把经验封装成流程",
-      "1. 为什么需要 Skill",
-      "2. Skill、Prompt、Tool 有什么区别",
-      "3. 一个 Skill 的基本结构",
-      "元数据：决定什么时候使用"
-    ]
-  },
-  "notes/1w1016/04-项目复盘.md": {
-    "sha256": "1a793533d461cc776387e8047a64d25e4f821465271fa1f7d8d884a758efad3a",
-    "size": 8357,
-    "title": "实践档案：两个项目，两种问题",
-    "headings": [
-      "实践档案：两个项目，两种问题",
-      "项目一：G.E.M. 声音宇宙",
-      "项目定位",
-      "主要功能",
-      "我遇到的设计问题"
-    ]
-  },
-  "notes/1w1016/README.md": {
-    "sha256": "8ce59f9dc30817bcb9739a071cd7422858a69356dd76e9ef851dc511e3b47069",
-    "size": 1521,
-    "title": "AI 应用学习档案",
-    "headings": [
-      "AI 应用学习档案",
-      "在线访问",
-      "当前内容",
-      "功能",
-      "本地预览"
-    ]
-  },
-  "notes/1w1016/课程笔记目录.md": {
-    "sha256": "5ccb664baffe82a5dfa04bec127ae6dd25a833704caa57da28e8129034624755",
-    "size": 1042,
-    "title": "人工智能课程笔记",
-    "headings": [
-      "人工智能课程笔记",
-      "目录",
-      "项目入口",
-      "笔记约定"
-    ]
-  },
-  "notes/1w1016/vendor/NOTICE.md": {
-    "sha256": "b89a34fdae9278571447575fa22fe0e05398879d64ca98e89f546ac7b761df7e",
-    "size": 527,
-    "title": "Vendored browser dependencies",
-    "headings": [
-      "Vendored browser dependencies",
-      "Marked",
-      "DOMPurify"
-    ]
-  },
-  "notes/zyk123456-NB/README.md": {
-    "sha256": "ac935f7d80976cb93b53c2aa33646b1edb251f8d4ffd71c18337326887fad732",
-    "size": 16,
-    "title": "my-github-site",
-    "headings": [
-      "my-github-site"
-    ]
-  },
-  "notes/Zhao-vi/AI课程学习笔记.md": {
-    "sha256": "db3ebaa39371188f71474e588f190e2bc059a4d2daaf702aead53757d5d68703",
-    "size": 16556,
-    "title": "人工智能课程学习笔记",
-    "headings": [
-      "人工智能课程学习笔记",
-      "0. 课程信息",
-      "1. 使用说明",
-      "每节课怎样记录",
-      "维护规则"
-    ]
-  },
-  "notes/Zhao-vi/README.md": {
-    "sha256": "fa2de5978be3e03f82eaa8da217d0810dc582b5848c7561089efcf20ea641c33",
-    "size": 778,
-    "title": "人工智能课程学习笔记",
-    "headings": [
-      "人工智能课程学习笔记",
-      "本地预览",
-      "更新笔记"
     ]
   },
   "notes/shenyushan558/README.md": {
@@ -826,6 +155,903 @@
       "一、学习目标"
     ]
   },
+  "notes/zhouqihuan0610/README.md": {
+    "sha256": "da94ac41d218bd5448e8dd809be5070d7c5badb94e64f686a07e3691a5643ac0",
+    "size": 1014,
+    "title": "AI 应用实践：Codex 两课教程",
+    "headings": [
+      "AI 应用实践：Codex 两课教程",
+      "文件说明",
+      "本地预览",
+      "发布到 GitHub Pages"
+    ]
+  },
+  "notes/zhouqihuan0610/notes/codex-practical-course.md": {
+    "sha256": "6586f3ada8a95dc9e5fad6150eb1d2e4ba9d24d954e8f59880986155478e54ff",
+    "size": 6846,
+    "title": "AI 应用实践：Codex 两课教程",
+    "headings": [
+      "AI 应用实践：Codex 两课教程",
+      "目录",
+      "实践课一：把 DeepSeek API 接入 Codex",
+      "第 1 步：准备电脑和 Codex",
+      "第 2 步：创建 DeepSeek API Key"
+    ]
+  },
+  "notes/283030058/README.md": {
+    "sha256": "363c01faeccddca2e3787caa932a583a4ea9689eec93bed8e4d9977b3bbe01e0",
+    "size": 1681,
+    "title": "applicableai.notes",
+    "headings": [
+      "applicableai.notes",
+      "在线访问",
+      "本地预览",
+      "GitHub Pages",
+      "自定义域名"
+    ]
+  },
+  "notes/hz-67/README.md": {
+    "sha256": "20c2fcf142b4e6bc4160c8ca25a4a858f0be92ad7f2d45d198b990daea400727",
+    "size": 361,
+    "title": "人工智能的应用：API 申请与安全实践笔记",
+    "headings": [
+      "人工智能的应用：API 申请与安全实践笔记",
+      "在线访问"
+    ]
+  },
+  "notes/hz-67/bj.md": {
+    "sha256": "9568054c0df30ddfbafc85c4bcd32168837a651a83f0d9d057a1a7218cd957cf",
+    "size": 143,
+    "title": "注册与 API Key 配置笔记",
+    "headings": [
+      "注册与 API Key 配置笔记",
+      "第一步：注册并登录",
+      "第二步：创建 API Key",
+      "第三步：复制并保存（最关键）"
+    ]
+  },
+  "notes/hz-67/bjj.md": {
+    "sha256": "2c8a2ffb25f28890ae04a2982514c3310dcc9b1d16923ba5186c1fa12ea9634f",
+    "size": 3156,
+    "title": "人工智能的应用：API 申请与安全实践笔记",
+    "headings": [
+      "人工智能的应用：API 申请与安全实践笔记",
+      "一、人工智能的典型应用场景",
+      "二、API 申请流程",
+      ".env 文件（不要提交到 Git）"
+    ]
+  },
+  "notes/Guoyy-2026/01-人工智能基础.md": {
+    "sha256": "dcd54ce5b0a87212cdfed6e4b62016e33355766a033b896470b490180f02f3da",
+    "size": 12287,
+    "title": "第 1 课：人工智能基础理论",
+    "headings": [
+      "第 1 课：人工智能基础理论",
+      "课程目标",
+      "1. 一张图看懂概念关系",
+      "2. 人工智能的发展脉络",
+      "3. 机器学习的核心流程"
+    ]
+  },
+  "notes/Guoyy-2026/02-DeepSeek-API.md": {
+    "sha256": "49141db87285c8f6294eb60b50cb3478a2865f7f87cdc26947b0ffcd2476481c",
+    "size": 11099,
+    "title": "第 2 课（上）：DeepSeek API 与模型连接",
+    "headings": [
+      "第 2 课（上）：DeepSeek API 与模型连接",
+      "课程目标",
+      "1. 本课工具与入口",
+      "2. 先纠正概念",
+      "API Key 不是“ChatGPT 登录密码”"
+    ]
+  },
+  "notes/Guoyy-2026/03-GitHub-网页协作.md": {
+    "sha256": "d972e1af2d22b8df6d305b8751f286fc4100cd7a144bfeedefa111b69a78d5c8",
+    "size": 9777,
+    "title": "第 2 课（下）：GitHub 网站与网页协作",
+    "headings": [
+      "第 2 课（下）：GitHub 网站与网页协作",
+      "课程目标",
+      "1. 本课工具与网站",
+      "2. Git 与 GitHub 的区别",
+      "3. 核心概念对照"
+    ]
+  },
+  "notes/Guoyy-2026/04-Skills与Agent.md": {
+    "sha256": "8503fc911805616e7369d30f54fdba7c83d318d225c26bfd2f509897b452f94d",
+    "size": 13050,
+    "title": "第 3 课：Skills 引入与常用 Skill 整理",
+    "headings": [
+      "第 3 课：Skills 引入与常用 Skill 整理",
+      "课程目标",
+      "1. Skill 是什么",
+      "2. Agent 为什么能调用 Skill",
+      "2.1 自动匹配与显式调用"
+    ]
+  },
+  "notes/Guoyy-2026/05-复习速查.md": {
+    "sha256": "72d3689ab15c4032ebc3f030ceed46265fef580d0e7d0989e40842fe2ce75bdf",
+    "size": 6850,
+    "title": "复习速查：三次课程知识串联",
+    "headings": [
+      "复习速查：三次课程知识串联",
+      "1. 10 分钟总复习",
+      "一分钟知识链",
+      "四个技术模块各用一句话说明",
+      "2. 核心术语卡"
+    ]
+  },
+  "notes/Guoyy-2026/README.md": {
+    "sha256": "e9103e9bf5a387ebc16cc78184665b20c18e7a9f59381072b78b0f7de8cc7f21",
+    "size": 6028,
+    "title": "人工智能课程学习笔记",
+    "headings": [
+      "人工智能课程学习笔记",
+      "学习地图",
+      "文件导航",
+      "网页版说明",
+      "课程安排"
+    ]
+  },
+  "notes/Guoyy-2026/学习进度清单.md": {
+    "sha256": "e7a04afab134f5da97a6125e7eb279bde1ee4f0b782226ce4ade871e5a2dfaef",
+    "size": 2981,
+    "title": "学习进度清单",
+    "headings": [
+      "学习进度清单",
+      "第 1 课｜基础理论（11 月 16 日）",
+      "第 2 课（上）｜DeepSeek API（11 月 30 日）",
+      "第 2 课（下）｜GitHub（11 月 30 日）",
+      "第 3 课｜Skills 与 Agent（12 月 7 日）"
+    ]
+  },
+  "notes/Guoyy-2026/assets/marked-LICENSE.txt": {
+    "sha256": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c",
+    "size": 2942,
+    "title": "License information",
+    "headings": [
+      "License information",
+      "Contribution License Agreement",
+      "Marked",
+      "Markdown"
+    ]
+  },
+  "notes/Guoyy-2026/examples/requirements.txt": {
+    "sha256": "9758cc439de7a371da04bdc384c7a438a31367f6c85f8f5b4df8eeb28ef879ef",
+    "size": 41,
+    "title": "",
+    "headings": []
+  },
+  "notes/awww1233/LINKS.md": {
+    "sha256": "4339b579d2f0704e427e13d25e0401f7d658898c44399bf518bca3af8e25cbba",
+    "size": 980,
+    "title": "外部项目链接存档",
+    "headings": [
+      "外部项目链接存档",
+      "微藻培养与土壤阻酸研究网站",
+      "潮汐一隅 3D 海上田园游戏",
+      "使用方式"
+    ]
+  },
+  "notes/awww1233/README.md": {
+    "sha256": "6c692bfd64c37084dfaab1a4e5a4fba64a7f8f509e3e5e4bdf7406b8963d322d",
+    "size": 3052,
+    "title": "从课堂到项目：人工智能应用学习笔记",
+    "headings": [
+      "从课堂到项目：人工智能应用学习笔记",
+      "在线访问",
+      "仓库内容",
+      "学习主题",
+      "课程作业"
+    ]
+  },
+  "notes/awww1233/notes/ai-application-course-notes.md": {
+    "sha256": "21fa36622a17f9384cd8f1069a9b8303e8ff6a22b0824958395d49f6ca74a79b",
+    "size": 13961,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "一、课程学习目标",
+      "二、人工智能、机器学习、深度学习与生成式 AI",
+      "2.1 概念层级",
+      "2.2 常见任务类型"
+    ]
+  },
+  "notes/awww1233/assignments/ai-application-course-assignment.md": {
+    "sha256": "e47f1f1077492da28574a84941bbe0c00a0cf168dd53c88dc3684297e1259312",
+    "size": 8471,
+    "title": "从课堂到项目：人工智能应用学习总结与研究实践",
+    "headings": [
+      "从课堂到项目：人工智能应用学习总结与研究实践",
+      "摘要",
+      "一、课程学习框架",
+      "1.1 从概念到任务",
+      "1.2 模型边界与评价"
+    ]
+  },
+  "notes/chengfangli020615/README.md": {
+    "sha256": "15ef69a539d5cf5f02875f7228eab920935620cf7176389adeaec101e9ab7a55",
+    "size": 1523,
+    "title": "AI 时代的知识获取与管理",
+    "headings": [
+      "AI 时代的知识获取与管理",
+      "本地查看",
+      "发布给同学",
+      "安全提醒",
+      "官方资料"
+    ]
+  },
+  "notes/pidandoubleso/README.md": {
+    "sha256": "93a354bc7656bafe22184960d6eb8491c47d12e6638df355d06585f7dc9f921d",
+    "size": 1127,
+    "title": "AI 应用开发学习笔记",
+    "headings": [
+      "AI 应用开发学习笔记",
+      "网页内容",
+      "本地预览",
+      "GitHub Pages 发布",
+      "安全说明"
+    ]
+  },
+  "notes/pidandoubleso/学习笔记.md": {
+    "sha256": "38f9d56116235ec74b3eef84c4fb46c6070b70baaf5eb16513f698ce6f08aa38",
+    "size": 6473,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "一、这节课要完成什么",
+      "二、创建 DeepSeek API",
+      "操作思路",
+      "密钥安全"
+    ]
+  },
+  "notes/RUI2004RGB/README.md": {
+    "sha256": "a375555ac788ae773bdb732b80eac20b89201da6e098dc4910a7f3be01c05fa2",
+    "size": 2853,
+    "title": "AI 课堂手记",
+    "headings": [
+      "AI 课堂手记",
+      "功能",
+      "使用方式",
+      "课程作业提交准备",
+      "生成提交包"
+    ]
+  },
+  "notes/yusup-HIT/README.md": {
+    "sha256": "cce526c310f799c62951ab0cfa06bf92bd79d654021db18b00d96d9ca9941616",
+    "size": 1342,
+    "title": "课堂便签 · 课间拾光",
+    "headings": [
+      "课堂便签 · 课间拾光",
+      "功能",
+      "数据说明",
+      "本地运行",
+      "发布"
+    ]
+  },
+  "notes/wzHan489/README.md": {
+    "sha256": "a491920360e66b569f4ef06a8578f9a54ad64f1476d8a21b9b4c54fa9ac829c2",
+    "size": 941,
+    "title": "开放课程笔记",
+    "headings": [
+      "开放课程笔记",
+      "本地查看",
+      "功能",
+      "自定义内容"
+    ]
+  },
+  "notes/eeaecae/README.md": {
+    "sha256": "d1d5b8929bfad9415ded91345112951f439fee448d03f8d35584697f0953d034",
+    "size": 7002,
+    "title": "学习笔记 · Notes",
+    "headings": [
+      "学习笔记 · Notes",
+      "一、站点里有什么",
+      "二、目录结构",
+      "三、本地预览",
+      "打开 http://localhost:8000"
+    ]
+  },
+  "notes/eeaecae/notes/note-method.md": {
+    "sha256": "13102ab7696dfd44be6e493b16828e9ffacb1a399b26574f027965d4b321bb6c",
+    "size": 2383,
+    "title": "第一层：输入——只负责不漏",
+    "headings": [
+      "第一层：输入——只负责不漏",
+      "第二层：重构——建立自己的因果关系",
+      "第三层：输出——接受检验",
+      "自检的三个问题",
+      "一点补充"
+    ]
+  },
+  "notes/eeaecae/notes/pages-deploy.md": {
+    "sha256": "cd92779a2563f01f0452be02cde129b66ffef1cedb8f65c6ed82d750fdfb89c5",
+    "size": 2632,
+    "title": "一、六步流程",
+    "headings": [
+      "一、六步流程",
+      "二、两个容易忽略的细节",
+      "三、404 时的排查顺序",
+      "四、更新与回滚",
+      "五、一点体会"
+    ]
+  },
+  "notes/eeaecae/notes/skill-deploy.md": {
+    "sha256": "f09a31520ac7e9a7d0b3f78fe760652de1eb428a10a5c21aee77412016a0a8a4",
+    "size": 6243,
+    "title": "一、认知先对齐：Skill 不是“训练”，而是一个文件夹",
+    "headings": [
+      "一、认知先对齐：Skill 不是“训练”，而是一个文件夹",
+      "二、装在哪里：用户级还是项目级",
+      "三、四条部署路径",
+      "四、装完之后必须做的三件事",
+      "五、踩过的五个坑"
+    ]
+  },
+  "notes/heizhu-1/README.md": {
+    "sha256": "af88b258aed50e16d2120389bc0c312686a7d7108b0b8cb9dc8f9ff6d135acc2",
+    "size": 1026,
+    "title": "AI 应用课程笔记网站",
+    "headings": [
+      "AI 应用课程笔记网站"
+    ]
+  },
+  "notes/CXT-ui/README.md": {
+    "sha256": "98a738188aacd114b2c61801f659b7a4c6c9d914d6ecb3a5675978c3164ebaca",
+    "size": 846,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "在线阅读",
+      "本地文件",
+      "更新方式"
+    ]
+  },
+  "notes/CXT-ui/index.md": {
+    "sha256": "499590435ba918e465fe3c3ad15f871a969962566c35f9266d58a783b80ce827",
+    "size": 36862,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "使用说明",
+      "目录",
+      "一、四次课程学习地图",
+      "二、第一次课：常见 AI 工具的使用与功能"
+    ]
+  },
+  "notes/CXT-ui/人工智能应用课程学习笔记.md": {
+    "sha256": "b887daddfd0db11283faa8c018888acfe4718090ff68467a3ee215c17975700e",
+    "size": 36674,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "使用说明",
+      "目录",
+      "一、四次课程学习地图",
+      "二、第一次课：常见 AI 工具的使用与功能"
+    ]
+  },
+  "notes/Zengjia12/README.md": {
+    "sha256": "05986f990a1807190577fd6208ed973809c13403fc103a8f9420769d347ff686",
+    "size": 2155,
+    "title": "AI 应用学习笔记",
+    "headings": [
+      "AI 应用学习笔记",
+      "内容",
+      "实现",
+      "本地看",
+      "或"
+    ]
+  },
+  "notes/Zengjia12/content/00-roadmap.md": {
+    "sha256": "cb857c6747bd3c5927550756b472a46a077d813f5e50767d8da942750ae0789d",
+    "size": 1530,
+    "title": "开始之前",
+    "headings": [
+      "开始之前",
+      "顺序",
+      "开始之前得有",
+      "目录别用中文"
+    ]
+  },
+  "notes/Zengjia12/content/01-env.md": {
+    "sha256": "066accfd490e2189272c12a2e754c356ddcfaf70f3a601bfe5bd98a4dbaa47ce",
+    "size": 2891,
+    "title": "环境准备",
+    "headings": [
+      "环境准备",
+      "Node.js",
+      "Git",
+      "VS Code",
+      "终端"
+    ]
+  },
+  "notes/Zengjia12/content/02-deepseek-codex.md": {
+    "sha256": "2878e56a557094ea61174321446939aeabe4aebe8ce068eb461e57b49444c4a8",
+    "size": 6553,
+    "title": "把 DeepSeek 配进 Codex",
+    "headings": [
+      "把 DeepSeek 配进 Codex",
+      "先拿 API Key",
+      "装 Codex",
+      "方式一：一键脚本",
+      "方式二：手动改"
+    ]
+  },
+  "notes/Zengjia12/content/03-create-project.md": {
+    "sha256": "1f686ef840acdf9b028129da7ed78b31c5d485bcd10cccbad23c59b707637fba",
+    "size": 4383,
+    "title": "建一个项目",
+    "headings": [
+      "建一个项目",
+      "建文件夹",
+      "目录长什么样",
+      "三个文件",
+      "路径要写相对路径"
+    ]
+  },
+  "notes/Zengjia12/content/04-ai-pairing.md": {
+    "sha256": "f372fd7e7597801abc549a446ca2568722a6d1978017c03fa8a0dc3d9e000048",
+    "size": 3508,
+    "title": "让 AI 帮你改代码",
+    "headings": [
+      "让 AI 帮你改代码",
+      "把话说完整",
+      "告诉它读哪些文件",
+      "每次只改一件事",
+      "能跑就提交"
+    ]
+  },
+  "notes/Zengjia12/content/05-deploy-github.md": {
+    "sha256": "4019bc00d4dbe4729dd0954cf16fa0cea518f70103b04b3da92406db0537f7b4",
+    "size": 6226,
+    "title": "把项目推到 GitHub",
+    "headings": [
+      "把项目推到 GitHub",
+      "先建仓库",
+      "关联并推送",
+      "密码不行了，要用 Token",
+      "Windows"
+    ]
+  },
+  "notes/Zengjia12/content/06-git-cheatsheet.md": {
+    "sha256": "801f9baab5cc04ad9566519dece7622c1efe60e94f2d23e48b5d4e8174224c80",
+    "size": 4507,
+    "title": "Git 常用命令",
+    "headings": [
+      "Git 常用命令",
+      "每天都用的",
+      "提交前发现改错了",
+      "看看改了什么",
+      "分支"
+    ]
+  },
+  "notes/Zengjia12/content/07-faq.md": {
+    "sha256": "35b61cf7d0faa327676f8909cfeb4451b1b45bb2acd1fa43f9bb360fddb23b5e",
+    "size": 4313,
+    "title": "一些零散问题",
+    "headings": [
+      "一些零散问题",
+      "Key 相关",
+      "Codex 相关",
+      "部署相关",
+      "术语"
+    ]
+  },
+  "notes/lin-sco03/README.md": {
+    "sha256": "6a2f85a8e9aa3ac1d2074514a753d2735d1c292d0aa1072d5c7dc5260ad7bdeb",
+    "size": 1199,
+    "title": "人工智能课堂笔记本",
+    "headings": [
+      "人工智能课堂笔记本",
+      "在线使用",
+      "功能",
+      "使用",
+      "数据说明"
+    ]
+  },
+  "notes/lin-sco03/使用说明.md": {
+    "sha256": "e4181170364871a18f33cd94f96843f3ebedf27d00705cf72db5298380e1b95d",
+    "size": 891,
+    "title": "人工智能课堂笔记本",
+    "headings": [
+      "人工智能课堂笔记本",
+      "建议的记录方式",
+      "数据与导出"
+    ]
+  },
+  "notes/lisy-01/README.md": {
+    "sha256": "e038b78cd63b6d4d02e3605f43c5ed84610103bf6e574f016f87d9a34774f6cb",
+    "size": 2640,
+    "title": "AI 课堂笔记本",
+    "headings": [
+      "AI 课堂笔记本",
+      "在线预览",
+      "课程内容",
+      "功能",
+      "本地打开"
+    ]
+  },
+  "notes/Persistentxx/README.md": {
+    "sha256": "348b3b5ad36c4b1c2ec35c843be0f7a378a5e1751fe401f21766e806a0f961b8",
+    "size": 2542,
+    "title": "人工智能应用课程学习笔记",
+    "headings": [
+      "人工智能应用课程学习笔记",
+      "页面结构",
+      "本地预览",
+      "技能学习模块",
+      "API Key 与环境变量"
+    ]
+  },
+  "notes/Persistentxx/第01课-深度搜索.md": {
+    "sha256": "459be52ad823ba0cdefc10ab5f72e16a6d962e6f5f3a072caa8d5e24990d86b7",
+    "size": 7501,
+    "title": "第 1 课：深度搜索",
+    "headings": [
+      "第 1 课：深度搜索",
+      "1. 什么是深度搜索",
+      "2. 从研究方向生成检索问题",
+      "3. 深度搜索流程",
+      "第一步：拆分概念"
+    ]
+  },
+  "notes/Persistentxx/第02课-DeepSeek-API与Codex制作网站.md": {
+    "sha256": "1ab61000fa16cb93a169926114ef68e4c616a0e53c71a364ea91645c25a80c71",
+    "size": 7622,
+    "title": "第 2 课：用 DeepSeek API 配置 Codex，并制作网站",
+    "headings": [
+      "第 2 课：用 DeepSeek API 配置 Codex，并制作网站",
+      "1. 先理解三个组成部分",
+      "2. 准备 DeepSeek API",
+      "3. 安全设置环境变量",
+      "Windows PowerShell"
+    ]
+  },
+  "notes/Persistentxx/第03课-GitHub入门.md": {
+    "sha256": "5fd2aa5a2934e6c1349abcc8211cf9952dec5f10f8024832fdd073f03aad6673",
+    "size": 6570,
+    "title": "第 3 课：GitHub 入门",
+    "headings": [
+      "第 3 课：GitHub 入门",
+      "1. Git 与 GitHub",
+      "2. 第一次使用前",
+      "3. GitHub 页面上的核心概念",
+      "4. 创建远程仓库"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/COURSE-MAP.md": {
+    "sha256": "61fa7699999534d5b975cff53d7151c5a52d52a672d9bfecf9feada1ad69a6c3",
+    "size": 3642,
+    "title": "课程地图与学习计划",
+    "headings": [
+      "课程地图与学习计划",
+      "总目标",
+      "模块安排",
+      "每周学习循环",
+      "两种完成路线"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/README.md": {
+    "sha256": "6508d14ff595714b9415169df8e092d3d4aad647149a7662b02ad81597bd5ca9",
+    "size": 4603,
+    "title": "人工智能应用：从提示词到可落地的 AI 产品",
+    "headings": [
+      "人工智能应用：从提示词到可落地的 AI 产品",
+      "学习目标",
+      "课程地图",
+      "推荐学习节奏",
+      "如何使用这套笔记"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/resources.md": {
+    "sha256": "297997f3ccc2a2ef9f1e774767f34e553c9d1a6b3d9dca11030269fcb6852cc5",
+    "size": 1855,
+    "title": "参考资料",
+    "headings": [
+      "参考资料",
+      "课程与路线图",
+      "技术文档",
+      "评估与安全",
+      "如何选择资料"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/templates/launch-checklist.md": {
+    "sha256": "6db075372bcb8efb7d695a8b4c14ee8550ef954c877d8007c5f142c3186a3f06",
+    "size": 1715,
+    "title": "AI 应用上线检查清单",
+    "headings": [
+      "AI 应用上线检查清单",
+      "1. 产品边界",
+      "2. 数据",
+      "3. 权限与安全",
+      "4. 质量"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/templates/learning-log.md": {
+    "sha256": "bde4f5a5a428ba8defefcc5402b952f6b3eaef7ecefa5907cd419c5fad55d4e1",
+    "size": 555,
+    "title": "学习日志",
+    "headings": [
+      "学习日志",
+      "模块信息",
+      "学习目标",
+      "已有知识",
+      "关键概念"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/templates/problem-card.md": {
+    "sha256": "ee41ca3aee83a69b6c1e111e5e9d505f3fa5a26fc52ee5df4f834113f3fa5dbd",
+    "size": 1076,
+    "title": "AI 应用问题定义卡",
+    "headings": [
+      "AI 应用问题定义卡",
+      "1. 用户与场景",
+      "2. 任务",
+      "3. 基线",
+      "4. 成功指标"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/templates/prompt-comparison.md": {
+    "sha256": "cf0bf40c248354cb7cfb51e61d4454abf2a78687a406e2ab2eafa4154d683902",
+    "size": 673,
+    "title": "提示词版本对比",
+    "headings": [
+      "提示词版本对比",
+      "任务",
+      "测试集",
+      "错误分类",
+      "下一轮修改"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/templates/workflow-canvas.md": {
+    "sha256": "e9354463854c667728728b287f8ae76dedceee1d66a56485515c65eec2c3d5c9",
+    "size": 733,
+    "title": "AI 工作流画布",
+    "headings": [
+      "AI 工作流画布",
+      "目标",
+      "流程",
+      "步骤",
+      "工具"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/01-foundations.md": {
+    "sha256": "0f1a760e02cbc0045651f07d87dc9694220928fa798a78817d14db972577ee0f",
+    "size": 6479,
+    "title": "模块 01：从业务问题到 AI 应用",
+    "headings": [
+      "模块 01：从业务问题到 AI 应用",
+      "先修检查",
+      "学习目标",
+      "1. AI 应用不等于聊天框",
+      "2. 常见应用类型"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/02-prompting.md": {
+    "sha256": "769496b7a7026248e285774cd2b29ec264a3ae9a254f9f4cc1d8a170a5bddeaf",
+    "size": 5911,
+    "title": "模块 02：提示词、上下文与结构化输出",
+    "headings": [
+      "模块 02：提示词、上下文与结构化输出",
+      "先修检查",
+      "学习目标",
+      "1. 提示词的六个组成",
+      "2. 指令应具体且可检验"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/03-rag.md": {
+    "sha256": "a08d621efe6d74e598e6fb460e4bdce9ebbeb78b445290b17e02e6f674602e7c",
+    "size": 6110,
+    "title": "模块 03：RAG 与知识库问答",
+    "headings": [
+      "模块 03：RAG 与知识库问答",
+      "先修检查",
+      "学习目标",
+      "1. RAG 解决什么问题",
+      "2. 完整流程"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/04-agents.md": {
+    "sha256": "fac45f165d6e4750de978822f6e5dfccb49f203828ac981706d9fb42e754d959",
+    "size": 5388,
+    "title": "模块 04：工具调用、工作流与智能体",
+    "headings": [
+      "模块 04：工具调用、工作流与智能体",
+      "先修检查",
+      "学习目标",
+      "1. 三个容易混淆的概念",
+      "函数调用"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/05-multimodal.md": {
+    "sha256": "560ca3d84a39b2180535084bef4456ad4083bf0bc2b715721f11a337fb0ca09a",
+    "size": 5584,
+    "title": "模块 05：多模态与自动化",
+    "headings": [
+      "模块 05：多模态与自动化",
+      "先修检查",
+      "学习目标",
+      "1. 多模态应用的基本结构",
+      "2. 常见场景"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/06-evaluation.md": {
+    "sha256": "e6fdd8f2414853c3bbe576e612177f70282a6fae9c95da76c076be66a798fd92",
+    "size": 6028,
+    "title": "模块 06：评估与可观测性",
+    "headings": [
+      "模块 06：评估与可观测性",
+      "先修检查",
+      "学习目标",
+      "1. 为什么“看起来不错”不够",
+      "2. 评估集的组成"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/07-production.md": {
+    "sha256": "7e173853988c5962afadbfc19e37f21581bb51c8a2cd07cc487e199c3adcabff",
+    "size": 5973,
+    "title": "模块 07：安全、隐私与产品化",
+    "headings": [
+      "模块 07：安全、隐私与产品化",
+      "先修检查",
+      "学习目标",
+      "1. 威胁模型",
+      "提示词注入"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/notes/08-capstone.md": {
+    "sha256": "363f6159fae3ab88ef87ee83503db5eee02ec72b8fc76e22e59f885187cb36f2",
+    "size": 4464,
+    "title": "模块 08：结课项目——企业知识助手",
+    "headings": [
+      "模块 08：结课项目——企业知识助手",
+      "项目目标",
+      "用户故事",
+      "最小功能",
+      "必须完成"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/exercises/answer-notes.md": {
+    "sha256": "045666d428cc16fee0970bfbf2c78f74832dac1277d1a4b65124e5f6f2717315",
+    "size": 1583,
+    "title": "综合练习提示",
+    "headings": [
+      "综合练习提示",
+      "A. 问题定义",
+      "B. 提示词设计",
+      "C. RAG 故障定位",
+      "D. 工作流"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/exercises/quiz.md": {
+    "sha256": "f1ece9c0bcd93ad44743a6187837b040a703c57c9d1b406ca0eede8cd9cf4209",
+    "size": 1511,
+    "title": "综合练习",
+    "headings": [
+      "综合练习",
+      "A. 问题定义",
+      "B. 提示词设计",
+      "C. RAG 故障定位",
+      "D. 工作流与智能体"
+    ]
+  },
+  "notes/ZhangDiudiu-jfl/project/README.md": {
+    "sha256": "0fb2580f491f73e0ec39510d35d3b3cb621c1aba0e9b3a307768f8b2de7e3e36",
+    "size": 1502,
+    "title": "结课项目模板",
+    "headings": [
+      "结课项目模板",
+      "项目名称",
+      "一页说明",
+      "用户问题",
+      "产品方案"
+    ]
+  },
+  "notes/J-Amei/README.md": {
+    "sha256": "132eb31e9a2c4ec87129cec2942db40f103694efc2774b62848907e874652236",
+    "size": 1407,
+    "title": "人工智能应用笔记",
+    "headings": [
+      "人工智能应用笔记",
+      "使用",
+      "快捷键"
+    ]
+  },
+  "notes/Yingxinxin4211/README.md": {
+    "sha256": "a766d4296cef144d6e336bc9c8cf7f816883666bbf1aea8fed6be711a5b5d5b5",
+    "size": 917,
+    "title": "青岚笔记",
+    "headings": [
+      "青岚笔记",
+      "功能",
+      "本地预览",
+      "部署",
+      "添加笔记"
+    ]
+  },
+  "notes/yymmzxf01/README.md": {
+    "sha256": "086aa36da56e38083bcab7ad33d9ecc0a241640d788e5b52d421ca75f38c80d8",
+    "size": 1756,
+    "title": "人工智能课程笔记",
+    "headings": [
+      "人工智能课程笔记",
+      "网页版课程笔记",
+      "目录结构",
+      "GitHub Pages",
+      "记录约定"
+    ]
+  },
+  "notes/yymmzxf01/notes/00-课堂笔记模板.md": {
+    "sha256": "6f31c6a9b7f976aca796a374522064d3f777fd0dc081910d51f517f4565d8d8c",
+    "size": 535,
+    "title": "课堂笔记标题",
+    "headings": [
+      "课堂笔记标题",
+      "本次课目标",
+      "核心概念",
+      "课堂要点",
+      "示例与推导"
+    ]
+  },
+  "notes/yymmzxf01/notes/2026-12-09-deepseek-api-codex-cli-github-skills.md": {
+    "sha256": "25ab9c23a7f3d4b7fd2f26972248b1414b4a30bf0879efe6ad1a6b00c9f0b37d",
+    "size": 6431,
+    "title": "人工智能应用｜第 1、2 讲课程学习笔记",
+    "headings": [
+      "人工智能应用｜第 1、2 讲课程学习笔记",
+      "课程概述",
+      "第 1 讲：DeepSeek API + Codex CLI 生成网页",
+      "课程目标",
+      "核心概念"
+    ]
+  },
+  "notes/yymmzxf01/notes/README.md": {
+    "sha256": "10199c54e9b72bc20b7165232ca9d6039ac0e1e7c5d42a38f61b171d1512a975",
+    "size": 588,
+    "title": "课程笔记索引",
+    "headings": [
+      "课程笔记索引",
+      "笔记列表",
+      "建议分类"
+    ]
+  },
+  "notes/cjh129/README.md": {
+    "sha256": "9116274264d16d530cd6e1ae81e54c42f5749ea72440de1702494ac4861c6c3a",
+    "size": 9076,
+    "title": "ChatGPT / GPT 使用 DeepSeek，以及 GitHub 登录与 Pages 发布",
+    "headings": [
+      "ChatGPT / GPT 使用 DeepSeek，以及 GitHub 登录与 Pages 发布",
+      "分类笔记",
+      "一句话结论",
+      "一、在 GPT 环境中使用 DeepSeek",
+      "1. 先分清四个概念"
+    ]
+  },
+  "notes/cjh129/notes/github-pages.md": {
+    "sha256": "aa7161a8fcd76bdf985263680a3a125e10e404404ab095227a42d492e6058e9a",
+    "size": 4507,
+    "title": "GitHub 登录与 GitHub Pages 部署",
+    "headings": [
+      "GitHub 登录与 GitHub Pages 部署",
+      "1. 在浏览器中登录",
+      "2. 在命令行中登录",
+      "3. GitHub Pages 适合发布什么",
+      "4. 准备静态网站文件"
+    ]
+  },
+  "notes/cjh129/notes/gpt-deepseek.md": {
+    "sha256": "1f68acb585d7414b7f52257b50273897bf21537909e9d99d90a9e4b84f748b22",
+    "size": 4067,
+    "title": "在 GPT 环境中使用 DeepSeek",
+    "headings": [
+      "在 GPT 环境中使用 DeepSeek",
+      "一句话结论",
+      "1. 先分清四个概念",
+      "2. 普通 ChatGPT 能不能直接换成 DeepSeek？",
+      "3. 三种可行方案"
+    ]
+  },
   "notes/Tong830-qaq/00-学习地图.md": {
     "sha256": "3f4cab4de89057f80781faed7a646508eea11552c9b41d18d9891f6008139a78",
     "size": 2498,
@@ -886,6 +1112,41 @@
       "深度学习"
     ]
   },
+  "notes/Tong830-qaq/02-机器学习/README.md": {
+    "sha256": "9d30ca133d06e6333c86682e956cc2f6ad9634dd4c746225ad4b3bcbcfd9939d",
+    "size": 1056,
+    "title": "经典机器学习",
+    "headings": [
+      "经典机器学习",
+      "检查清单",
+      "核心主题",
+      "建模检查清单",
+      "阶段项目：模型对比实验"
+    ]
+  },
+  "notes/Tong830-qaq/01-基础准备/README.md": {
+    "sha256": "fad8ee5975957139fb6e0f6b0e059c7fe88c2b5d0232dd24f5d57085b21eed25",
+    "size": 894,
+    "title": "基础准备",
+    "headings": [
+      "基础准备",
+      "检查清单",
+      "主题索引",
+      "阶段项目：小型数据分析"
+    ]
+  },
+  "notes/Tong830-qaq/03-深度学习/README.md": {
+    "sha256": "463995bb4e247a025038c8622d436c51723853989da2f32b563ee6875d10ac19",
+    "size": 990,
+    "title": "深度学习",
+    "headings": [
+      "深度学习",
+      "检查清单",
+      "核心主题",
+      "实验记录必须包含",
+      "阶段项目：图像分类"
+    ]
+  },
   "notes/Tong830-qaq/05-项目实战/README.md": {
     "sha256": "0ef9b10d386d23c4e8ece025a65dc5751393f154852011b40f22610327a13439",
     "size": 1743,
@@ -896,18 +1157,6 @@
       "推荐项目",
       "入门",
       "进阶"
-    ]
-  },
-  "notes/Tong830-qaq/04-大语言模型/README.md": {
-    "sha256": "bf8f0f8e84ef89b1a89beca1e7f38b9b051af060c2a24f6280bfd73a1cd838db",
-    "size": 1213,
-    "title": "大语言模型",
-    "headings": [
-      "大语言模型",
-      "检查清单",
-      "核心主题",
-      "应用选型",
-      "阶段项目：个人知识库问答"
     ]
   },
   "notes/Tong830-qaq/06-AI工具与作品制作/AI辅助项目制作.md": {
@@ -958,39 +1207,16 @@
       "1. 明确页面目标"
     ]
   },
-  "notes/Tong830-qaq/01-基础准备/README.md": {
-    "sha256": "fad8ee5975957139fb6e0f6b0e059c7fe88c2b5d0232dd24f5d57085b21eed25",
-    "size": 894,
-    "title": "基础准备",
+  "notes/Tong830-qaq/04-大语言模型/README.md": {
+    "sha256": "bf8f0f8e84ef89b1a89beca1e7f38b9b051af060c2a24f6280bfd73a1cd838db",
+    "size": 1213,
+    "title": "大语言模型",
     "headings": [
-      "基础准备",
-      "检查清单",
-      "主题索引",
-      "阶段项目：小型数据分析"
-    ]
-  },
-  "notes/Tong830-qaq/02-机器学习/README.md": {
-    "sha256": "9d30ca133d06e6333c86682e956cc2f6ad9634dd4c746225ad4b3bcbcfd9939d",
-    "size": 1056,
-    "title": "经典机器学习",
-    "headings": [
-      "经典机器学习",
+      "大语言模型",
       "检查清单",
       "核心主题",
-      "建模检查清单",
-      "阶段项目：模型对比实验"
-    ]
-  },
-  "notes/Tong830-qaq/03-深度学习/README.md": {
-    "sha256": "463995bb4e247a025038c8622d436c51723853989da2f32b563ee6875d10ac19",
-    "size": 990,
-    "title": "深度学习",
-    "headings": [
-      "深度学习",
-      "检查清单",
-      "核心主题",
-      "实验记录必须包含",
-      "阶段项目：图像分类"
+      "应用选型",
+      "阶段项目：个人知识库问答"
     ]
   },
   "notes/Tong830-qaq/90-模板/AI工具实践记录.md": {
@@ -1053,28 +1279,310 @@
       "最终方案"
     ]
   },
-  "notes/anaxn3/README.md": {
-    "sha256": "bc99e05774fdccc952c91f972cf97eb14fdcc952608c4c705a6c07ef3b046b77",
-    "size": 1607,
-    "title": "AI 学习档案",
+  "notes/pure5200/01-deepseek-api-codex.md": {
+    "sha256": "bdbc3d9c66fcb3a5bef6cc2ae13628acda41764a98eddc6cf5c8e9f853054c72",
+    "size": 3057,
+    "title": "第 1 讲 · 用 DeepSeek API 配置 Codex 构建职业规划网站",
     "headings": [
-      "AI 学习档案",
-      "使用",
-      "功能",
-      "部署到 GitHub Pages",
-      "数据说明"
+      "第 1 讲 · 用 DeepSeek API 配置 Codex 构建职业规划网站",
+      "一、这节课要解决什么",
+      "二、三个关键概念",
+      "三、配置流程",
+      "四、踩过的坑"
     ]
   },
-  "notes/WangLexuan111/README.md": {
-    "sha256": "cfd09aaa87d9156c341d48448fd4501bdcaff36b187e5b436df2416c699fe99a",
-    "size": 2479,
+  "notes/pure5200/02-github-repo.md": {
+    "sha256": "2710ecd87a4a963bbdb23410095fd5effe1a49897d13b054f1c4b1cf93c7c6df",
+    "size": 4840,
+    "title": "第 2 讲 · 建立 GitHub 仓库并归档笔记",
+    "headings": [
+      "第 2 讲 · 建立 GitHub 仓库并归档笔记",
+      "一、这节课要解决什么",
+      "二、关键概念",
+      "三、操作流程（网页端）",
+      "四、Markdown 最小语法"
+    ]
+  },
+  "notes/pure5200/README.md": {
+    "sha256": "8853117b5a28cd20a30dd6a76e03931307631b9e0c1d2f2f0ae6a1803b347bfe",
+    "size": 706,
+    "title": "人工智能应用 · 课程笔记",
+    "headings": [
+      "人工智能应用 · 课程笔记",
+      "目录",
+      "说明"
+    ]
+  },
+  "notes/fanzy-CPU/README.md": {
+    "sha256": "fa089dfa936d8c9d1351649c4bd4373b82fb574c8e67d75077d0ecf8edf2bae1",
+    "size": 2129,
     "title": "人工智能应用 · 学习笔记",
     "headings": [
       "人工智能应用 · 学习笔记",
-      "在线访问",
       "内容结构",
-      "全文检索",
-      "本地构建与预览"
+      "技术实现",
+      "本地查看",
+      "更新方式"
+    ]
+  },
+  "notes/Flora-duomi/README.md": {
+    "sha256": "a5d1938a9e4f464fc6644fafde23ff5b01e30e68df77200ce4e146cf36354a1b",
+    "size": 1279,
+    "title": "人工智能课程笔记",
+    "headings": [
+      "人工智能课程笔记",
+      "目录结构",
+      "笔记规范",
+      "查看修改历史",
+      "课程索引"
+    ]
+  },
+  "notes/Flora-duomi/index.md": {
+    "sha256": "bbbe76f3e0d2faf0f8130386c94eed7ac0677ddfe6586786262de01a36738201",
+    "size": 20905,
+    "title": "建立 GitHub 仓库并归档笔记",
+    "headings": [
+      "建立 GitHub 仓库并归档笔记",
+      "本页导航",
+      "1. 课程要解决的问题",
+      "本课程的目标",
+      "2. GitHub 核心概念"
+    ]
+  },
+  "notes/Flora-duomi/templates/lecture-note.md": {
+    "sha256": "72db3505b0f50b495b2a566501b26357c7988f56b362e053b774c5be3e7958fe",
+    "size": 260,
+    "title": "课程主题",
+    "headings": [
+      "课程主题",
+      "学习目标",
+      "课堂内容",
+      "核心概念",
+      "关键公式与原理"
+    ]
+  },
+  "notes/Flora-duomi/notes/README.md": {
+    "sha256": "b4cff44476066932b0686da79ee6ff65c5ff91f06b55ee2a2d468c75238c1979",
+    "size": 190,
+    "title": "笔记索引",
+    "headings": [
+      "笔记索引"
+    ]
+  },
+  "notes/YWK200476/README.md": {
+    "sha256": "f7bf548eb59bb62d9d22c86e86b5027399fc04b3f85f7032c4044dbba194873a",
+    "size": 5769,
+    "title": "人工智能应用学习笔记",
+    "headings": [
+      "人工智能应用学习笔记",
+      "项目网站",
+      "提交信息",
+      "学习目标",
+      "知识地图"
+    ]
+  },
+  "notes/YWK200476/homework/作业报告.md": {
+    "sha256": "3455ae1b2858fc6c537026b0e32f845e8de0bba0d5520dfcb89aa5f944e5dd18",
+    "size": 13982,
+    "title": "人工智能应用学习笔记与案例分析",
+    "headings": [
+      "人工智能应用学习笔记与案例分析",
+      "封面信息",
+      "摘要",
+      "一、课程学习概述",
+      "1.1 从模型能力到应用系统"
+    ]
+  },
+  "notes/YWK200476/homework/作业说明.md": {
+    "sha256": "97e7cddd6bd679ac25beee1fc9555ff47c3ddd59e1d237bb4d4e156a561f22eb",
+    "size": 2472,
+    "title": "作业说明",
+    "headings": [
+      "作业说明",
+      "一、作业名称",
+      "二、作业目标",
+      "三、提交内容",
+      "四、报告建议结构"
+    ]
+  },
+  "notes/YWK200476/docs/01-AI应用全景与开发流程.md": {
+    "sha256": "5ac56c2c95518f10909cab5c4bd7b49e1bd03dddd5994f98080e7cc7a7417d6c",
+    "size": 6991,
+    "title": "第一章：AI 应用全景与开发流程",
+    "headings": [
+      "第一章：AI 应用全景与开发流程",
+      "1.1 什么是人工智能应用",
+      "常见概念层级",
+      "AI 应用的典型类型",
+      "1.2 AI 应用开发的完整流程"
+    ]
+  },
+  "notes/YWK200476/docs/02-大模型与提示工程.md": {
+    "sha256": "60ee797daaed5acea19a1762c0c5399c49b3317c7ff4dbb1af2426395bafdf5c",
+    "size": 5713,
+    "title": "第二章：大模型基础与提示工程",
+    "headings": [
+      "第二章：大模型基础与提示工程",
+      "2.1 大语言模型在做什么",
+      "2.2 影响输出的常见参数",
+      "2.3 一个好提示词的结构",
+      "基础模板"
+    ]
+  },
+  "notes/YWK200476/docs/03-RAG检索增强生成.md": {
+    "sha256": "efc7655eb61a0606530a8c331d7d694bb3771feb57c7a960e08fc7246ade2bf2",
+    "size": 6926,
+    "title": "第三章：RAG 检索增强生成",
+    "headings": [
+      "第三章：RAG 检索增强生成",
+      "3.1 为什么需要 RAG",
+      "3.2 RAG 的基本流程",
+      "离线阶段：建立知识库",
+      "在线阶段：回答问题"
+    ]
+  },
+  "notes/YWK200476/docs/04-AI-Agent与工具调用.md": {
+    "sha256": "bd8722fcfb890c999209c6877b1bac46b4ca055d8d43e76ea0ac25e57bdc12ee",
+    "size": 5760,
+    "title": "第四章：AI Agent 与工具调用",
+    "headings": [
+      "第四章：AI Agent 与工具调用",
+      "4.1 Agent 与普通问答的区别",
+      "4.2 Agent 的关键组成",
+      "4.3 工具调用（Function Calling）",
+      "工具设计的五个原则"
+    ]
+  },
+  "notes/YWK200476/docs/05-模型评估与安全合规.md": {
+    "sha256": "52c153a1cdc71c513258b3d63dbfb57a92d7302e523a4db4df31206ece38fddf",
+    "size": 5398,
+    "title": "第五章：模型评估与安全合规",
+    "headings": [
+      "第五章：模型评估与安全合规",
+      "5.1 为什么评估是 AI 应用的核心",
+      "5.2 评估集的设计",
+      "5.3 常见评估指标",
+      "任务指标"
+    ]
+  },
+  "notes/YWK200476/docs/06-应用工程化与部署.md": {
+    "sha256": "5046213d27491877acef390c2831e199f10cc3483d3a665bfd17f4a11d376d52",
+    "size": 4904,
+    "title": "第六章：AI 应用工程化与部署",
+    "headings": [
+      "第六章：AI 应用工程化与部署",
+      "6.1 从原型到生产",
+      "6.2 延迟优化",
+      "6.3 成本优化",
+      "6.4 可观测性"
+    ]
+  },
+  "notes/YWK200476/docs/07-课堂记录与案例分析.md": {
+    "sha256": "bc1d7a74ac025f2a1068c973855923f6148705851784b2ce643bc5e1f2c43eee",
+    "size": 8557,
+    "title": "第七章：课堂记录与案例分析",
+    "headings": [
+      "第七章：课堂记录与案例分析",
+      "7.1 课程知识主线",
+      "7.2 课堂日志",
+      "第一次课",
+      "第二次课"
+    ]
+  },
+  "notes/YWK200476/examples/prompt_templates.md": {
+    "sha256": "4e8920f383ffc3d4f7aa38ceb2069cbfeb04bb0802797774446bde0b07208d52",
+    "size": 3033,
+    "title": "常用提示词模板",
+    "headings": [
+      "常用提示词模板",
+      "1. 课程资料问答",
+      "2. 结构化信息抽取",
+      "3. 答案质量评估",
+      "4. 工具调用决策"
+    ]
+  },
+  "notes/SDA-96/index.html": {
+    "sha256": "5fb3f2ffa03052e5ee393bb7e9006a16e187d181a01b3aaec3fad20ebc5aa629",
+    "size": 24968,
+    "title": "人工智能应用｜课程笔记与期末复习",
+    "headings": [
+      "把资料，变成自己的知识资产。",
+      "一条从信息到作品的路线",
+      "先学会向世界要知识",
+      "再把知识留下",
+      "在电脑里打通模型接口"
+    ]
+  },
+  "notes/SDA-96/review.html": {
+    "sha256": "598417a576c79bd864680e638d7d7c92f3c873bdf95e60e3d7341dac9d700acc",
+    "size": 38846,
+    "title": "期末复习｜人工智能应用课程笔记",
+    "headings": [
+      "不背额外内容，先把课上真正学过的讲清楚。",
+      "用三轮复习，避免“看过但不会”",
+      "六个模块，一条从信息到作品的路线",
+      "16 个必会点，要能用自己的话解释",
+      "五组容易混淆的内容"
+    ]
+  },
+  "notes/xu123290/DEPLOY-GITHUB.md": {
+    "sha256": "ddca64c8b67fcf320443107cf9823f76b7f6a73291ec657dbe6e691de832853b",
+    "size": 2488,
+    "title": "把“知野”发布到 GitHub Pages",
+    "headings": [
+      "把“知野”发布到 GitHub Pages",
+      "方法一：直接在 GitHub 网页上传（最快）",
+      "方法二：使用 GitHub Desktop",
+      "发布前检查",
+      "笔记数据说明"
+    ]
+  },
+  "notes/xu123290/README.md": {
+    "sha256": "fbde0d8c297fdce34c00b82b46228236979ec35994f234b0fb9312634f9b73c4",
+    "size": 1184,
+    "title": "知野 · 人工智能应用笔记",
+    "headings": [
+      "知野 · 人工智能应用笔记",
+      "在线访问",
+      "功能",
+      "本地预览",
+      "发布到 GitHub Pages"
+    ]
+  },
+  "notes/ZOUXINYA/README.md": {
+    "sha256": "ed0308e0f68012ce9b0b6260c1c18ddef886d67048225ef204e1d5cad7ff0b6a",
+    "size": 1290,
+    "title": "人工智能应用 · 课程笔记",
+    "headings": [
+      "人工智能应用 · 课程笔记",
+      "打开方式",
+      "主要内容",
+      "交互功能",
+      "文件结构"
+    ]
+  },
+  "notes/cyx033/README.md": {
+    "sha256": "af47bd143deeb2ebbe65a461b7171c06630ba0e6c158a0b4bd5d454558d9a6fb",
+    "size": 2129,
+    "title": "知序 · AI 课堂笔记",
+    "headings": [
+      "知序 · AI 课堂笔记",
+      "在线访问",
+      "如何打开",
+      "已包含的功能",
+      "如何换成老师实际讲的内容"
+    ]
+  },
+  "notes/sun123026/README.md": {
+    "sha256": "82f915abd8e396c0f38cb716252649110be9500b7f8a7049e0f7120d1a4587a3",
+    "size": 1507,
+    "title": "拾课 · 课程笔记",
+    "headings": [
+      "拾课 · 课程笔记",
+      "当前内容",
+      "功能",
+      "本地预览",
+      "修改笔记"
     ]
   },
   "notes/gxj669/README.md": {
@@ -1089,99 +1597,122 @@
       "本地运行"
     ]
   },
-  "notes/wwwwhaoe777/README.md": {
-    "sha256": "cd05d62a240a99351cf71c016fb739c41431a7421d508ab6f7d580881f6a6e4e",
-    "size": 1826,
+  "notes/YanRain587/README.md": {
+    "sha256": "34af1597061b4f9e8e14865dd873bb47d79cd4f52dd26446f9a96899ff01d968",
+    "size": 126,
+    "title": "AI Course Notes",
+    "headings": [
+      "AI Course Notes"
+    ]
+  },
+  "notes/zyk123456-NB/README.md": {
+    "sha256": "ac935f7d80976cb93b53c2aa33646b1edb251f8d4ffd71c18337326887fad732",
+    "size": 16,
+    "title": "my-github-site",
+    "headings": [
+      "my-github-site"
+    ]
+  },
+  "notes/Zhao-vi/AI课程学习笔记.md": {
+    "sha256": "db3ebaa39371188f71474e588f190e2bc059a4d2daaf702aead53757d5d68703",
+    "size": 16556,
     "title": "人工智能课程学习笔记",
     "headings": [
       "人工智能课程学习笔记",
-      "已包含的模板能力",
-      "当前课程记录",
-      "数据说明",
-      "本地使用"
+      "0. 课程信息",
+      "1. 使用说明",
+      "每节课怎样记录",
+      "维护规则"
     ]
   },
-  "notes/gr05067/README.md": {
-    "sha256": "d824ce987c5f66a0791129c334831c5b892579a6f37ed8549ad2f0bfe2bd11d0",
-    "size": 2651,
-    "title": "知屿 · AI 智能笔记",
+  "notes/Zhao-vi/README.md": {
+    "sha256": "fa2de5978be3e03f82eaa8da217d0810dc582b5848c7561089efcf20ea641c33",
+    "size": 778,
+    "title": "人工智能课程学习笔记",
     "headings": [
-      "知屿 · AI 智能笔记",
-      "功能",
+      "人工智能课程学习笔记",
       "本地预览",
-      "部署到 GitHub Pages",
-      "数据与隐私"
+      "更新笔记"
     ]
   },
-  "notes/dingbr123/README.md": {
-    "sha256": "5e9d0598b6b7f8022c91cd35c0ce492a6b8b167865b4c458e1c940466c44f02c",
-    "size": 3087,
+  "notes/4277389/AI Applied Notes.md.txt": {
+    "sha256": "97351931af4a5b27cafe85848fcc2e3daf08a6e9af192bc4506797c8b7bbccbf",
+    "size": 5213,
+    "title": "AI Applied Notes - Lesson 1",
+    "headings": [
+      "AI Applied Notes - Lesson 1",
+      "课题分享与AI研究检索",
+      "一、课程主题",
+      "二、学习目标",
+      "三、课堂内容"
+    ]
+  },
+  "notes/4277389/README.md": {
+    "sha256": "e4912f6dda80c263fad36ba538d4c5f4fb148ce0e01cc96d9d5f9094100baf2d",
+    "size": 50,
+    "title": "AI-Applied-notes",
+    "headings": [
+      "AI-Applied-notes"
+    ]
+  },
+  "notes/mianmiangood/1234/ai-notes-app/README.md": {
+    "sha256": "b85b0986ab3075b8be04e77ef68167a3cc91f0b3bba9e15fde48a9e52eb96427",
+    "size": 3157,
+    "title": "🧠 AI 研习笔记 · 人工智能与应用",
+    "headings": [
+      "🧠 AI 研习笔记 · 人工智能与应用",
+      "✨ 功能特性",
+      "🚀 快速开始",
+      "🌐 部署到 GitHub Pages",
+      "🗂️ 项目结构"
+    ]
+  },
+  "notes/liuwenjun6666/CONVERSATION.md": {
+    "sha256": "f4f3390b0653f2987e42615fe5c269ac14248cfaf36e5f2a318cbbf5abf2e8a0",
+    "size": 1633,
+    "title": "本次对话成果",
+    "headings": [
+      "本次对话成果",
+      "需求",
+      "已完成",
+      "技术方案",
+      "目录说明"
+    ]
+  },
+  "notes/liuwenjun6666/README.md": {
+    "sha256": "094c84043b1cbfa3867699917013bf587c5a9488985f8eed10e720a6bdfceb00",
+    "size": 1773,
+    "title": "人工智能应用 · 课程笔记网站",
+    "headings": [
+      "人工智能应用 · 课程笔记网站",
+      "在线访问",
+      "功能",
+      "运行",
+      "目录结构"
+    ]
+  },
+  "notes/Jyjy-art/README.md": {
+    "sha256": "16f91ce6cfb406cc7e38504a8765a69f0b29067f619f0260a7ccca904e8f1ca3",
+    "size": 1012,
     "title": "applicableai.notes",
     "headings": [
       "applicableai.notes",
-      "功能",
       "本地预览",
-      "添加笔记",
-      "发布到 GitHub Pages"
+      "部署",
+      "内容原则"
     ]
   },
-  "notes/dingbr123/robots.txt": {
-    "sha256": "9d99bfd29040e394be7a798788d6393bbd2f2062a2b50ac8a22cf9a96592a456",
-    "size": 91,
-    "title": "",
-    "headings": []
-  },
-  "notes/J-Amei/README.md": {
-    "sha256": "132eb31e9a2c4ec87129cec2942db40f103694efc2774b62848907e874652236",
-    "size": 1407,
-    "title": "人工智能应用笔记",
+  "notes/ymh-youcai/README.md": {
+    "sha256": "ecded6e8653e1e352c5eee9509be36694605a9ba0424a0264a7847b02a534188",
+    "size": 1554,
+    "title": "AI 应用学习笔记 📒",
     "headings": [
-      "人工智能应用笔记",
-      "使用",
-      "快捷键"
-    ]
-  },
-  "notes/5114myx/README.md": {
-    "sha256": "b9be36cb2d06c181bf1aa6a164f8eb67d8ed9588650bf507941a2e21f1a09085",
-    "size": 1597,
-    "title": "思屿 · AI 课程笔记",
-    "headings": [
-      "思屿 · AI 课程笔记",
-      "功能",
-      "本地打开",
-      "发布到 GitHub Pages",
-      "添加永久课程笔记"
-    ]
-  },
-  "notes/uisdfg/README.md": {
-    "sha256": "eaaafffbb1778427851b7456bec503fa0a1bdc5cb142fb35b3381cbbbf055a23",
-    "size": 2682,
-    "title": "Paper AI · 人工智能课程笔记",
-    "headings": [
-      "Paper AI · 人工智能课程笔记",
-      "已实现的功能",
-      "上传到 GitHub Pages",
-      "笔记保存在哪里",
-      "本地查看"
-    ]
-  },
-  "notes/bzy0906/README.md": {
-    "sha256": "39809d840d6aa5bdf5b0d7e8a65d249985177b295c5fa06f705a64f3900e3b05",
-    "size": 1767,
-    "title": "applicableai.notes",
-    "headings": [
-      "applicableai.notes",
-      "功能",
+      "AI 应用学习笔记 📒",
+      "内容板块",
+      "技术说明",
       "本地预览",
-      "发布到 GitHub Pages",
-      "内容边界"
+      "或"
     ]
-  },
-  "notes/bzy0906/robots.txt": {
-    "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
-    "size": 23,
-    "title": "",
-    "headings": []
   },
   "notes/gs0424/README.md": {
     "sha256": "57816efb3aab73e3c2d4f7de93bf27617fd7dc888723c80215278bf973ea7db1",
@@ -1205,6 +1736,60 @@
       "二、认识 AI：从“会聊天”到“能干活”",
       "三、围绕资源环境课题明确研究方向",
       "四、DeepSeek × Codex：思考与执行分工"
+    ]
+  },
+  "notes/bzy0906/README.md": {
+    "sha256": "39809d840d6aa5bdf5b0d7e8a65d249985177b295c5fa06f705a64f3900e3b05",
+    "size": 1767,
+    "title": "applicableai.notes",
+    "headings": [
+      "applicableai.notes",
+      "功能",
+      "本地预览",
+      "发布到 GitHub Pages",
+      "内容边界"
+    ]
+  },
+  "notes/bzy0906/robots.txt": {
+    "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+    "size": 23,
+    "title": "",
+    "headings": []
+  },
+  "notes/WHuI66/index.html": {
+    "sha256": "a6c78ba71216fbb026bb2ba5d3d4fb0056f2e839162654763e4341bcd818b89f",
+    "size": 21452,
+    "title": "人工智能应用 · 学习笔记",
+    "headings": [
+      "从理解 AI，到让想法成为作品。",
+      "认识人工智能：从概念到使用场景",
+      "接入 API，让 Codex 协助完成网页",
+      "认识 Skills：把经验写成可复用的方法",
+      "把“用过”变成“理解了”"
+    ]
+  },
+  "notes/uisdfg/README.md": {
+    "sha256": "eaaafffbb1778427851b7456bec503fa0a1bdc5cb142fb35b3381cbbbf055a23",
+    "size": 2682,
+    "title": "Paper AI · 人工智能课程笔记",
+    "headings": [
+      "Paper AI · 人工智能课程笔记",
+      "已实现的功能",
+      "上传到 GitHub Pages",
+      "笔记保存在哪里",
+      "本地查看"
+    ]
+  },
+  "notes/CJY777743/README.md": {
+    "sha256": "11f3ade70124e506aad95bd5368714d1e12e7f663a3218686280b3160795cea7",
+    "size": 1967,
+    "title": "折页：保守型 AI 笔记整理工具",
+    "headings": [
+      "折页：保守型 AI 笔记整理工具",
+      "主要能力",
+      "配置 AI",
+      "防止无中生有",
+      "数据存放"
     ]
   },
   "notes/niuyunbo/01-DeepSeek-API配置与Codex搭建职业规划网站.md": {
@@ -1241,6 +1826,312 @@
       "仓库结构",
       "学习小结",
       "后续计划"
+    ]
+  },
+  "notes/pxbxyw/README.md": {
+    "sha256": "b08e5bc6b0599c03906b8262b3113b3c88256ee3f6be8c618c0bfadec15ad6a6",
+    "size": 5290,
+    "title": "知补 AI 学习笔记",
+    "headings": [
+      "知补 AI 学习笔记",
+      "课程笔记内容",
+      "功能",
+      "本地运行",
+      "部署到 GitHub Pages"
+    ]
+  },
+  "notes/pxbxyw/项目说明.txt": {
+    "sha256": "9e9f0d19597fc2e5e60fb6a60ebcb9daa18c0b98bd59c052a91deff611b344ff",
+    "size": 539,
+    "title": "",
+    "headings": []
+  },
+  "notes/Xiao-guai-z/README.md": {
+    "sha256": "0e107a2555bc2d6969a99fd667fcfe54fdfa97f1f62f7607e0585c7eefaa8229",
+    "size": 957,
+    "title": "人工智能应用学习笔记",
+    "headings": [
+      "人工智能应用学习笔记",
+      "内容",
+      "本地预览",
+      "GitHub Pages",
+      "学习进度"
+    ]
+  },
+  "notes/wwwwhaoe777/README.md": {
+    "sha256": "cd05d62a240a99351cf71c016fb739c41431a7421d508ab6f7d580881f6a6e4e",
+    "size": 1826,
+    "title": "人工智能课程学习笔记",
+    "headings": [
+      "人工智能课程学习笔记",
+      "已包含的模板能力",
+      "当前课程记录",
+      "数据说明",
+      "本地使用"
+    ]
+  },
+  "notes/dingbr123/README.md": {
+    "sha256": "5e9d0598b6b7f8022c91cd35c0ce492a6b8b167865b4c458e1c940466c44f02c",
+    "size": 3087,
+    "title": "applicableai.notes",
+    "headings": [
+      "applicableai.notes",
+      "功能",
+      "本地预览",
+      "添加笔记",
+      "发布到 GitHub Pages"
+    ]
+  },
+  "notes/dingbr123/robots.txt": {
+    "sha256": "9d99bfd29040e394be7a798788d6393bbd2f2062a2b50ac8a22cf9a96592a456",
+    "size": 91,
+    "title": "",
+    "headings": []
+  },
+  "notes/gr05067/README.md": {
+    "sha256": "d824ce987c5f66a0791129c334831c5b892579a6f37ed8549ad2f0bfe2bd11d0",
+    "size": 2651,
+    "title": "知屿 · AI 智能笔记",
+    "headings": [
+      "知屿 · AI 智能笔记",
+      "功能",
+      "本地预览",
+      "部署到 GitHub Pages",
+      "数据与隐私"
+    ]
+  },
+  "notes/smq-lyh/README.md": {
+    "sha256": "7621b6046c540d58fdace28aeea319a28fba16bc5886aa548906f68daa54b9c8",
+    "size": 429,
+    "title": "ai-learning-notes",
+    "headings": [
+      "ai-learning-notes",
+      "项目简介",
+      "内容结构",
+      "项目特色",
+      "作者"
+    ]
+  },
+  "notes/wwy0941/README.md": {
+    "sha256": "07feb975bb812de7a4cac873a09f0106b186ae0e2a8ae325dd80b9de1d11a430",
+    "size": 2393,
+    "title": "人工智能应用笔记",
+    "headings": [
+      "人工智能应用笔记",
+      "本地预览",
+      "GitHub Pages 发布",
+      "文件结构",
+      "内容说明"
+    ]
+  },
+  "notes/LuraVoyager/README.md": {
+    "sha256": "ea203a98717b8f34c3974e3a9fa75753be651634ceab2b3387f8ae8b4274c736",
+    "size": 2079,
+    "title": "人工智能应用学习手记",
+    "headings": [
+      "人工智能应用学习手记",
+      "打开网站",
+      "主要功能",
+      "在线发布",
+      "内容边界"
+    ]
+  },
+  "notes/xt-xt135/README.md": {
+    "sha256": "3aa99f29baab022d872d54471240dd7a3a4ab585b2e22d80d9d2d14aaeb3dc93",
+    "size": 1992,
+    "title": "AI 应用课 · 学习笔记",
+    "headings": [
+      "AI 应用课 · 学习笔记",
+      "内容",
+      "官方参考",
+      "本地预览",
+      "如果本机安装了 Python"
+    ]
+  },
+  "notes/xt-xt135/notes.md": {
+    "sha256": "a81ecc87473227722366d39f8e0e705b7f4c052382f78a91b488007d32c4f192",
+    "size": 11463,
+    "title": "人工智能应用课程笔记",
+    "headings": [
+      "人工智能应用课程笔记",
+      "课程主线",
+      "A1. DeepSeek API Key 接入 Codex",
+      "完成标准",
+      "推荐配置流程"
+    ]
+  },
+  "notes/Molly-C26/index.html": {
+    "sha256": "e02ccb2f6ba0c1fd2c0da131bd6531c17f5ffcfd0571b5f101a743c33d73eb20",
+    "size": 17550,
+    "title": "AI 实操手册 · 人工智能应用",
+    "headings": [
+      "接入 DeepSeek用 GitHub 发布网站",
+      "期末复习 · 三项课堂操作",
+      "卫星图上最热的地方，走过去也最热吗？"
+    ]
+  },
+  "notes/5114myx/README.md": {
+    "sha256": "b9be36cb2d06c181bf1aa6a164f8eb67d8ed9588650bf507941a2e21f1a09085",
+    "size": 1597,
+    "title": "思屿 · AI 课程笔记",
+    "headings": [
+      "思屿 · AI 课程笔记",
+      "功能",
+      "本地打开",
+      "发布到 GitHub Pages",
+      "添加永久课程笔记"
+    ]
+  },
+  "notes/YX-0511/README.md": {
+    "sha256": "a843c9a1882ffd62d8911ff0ee09ee05cfd0221b3fd06839e4024aff467ab9d6",
+    "size": 1481,
+    "title": "人工智能应用笔记",
+    "headings": [
+      "人工智能应用笔记",
+      "🌐 打开在线笔记",
+      "快捷入口",
+      "如何新增笔记",
+      "本地预览（可选）"
+    ]
+  },
+  "notes/YX-0511/requirements.txt": {
+    "sha256": "68a105fdf6840465545d2b0bb092bf358a1a64c7ecb64358c85849a54159ac30",
+    "size": 19,
+    "title": "",
+    "headings": []
+  },
+  "notes/YX-0511/docs/index.md": {
+    "sha256": "464d5e58530f025bf0271e212955b4371d0171a6706d79302cecdf3b1cf418c6",
+    "size": 3437,
+    "title": "课程笔记",
+    "headings": [
+      "课程笔记",
+      "成果展示",
+      "专题笔记",
+      "快速开始"
+    ]
+  },
+  "notes/YX-0511/docs/showcase.md": {
+    "sha256": "26ec76cc61692026a3c35328fcc874e0717bd69d6e8047c1b06fab03ffdb4812",
+    "size": 1114,
+    "title": "成果展示",
+    "headings": [
+      "成果展示",
+      "生日贺卡制作器"
+    ]
+  },
+  "notes/YX-0511/docs/notes/lesson-01-knowing-ai.md": {
+    "sha256": "5445d8a467da9148f5f152836a306d752295e0eaffe6f5ee5b94494b7e08201b",
+    "size": 2231,
+    "title": "第一课：认识 AI 与常见模型",
+    "headings": [
+      "第一课：认识 AI 与常见模型",
+      "背景",
+      "核心内容",
+      "1. 简单认识 AI",
+      "2. 用 AI 服务学习与科研"
+    ]
+  },
+  "notes/YX-0511/docs/notes/lesson-02-deepseek-codex-github.md": {
+    "sha256": "692cf50905441d3b9a90cf65b6c1eb0cc6afca71ee3b534a02dd2f2732f71888",
+    "size": 2487,
+    "title": "第二课：DeepSeek 与 Codex、GitHub 作业与手账网站",
+    "headings": [
+      "第二课：DeepSeek 与 Codex、GitHub 作业与手账网站",
+      "背景",
+      "核心内容",
+      "1. 把 DeepSeek 与 Codex 联系起来",
+      "2. GitHub 注册账号与作业上交"
+    ]
+  },
+  "notes/YX-0511/docs/notes/lesson-03-github-skills.md": {
+    "sha256": "53a42adf100dda3247a6c0347b1a8ede90b048e4286ca8a5dc6f1becf2067f71",
+    "size": 1464,
+    "title": "第三课：GitHub 仓库与 AI Skills",
+    "headings": [
+      "第三课：GitHub 仓库与 AI Skills",
+      "背景",
+      "核心内容",
+      "1. 进一步学习 GitHub",
+      "2. 建立自己的仓库"
+    ]
+  },
+  "notes/YX-0511/docs/notes/models-and-tools.md": {
+    "sha256": "6d081480b8f411fe80f3ea1d9f8859f9b30b3ea54791d2a159334e25b6f9be28",
+    "size": 501,
+    "title": "模型与工具",
+    "headings": [
+      "模型与工具",
+      "大模型",
+      "开发工具",
+      "我的笔记"
+    ]
+  },
+  "notes/YX-0511/docs/notes/prompt-engineering.md": {
+    "sha256": "0a90a9996943af1a0a1cc78189d2c4899d874148db75401c261df4c8341aaee4",
+    "size": 625,
+    "title": "提示词工程",
+    "headings": [
+      "提示词工程",
+      "基本结构",
+      "示例模板",
+      "我的笔记"
+    ]
+  },
+  "notes/YX-0511/docs/notes/resources.md": {
+    "sha256": "52082868c1cc3a9ee637e467d51cd8d1172785bc84f9dda8a6be8390f8ef6ffd",
+    "size": 232,
+    "title": "学习资源",
+    "headings": [
+      "学习资源",
+      "官方文档",
+      "社区与课程"
+    ]
+  },
+  "notes/YX-0511/docs/notes/use-cases.md": {
+    "sha256": "a662c06f8f22272e9478039524bc41ace3843c310e2fab0099c3a26921727846",
+    "size": 278,
+    "title": "应用案例",
+    "headings": [
+      "应用案例",
+      "常见场景",
+      "我的案例"
+    ]
+  },
+  "notes/YX-0511/docs/guide/how-to.md": {
+    "sha256": "e644e29200546c530f9a27262a9786f84231b2c646636d623b4863c030a65adf",
+    "size": 1027,
+    "title": "如何记录笔记",
+    "headings": [
+      "如何记录笔记",
+      "在网页上直接编辑（推荐）",
+      "在本地编辑",
+      "克隆仓库",
+      "新增或编辑 docs 下的 .md 文件后提交"
+    ]
+  },
+  "notes/YX-0511/docs/guide/template.md": {
+    "sha256": "b5b1da1db7165c16b664aab97bcc0f1930393c835a85e1c75a2a09c7b130bf30",
+    "size": 403,
+    "title": "笔记模板",
+    "headings": [
+      "笔记模板",
+      "标题",
+      "背景",
+      "核心内容",
+      "要点一"
+    ]
+  },
+  "notes/zlf5735/index.html": {
+    "sha256": "178789c5b4b979c82e84d9163a66b892a95ece38c17eb5f50506172f8ddfd3ae",
+    "size": 17170,
+    "title": "人工智能应用课程笔记",
+    "headings": [
+      "人工智能应用课程笔记",
+      "课程目录",
+      "1. 人工智能的发展",
+      "2. 人工智能在学术中的应用",
+      "3. 配置 DeepSeek API Key"
     ]
   },
   "notes/zzzzzzl77/README.md": {
@@ -1288,200 +2179,6 @@
       "四个关键概念",
       "仓库 Repository",
       "提交 Commit"
-    ]
-  },
-  "notes/YanRain587/README.md": {
-    "sha256": "34af1597061b4f9e8e14865dd873bb47d79cd4f52dd26446f9a96899ff01d968",
-    "size": 126,
-    "title": "AI Course Notes",
-    "headings": [
-      "AI Course Notes"
-    ]
-  },
-  "notes/heizhu-1/README.md": {
-    "sha256": "af88b258aed50e16d2120389bc0c312686a7d7108b0b8cb9dc8f9ff6d135acc2",
-    "size": 1026,
-    "title": "AI 应用课程笔记网站",
-    "headings": [
-      "AI 应用课程笔记网站"
-    ]
-  },
-  "notes/cjh129/README.md": {
-    "sha256": "9116274264d16d530cd6e1ae81e54c42f5749ea72440de1702494ac4861c6c3a",
-    "size": 9076,
-    "title": "ChatGPT / GPT 使用 DeepSeek，以及 GitHub 登录与 Pages 发布",
-    "headings": [
-      "ChatGPT / GPT 使用 DeepSeek，以及 GitHub 登录与 Pages 发布",
-      "分类笔记",
-      "一句话结论",
-      "一、在 GPT 环境中使用 DeepSeek",
-      "1. 先分清四个概念"
-    ]
-  },
-  "notes/cjh129/notes/github-pages.md": {
-    "sha256": "aa7161a8fcd76bdf985263680a3a125e10e404404ab095227a42d492e6058e9a",
-    "size": 4507,
-    "title": "GitHub 登录与 GitHub Pages 部署",
-    "headings": [
-      "GitHub 登录与 GitHub Pages 部署",
-      "1. 在浏览器中登录",
-      "2. 在命令行中登录",
-      "3. GitHub Pages 适合发布什么",
-      "4. 准备静态网站文件"
-    ]
-  },
-  "notes/cjh129/notes/gpt-deepseek.md": {
-    "sha256": "1f68acb585d7414b7f52257b50273897bf21537909e9d99d90a9e4b84f748b22",
-    "size": 4067,
-    "title": "在 GPT 环境中使用 DeepSeek",
-    "headings": [
-      "在 GPT 环境中使用 DeepSeek",
-      "一句话结论",
-      "1. 先分清四个概念",
-      "2. 普通 ChatGPT 能不能直接换成 DeepSeek？",
-      "3. 三种可行方案"
-    ]
-  },
-  "notes/yanrui66666/CONVERSATION.md": {
-    "sha256": "f8742b9c504fe1c8d34150e64a8a831f74edfa162fe3be293e3e3c12a452f22c",
-    "size": 2081,
-    "title": "项目开发对话记录",
-    "headings": [
-      "项目开发对话记录",
-      "1. 最初需求",
-      "2. 实现结果",
-      "3. 学习范围调整",
-      "4. 公网发布"
-    ]
-  },
-  "notes/yanrui66666/README.md": {
-    "sha256": "7fe8b931548cd21e6f1a4229a0ca98deea28d82910f9d4e7c4a01dd8dc8938fd",
-    "size": 1641,
-    "title": "知序 · 人工智能应用课程笔记",
-    "headings": [
-      "知序 · 人工智能应用课程笔记",
-      "公开访问",
-      "本地启动",
-      "数据说明"
-    ]
-  },
-  "notes/RUI2004RGB/README.md": {
-    "sha256": "a375555ac788ae773bdb732b80eac20b89201da6e098dc4910a7f3be01c05fa2",
-    "size": 2853,
-    "title": "AI 课堂手记",
-    "headings": [
-      "AI 课堂手记",
-      "功能",
-      "使用方式",
-      "课程作业提交准备",
-      "生成提交包"
-    ]
-  },
-  "notes/Xiao-guai-z/README.md": {
-    "sha256": "0e107a2555bc2d6969a99fd667fcfe54fdfa97f1f62f7607e0585c7eefaa8229",
-    "size": 957,
-    "title": "人工智能应用学习笔记",
-    "headings": [
-      "人工智能应用学习笔记",
-      "内容",
-      "本地预览",
-      "GitHub Pages",
-      "学习进度"
-    ]
-  },
-  "notes/awww1233/LINKS.md": {
-    "sha256": "4339b579d2f0704e427e13d25e0401f7d658898c44399bf518bca3af8e25cbba",
-    "size": 980,
-    "title": "外部项目链接存档",
-    "headings": [
-      "外部项目链接存档",
-      "微藻培养与土壤阻酸研究网站",
-      "潮汐一隅 3D 海上田园游戏",
-      "使用方式"
-    ]
-  },
-  "notes/awww1233/README.md": {
-    "sha256": "6c692bfd64c37084dfaab1a4e5a4fba64a7f8f509e3e5e4bdf7406b8963d322d",
-    "size": 3052,
-    "title": "从课堂到项目：人工智能应用学习笔记",
-    "headings": [
-      "从课堂到项目：人工智能应用学习笔记",
-      "在线访问",
-      "仓库内容",
-      "学习主题",
-      "课程作业"
-    ]
-  },
-  "notes/awww1233/notes/ai-application-course-notes.md": {
-    "sha256": "21fa36622a17f9384cd8f1069a9b8303e8ff6a22b0824958395d49f6ca74a79b",
-    "size": 13961,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "一、课程学习目标",
-      "二、人工智能、机器学习、深度学习与生成式 AI",
-      "2.1 概念层级",
-      "2.2 常见任务类型"
-    ]
-  },
-  "notes/awww1233/assignments/ai-application-course-assignment.md": {
-    "sha256": "e47f1f1077492da28574a84941bbe0c00a0cf168dd53c88dc3684297e1259312",
-    "size": 8471,
-    "title": "从课堂到项目：人工智能应用学习总结与研究实践",
-    "headings": [
-      "从课堂到项目：人工智能应用学习总结与研究实践",
-      "摘要",
-      "一、课程学习框架",
-      "1.1 从概念到任务",
-      "1.2 模型边界与评价"
-    ]
-  },
-  "notes/wwy0941/README.md": {
-    "sha256": "07feb975bb812de7a4cac873a09f0106b186ae0e2a8ae325dd80b9de1d11a430",
-    "size": 2393,
-    "title": "人工智能应用笔记",
-    "headings": [
-      "人工智能应用笔记",
-      "本地预览",
-      "GitHub Pages 发布",
-      "文件结构",
-      "内容说明"
-    ]
-  },
-  "notes/liuhui0207/README.md": {
-    "sha256": "bef71af15113931dc67ea58b0ff956e0e95ad1cfcf285d66e097ef965118e5b1",
-    "size": 1516,
-    "title": "人工智能应用的课程笔记",
-    "headings": [
-      "人工智能应用的课程笔记",
-      "第一次课：Codex 连接 DeepSeek",
-      "学习目标",
-      "操作步骤",
-      "重点与难点"
-    ]
-  },
-  "notes/xu123290/DEPLOY-GITHUB.md": {
-    "sha256": "ddca64c8b67fcf320443107cf9823f76b7f6a73291ec657dbe6e691de832853b",
-    "size": 2488,
-    "title": "把“知野”发布到 GitHub Pages",
-    "headings": [
-      "把“知野”发布到 GitHub Pages",
-      "方法一：直接在 GitHub 网页上传（最快）",
-      "方法二：使用 GitHub Desktop",
-      "发布前检查",
-      "笔记数据说明"
-    ]
-  },
-  "notes/xu123290/README.md": {
-    "sha256": "fbde0d8c297fdce34c00b82b46228236979ec35994f234b0fb9312634f9b73c4",
-    "size": 1184,
-    "title": "知野 · 人工智能应用笔记",
-    "headings": [
-      "知野 · 人工智能应用笔记",
-      "在线访问",
-      "功能",
-      "本地预览",
-      "发布到 GitHub Pages"
     ]
   },
   "notes/wds123w/CONTRIBUTING.md": {
@@ -1627,707 +2324,16 @@
       "1.3 登录与首次运行"
     ]
   },
-  "notes/lisy-01/README.md": {
-    "sha256": "e038b78cd63b6d4d02e3605f43c5ed84610103bf6e574f016f87d9a34774f6cb",
-    "size": 2640,
-    "title": "AI 课堂笔记本",
+  "notes/anaxn3/README.md": {
+    "sha256": "bc99e05774fdccc952c91f972cf97eb14fdcc952608c4c705a6c07ef3b046b77",
+    "size": 1607,
+    "title": "AI 学习档案",
     "headings": [
-      "AI 课堂笔记本",
-      "在线预览",
-      "课程内容",
-      "功能",
-      "本地打开"
-    ]
-  },
-  "notes/Persistentxx/README.md": {
-    "sha256": "348b3b5ad36c4b1c2ec35c843be0f7a378a5e1751fe401f21766e806a0f961b8",
-    "size": 2542,
-    "title": "人工智能应用课程学习笔记",
-    "headings": [
-      "人工智能应用课程学习笔记",
-      "页面结构",
-      "本地预览",
-      "技能学习模块",
-      "API Key 与环境变量"
-    ]
-  },
-  "notes/Persistentxx/第01课-深度搜索.md": {
-    "sha256": "459be52ad823ba0cdefc10ab5f72e16a6d962e6f5f3a072caa8d5e24990d86b7",
-    "size": 7501,
-    "title": "第 1 课：深度搜索",
-    "headings": [
-      "第 1 课：深度搜索",
-      "1. 什么是深度搜索",
-      "2. 从研究方向生成检索问题",
-      "3. 深度搜索流程",
-      "第一步：拆分概念"
-    ]
-  },
-  "notes/Persistentxx/第02课-DeepSeek-API与Codex制作网站.md": {
-    "sha256": "1ab61000fa16cb93a169926114ef68e4c616a0e53c71a364ea91645c25a80c71",
-    "size": 7622,
-    "title": "第 2 课：用 DeepSeek API 配置 Codex，并制作网站",
-    "headings": [
-      "第 2 课：用 DeepSeek API 配置 Codex，并制作网站",
-      "1. 先理解三个组成部分",
-      "2. 准备 DeepSeek API",
-      "3. 安全设置环境变量",
-      "Windows PowerShell"
-    ]
-  },
-  "notes/Persistentxx/第03课-GitHub入门.md": {
-    "sha256": "5fd2aa5a2934e6c1349abcc8211cf9952dec5f10f8024832fdd073f03aad6673",
-    "size": 6570,
-    "title": "第 3 课：GitHub 入门",
-    "headings": [
-      "第 3 课：GitHub 入门",
-      "1. Git 与 GitHub",
-      "2. 第一次使用前",
-      "3. GitHub 页面上的核心概念",
-      "4. 创建远程仓库"
-    ]
-  },
-  "notes/hz-67/README.md": {
-    "sha256": "20c2fcf142b4e6bc4160c8ca25a4a858f0be92ad7f2d45d198b990daea400727",
-    "size": 361,
-    "title": "人工智能的应用：API 申请与安全实践笔记",
-    "headings": [
-      "人工智能的应用：API 申请与安全实践笔记",
-      "在线访问"
-    ]
-  },
-  "notes/hz-67/bj.md": {
-    "sha256": "9568054c0df30ddfbafc85c4bcd32168837a651a83f0d9d057a1a7218cd957cf",
-    "size": 143,
-    "title": "注册与 API Key 配置笔记",
-    "headings": [
-      "注册与 API Key 配置笔记",
-      "第一步：注册并登录",
-      "第二步：创建 API Key",
-      "第三步：复制并保存（最关键）"
-    ]
-  },
-  "notes/hz-67/bjj.md": {
-    "sha256": "2c8a2ffb25f28890ae04a2982514c3310dcc9b1d16923ba5186c1fa12ea9634f",
-    "size": 3156,
-    "title": "人工智能的应用：API 申请与安全实践笔记",
-    "headings": [
-      "人工智能的应用：API 申请与安全实践笔记",
-      "一、人工智能的典型应用场景",
-      "二、API 申请流程",
-      ".env 文件（不要提交到 Git）"
-    ]
-  },
-  "notes/zuomz/01-课题深度研究-土壤氮循环.md": {
-    "sha256": "75156dd1dba18b4cccbfd392152c01b88f97278ff7c691720234279c6452b825",
-    "size": 8403,
-    "title": "课题深度研究：以土壤氮循环为例",
-    "headings": [
-      "课题深度研究：以土壤氮循环为例",
-      "一、选题缘起",
-      "二、核心科学问题",
-      "三、土壤氮循环的主要过程",
-      "1. 氮输入"
-    ]
-  },
-  "notes/zuomz/02-社会热点剖析-人工智能与乡村教育公平.md": {
-    "sha256": "ae7dd6eaf5925d407deacc7171809bbe319c1f2d950059ed9565f85390408e90",
-    "size": 9605,
-    "title": "深入剖析社会热点：以人工智能促进乡村教育公平为例",
-    "headings": [
-      "深入剖析社会热点：以人工智能促进乡村教育公平为例",
-      "一、为什么这一主题值得讨论",
-      "二、从课程视角把握问题性质",
-      "三、人工智能可能带来的积极影响",
-      "四、必须正视的现实风险"
-    ]
-  },
-  "notes/zuomz/03-GitHub使用教程.md": {
-    "sha256": "c0b183b07465a81e4ec90196cbef48cf43c46fb5fd8cd8b70ddbefd5ed8c4abb",
-    "size": 6158,
-    "title": "GitHub 使用教程",
-    "headings": [
-      "GitHub 使用教程",
-      "一、GitHub 是什么",
-      "二、注册、登录与安全设置",
-      "三、创建仓库",
-      "四、在网页中新增文件或文件夹"
-    ]
-  },
-  "notes/zuomz/README.md": {
-    "sha256": "04534a1d75ea69c5876b865702de9f31e50de6f6f7c435d89fed833e5936b470",
-    "size": 752,
-    "title": "AI Notes",
-    "headings": [
-      "AI Notes",
-      "使用说明"
-    ]
-  },
-  "notes/zuomz/作业3.2.md": {
-    "sha256": "3bec9ea4010a83a1ad940d6e175f44c74c46c0f77ef232a7096fd4ad682e962c",
-    "size": 10413,
-    "title": "作业 3.2：钙镁磷肥制备水溶性肥料及其在马铃薯上的施用",
-    "headings": [
-      "作业 3.2：钙镁磷肥制备水溶性肥料及其在马铃薯上的施用",
-      "版本一：不使用 SkillsMP",
-      "1. 先把原料变成可滴灌的磷源",
-      "2. 建议的产品形式",
-      "3. 马铃薯全生育期施用方案"
-    ]
-  },
-  "notes/YX-0511/README.md": {
-    "sha256": "a843c9a1882ffd62d8911ff0ee09ee05cfd0221b3fd06839e4024aff467ab9d6",
-    "size": 1481,
-    "title": "人工智能应用笔记",
-    "headings": [
-      "人工智能应用笔记",
-      "🌐 打开在线笔记",
-      "快捷入口",
-      "如何新增笔记",
-      "本地预览（可选）"
-    ]
-  },
-  "notes/YX-0511/requirements.txt": {
-    "sha256": "68a105fdf6840465545d2b0bb092bf358a1a64c7ecb64358c85849a54159ac30",
-    "size": 19,
-    "title": "",
-    "headings": []
-  },
-  "notes/YX-0511/docs/index.md": {
-    "sha256": "464d5e58530f025bf0271e212955b4371d0171a6706d79302cecdf3b1cf418c6",
-    "size": 3437,
-    "title": "课程笔记",
-    "headings": [
-      "课程笔记",
-      "成果展示",
-      "专题笔记",
-      "快速开始"
-    ]
-  },
-  "notes/YX-0511/docs/showcase.md": {
-    "sha256": "26ec76cc61692026a3c35328fcc874e0717bd69d6e8047c1b06fab03ffdb4812",
-    "size": 1114,
-    "title": "成果展示",
-    "headings": [
-      "成果展示",
-      "生日贺卡制作器"
-    ]
-  },
-  "notes/YX-0511/docs/notes/lesson-01-knowing-ai.md": {
-    "sha256": "5445d8a467da9148f5f152836a306d752295e0eaffe6f5ee5b94494b7e08201b",
-    "size": 2231,
-    "title": "第一课：认识 AI 与常见模型",
-    "headings": [
-      "第一课：认识 AI 与常见模型",
-      "背景",
-      "核心内容",
-      "1. 简单认识 AI",
-      "2. 用 AI 服务学习与科研"
-    ]
-  },
-  "notes/YX-0511/docs/notes/lesson-02-deepseek-codex-github.md": {
-    "sha256": "692cf50905441d3b9a90cf65b6c1eb0cc6afca71ee3b534a02dd2f2732f71888",
-    "size": 2487,
-    "title": "第二课：DeepSeek 与 Codex、GitHub 作业与手账网站",
-    "headings": [
-      "第二课：DeepSeek 与 Codex、GitHub 作业与手账网站",
-      "背景",
-      "核心内容",
-      "1. 把 DeepSeek 与 Codex 联系起来",
-      "2. GitHub 注册账号与作业上交"
-    ]
-  },
-  "notes/YX-0511/docs/notes/lesson-03-github-skills.md": {
-    "sha256": "53a42adf100dda3247a6c0347b1a8ede90b048e4286ca8a5dc6f1becf2067f71",
-    "size": 1464,
-    "title": "第三课：GitHub 仓库与 AI Skills",
-    "headings": [
-      "第三课：GitHub 仓库与 AI Skills",
-      "背景",
-      "核心内容",
-      "1. 进一步学习 GitHub",
-      "2. 建立自己的仓库"
-    ]
-  },
-  "notes/YX-0511/docs/notes/models-and-tools.md": {
-    "sha256": "6d081480b8f411fe80f3ea1d9f8859f9b30b3ea54791d2a159334e25b6f9be28",
-    "size": 501,
-    "title": "模型与工具",
-    "headings": [
-      "模型与工具",
-      "大模型",
-      "开发工具",
-      "我的笔记"
-    ]
-  },
-  "notes/YX-0511/docs/notes/prompt-engineering.md": {
-    "sha256": "0a90a9996943af1a0a1cc78189d2c4899d874148db75401c261df4c8341aaee4",
-    "size": 625,
-    "title": "提示词工程",
-    "headings": [
-      "提示词工程",
-      "基本结构",
-      "示例模板",
-      "我的笔记"
-    ]
-  },
-  "notes/YX-0511/docs/notes/resources.md": {
-    "sha256": "52082868c1cc3a9ee637e467d51cd8d1172785bc84f9dda8a6be8390f8ef6ffd",
-    "size": 232,
-    "title": "学习资源",
-    "headings": [
-      "学习资源",
-      "官方文档",
-      "社区与课程"
-    ]
-  },
-  "notes/YX-0511/docs/notes/use-cases.md": {
-    "sha256": "a662c06f8f22272e9478039524bc41ace3843c310e2fab0099c3a26921727846",
-    "size": 278,
-    "title": "应用案例",
-    "headings": [
-      "应用案例",
-      "常见场景",
-      "我的案例"
-    ]
-  },
-  "notes/YX-0511/docs/guide/how-to.md": {
-    "sha256": "e644e29200546c530f9a27262a9786f84231b2c646636d623b4863c030a65adf",
-    "size": 1027,
-    "title": "如何记录笔记",
-    "headings": [
-      "如何记录笔记",
-      "在网页上直接编辑（推荐）",
-      "在本地编辑",
-      "克隆仓库",
-      "新增或编辑 docs 下的 .md 文件后提交"
-    ]
-  },
-  "notes/YX-0511/docs/guide/template.md": {
-    "sha256": "b5b1da1db7165c16b664aab97bcc0f1930393c835a85e1c75a2a09c7b130bf30",
-    "size": 403,
-    "title": "笔记模板",
-    "headings": [
-      "笔记模板",
-      "标题",
-      "背景",
-      "核心内容",
-      "要点一"
-    ]
-  },
-  "notes/pxbxyw/README.md": {
-    "sha256": "b08e5bc6b0599c03906b8262b3113b3c88256ee3f6be8c618c0bfadec15ad6a6",
-    "size": 5290,
-    "title": "知补 AI 学习笔记",
-    "headings": [
-      "知补 AI 学习笔记",
-      "课程笔记内容",
-      "功能",
-      "本地运行",
-      "部署到 GitHub Pages"
-    ]
-  },
-  "notes/pxbxyw/项目说明.txt": {
-    "sha256": "9e9f0d19597fc2e5e60fb6a60ebcb9daa18c0b98bd59c052a91deff611b344ff",
-    "size": 539,
-    "title": "",
-    "headings": []
-  },
-  "notes/ymh-youcai/README.md": {
-    "sha256": "ecded6e8653e1e352c5eee9509be36694605a9ba0424a0264a7847b02a534188",
-    "size": 1554,
-    "title": "AI 应用学习笔记 📒",
-    "headings": [
-      "AI 应用学习笔记 📒",
-      "内容板块",
-      "技术说明",
-      "本地预览",
-      "或"
-    ]
-  },
-  "notes/YWK200476/README.md": {
-    "sha256": "f7bf548eb59bb62d9d22c86e86b5027399fc04b3f85f7032c4044dbba194873a",
-    "size": 5769,
-    "title": "人工智能应用学习笔记",
-    "headings": [
-      "人工智能应用学习笔记",
-      "项目网站",
-      "提交信息",
-      "学习目标",
-      "知识地图"
-    ]
-  },
-  "notes/YWK200476/docs/01-AI应用全景与开发流程.md": {
-    "sha256": "5ac56c2c95518f10909cab5c4bd7b49e1bd03dddd5994f98080e7cc7a7417d6c",
-    "size": 6991,
-    "title": "第一章：AI 应用全景与开发流程",
-    "headings": [
-      "第一章：AI 应用全景与开发流程",
-      "1.1 什么是人工智能应用",
-      "常见概念层级",
-      "AI 应用的典型类型",
-      "1.2 AI 应用开发的完整流程"
-    ]
-  },
-  "notes/YWK200476/docs/02-大模型与提示工程.md": {
-    "sha256": "60ee797daaed5acea19a1762c0c5399c49b3317c7ff4dbb1af2426395bafdf5c",
-    "size": 5713,
-    "title": "第二章：大模型基础与提示工程",
-    "headings": [
-      "第二章：大模型基础与提示工程",
-      "2.1 大语言模型在做什么",
-      "2.2 影响输出的常见参数",
-      "2.3 一个好提示词的结构",
-      "基础模板"
-    ]
-  },
-  "notes/YWK200476/docs/03-RAG检索增强生成.md": {
-    "sha256": "efc7655eb61a0606530a8c331d7d694bb3771feb57c7a960e08fc7246ade2bf2",
-    "size": 6926,
-    "title": "第三章：RAG 检索增强生成",
-    "headings": [
-      "第三章：RAG 检索增强生成",
-      "3.1 为什么需要 RAG",
-      "3.2 RAG 的基本流程",
-      "离线阶段：建立知识库",
-      "在线阶段：回答问题"
-    ]
-  },
-  "notes/YWK200476/docs/04-AI-Agent与工具调用.md": {
-    "sha256": "bd8722fcfb890c999209c6877b1bac46b4ca055d8d43e76ea0ac25e57bdc12ee",
-    "size": 5760,
-    "title": "第四章：AI Agent 与工具调用",
-    "headings": [
-      "第四章：AI Agent 与工具调用",
-      "4.1 Agent 与普通问答的区别",
-      "4.2 Agent 的关键组成",
-      "4.3 工具调用（Function Calling）",
-      "工具设计的五个原则"
-    ]
-  },
-  "notes/YWK200476/docs/05-模型评估与安全合规.md": {
-    "sha256": "52c153a1cdc71c513258b3d63dbfb57a92d7302e523a4db4df31206ece38fddf",
-    "size": 5398,
-    "title": "第五章：模型评估与安全合规",
-    "headings": [
-      "第五章：模型评估与安全合规",
-      "5.1 为什么评估是 AI 应用的核心",
-      "5.2 评估集的设计",
-      "5.3 常见评估指标",
-      "任务指标"
-    ]
-  },
-  "notes/YWK200476/docs/06-应用工程化与部署.md": {
-    "sha256": "5046213d27491877acef390c2831e199f10cc3483d3a665bfd17f4a11d376d52",
-    "size": 4904,
-    "title": "第六章：AI 应用工程化与部署",
-    "headings": [
-      "第六章：AI 应用工程化与部署",
-      "6.1 从原型到生产",
-      "6.2 延迟优化",
-      "6.3 成本优化",
-      "6.4 可观测性"
-    ]
-  },
-  "notes/YWK200476/docs/07-课堂记录与案例分析.md": {
-    "sha256": "bc1d7a74ac025f2a1068c973855923f6148705851784b2ce643bc5e1f2c43eee",
-    "size": 8557,
-    "title": "第七章：课堂记录与案例分析",
-    "headings": [
-      "第七章：课堂记录与案例分析",
-      "7.1 课程知识主线",
-      "7.2 课堂日志",
-      "第一次课",
-      "第二次课"
-    ]
-  },
-  "notes/YWK200476/examples/prompt_templates.md": {
-    "sha256": "4e8920f383ffc3d4f7aa38ceb2069cbfeb04bb0802797774446bde0b07208d52",
-    "size": 3033,
-    "title": "常用提示词模板",
-    "headings": [
-      "常用提示词模板",
-      "1. 课程资料问答",
-      "2. 结构化信息抽取",
-      "3. 答案质量评估",
-      "4. 工具调用决策"
-    ]
-  },
-  "notes/YWK200476/homework/作业报告.md": {
-    "sha256": "3455ae1b2858fc6c537026b0e32f845e8de0bba0d5520dfcb89aa5f944e5dd18",
-    "size": 13982,
-    "title": "人工智能应用学习笔记与案例分析",
-    "headings": [
-      "人工智能应用学习笔记与案例分析",
-      "封面信息",
-      "摘要",
-      "一、课程学习概述",
-      "1.1 从模型能力到应用系统"
-    ]
-  },
-  "notes/YWK200476/homework/作业说明.md": {
-    "sha256": "97e7cddd6bd679ac25beee1fc9555ff47c3ddd59e1d237bb4d4e156a561f22eb",
-    "size": 2472,
-    "title": "作业说明",
-    "headings": [
-      "作业说明",
-      "一、作业名称",
-      "二、作业目标",
-      "三、提交内容",
-      "四、报告建议结构"
-    ]
-  },
-  "notes/yymmzxf01/README.md": {
-    "sha256": "086aa36da56e38083bcab7ad33d9ecc0a241640d788e5b52d421ca75f38c80d8",
-    "size": 1756,
-    "title": "人工智能课程笔记",
-    "headings": [
-      "人工智能课程笔记",
-      "网页版课程笔记",
-      "目录结构",
-      "GitHub Pages",
-      "记录约定"
-    ]
-  },
-  "notes/yymmzxf01/notes/00-课堂笔记模板.md": {
-    "sha256": "6f31c6a9b7f976aca796a374522064d3f777fd0dc081910d51f517f4565d8d8c",
-    "size": 535,
-    "title": "课堂笔记标题",
-    "headings": [
-      "课堂笔记标题",
-      "本次课目标",
-      "核心概念",
-      "课堂要点",
-      "示例与推导"
-    ]
-  },
-  "notes/yymmzxf01/notes/2026-12-09-deepseek-api-codex-cli-github-skills.md": {
-    "sha256": "25ab9c23a7f3d4b7fd2f26972248b1414b4a30bf0879efe6ad1a6b00c9f0b37d",
-    "size": 6431,
-    "title": "人工智能应用｜第 1、2 讲课程学习笔记",
-    "headings": [
-      "人工智能应用｜第 1、2 讲课程学习笔记",
-      "课程概述",
-      "第 1 讲：DeepSeek API + Codex CLI 生成网页",
-      "课程目标",
-      "核心概念"
-    ]
-  },
-  "notes/yymmzxf01/notes/README.md": {
-    "sha256": "10199c54e9b72bc20b7165232ca9d6039ac0e1e7c5d42a38f61b171d1512a975",
-    "size": 588,
-    "title": "课程笔记索引",
-    "headings": [
-      "课程笔记索引",
-      "笔记列表",
-      "建议分类"
-    ]
-  },
-  "notes/zlf5735/index.html": {
-    "sha256": "178789c5b4b979c82e84d9163a66b892a95ece38c17eb5f50506172f8ddfd3ae",
-    "size": 17170,
-    "title": "人工智能应用课程笔记",
-    "headings": [
-      "人工智能应用课程笔记",
-      "课程目录",
-      "1. 人工智能的发展",
-      "2. 人工智能在学术中的应用",
-      "3. 配置 DeepSeek API Key"
-    ]
-  },
-  "notes/Molly-C26/index.html": {
-    "sha256": "e02ccb2f6ba0c1fd2c0da131bd6531c17f5ffcfd0571b5f101a743c33d73eb20",
-    "size": 17550,
-    "title": "AI 实操手册 · 人工智能应用",
-    "headings": [
-      "接入 DeepSeek用 GitHub 发布网站",
-      "期末复习 · 三项课堂操作",
-      "卫星图上最热的地方，走过去也最热吗？"
-    ]
-  },
-  "notes/Yingxinxin4211/README.md": {
-    "sha256": "a766d4296cef144d6e336bc9c8cf7f816883666bbf1aea8fed6be711a5b5d5b5",
-    "size": 917,
-    "title": "青岚笔记",
-    "headings": [
-      "青岚笔记",
-      "功能",
-      "本地预览",
-      "部署",
-      "添加笔记"
-    ]
-  },
-  "notes/jiaZ-huo/README.md": {
-    "sha256": "d24d82548effebac2572a9c9ef78bb8c11c53455a232cfc5d73e7f390eff1a47",
-    "size": 1592,
-    "title": "AI 学习现场",
-    "headings": [
-      "AI 学习现场",
-      "打开方式",
-      "页面内容",
-      "如何改成自己的笔记",
-      "发布到 GitHub Pages"
-    ]
-  },
-  "notes/283030058/README.md": {
-    "sha256": "363c01faeccddca2e3787caa932a583a4ea9689eec93bed8e4d9977b3bbe01e0",
-    "size": 1681,
-    "title": "applicableai.notes",
-    "headings": [
-      "applicableai.notes",
-      "在线访问",
-      "本地预览",
-      "GitHub Pages",
-      "自定义域名"
-    ]
-  },
-  "notes/Luochen-zxj/README.md": {
-    "sha256": "a19a5c826403b364b9228bda2f2e4ceb1f7c32912b3f511c19c47f6c39f099f2",
-    "size": 2906,
-    "title": "AI 学习台",
-    "headings": [
-      "AI 学习台",
-      "功能",
+      "AI 学习档案",
       "使用",
-      "数据与备份",
-      "快捷键"
-    ]
-  },
-  "notes/mahanzhang/README.md": {
-    "sha256": "0b116b7d095d4c578dbdcea8084d768d508a2972b9bd578bd3e5ea15fcae04ad",
-    "size": 1135,
-    "title": "AI 人工智能课程笔记（资源环境主题）",
-    "headings": [
-      "AI 人工智能课程笔记（资源环境主题）",
-      "在线访问",
-      "内容概览",
-      "目录结构"
-    ]
-  },
-  "notes/mahanzhang/课程笔记/01-第一课-理论指导与AI认知.md": {
-    "sha256": "19674333da0fad1c316e47b821d69d30e4c95de9436f1b647544f868efb60863",
-    "size": 1054,
-    "title": "第一课 · 理论指导：认识 AI 与明确方向",
-    "headings": [
-      "第一课 · 理论指导：认识 AI 与明确方向",
-      "课程性质",
-      "认识市面上常见的 AI 及其发展",
-      "结合课题，让 AI 给出研究方向与课程目标",
-      "本课核心要点"
-    ]
-  },
-  "notes/mahanzhang/课程笔记/02-第二课-DeepSeek与Codex协作及GitHub入门.md": {
-    "sha256": "cf7166c2bc79c072544cb168ae02ba5633a47c0fa1d3ef7e333a1b353ada7a3f",
-    "size": 1340,
-    "title": "第二课 · DeepSeek × Codex 与 GitHub 入门",
-    "headings": [
-      "第二课 · DeepSeek × Codex 与 GitHub 入门",
-      "1. 如何将 DeepSeek 与 Codex 联系在一起",
-      "2. 注册 GitHub 并完成作业上交",
-      "3. 制作手账相关内容的网站",
-      "第二课小结"
-    ]
-  },
-  "notes/mahanzhang/课程笔记/03-第三课-GitHub使用教学与作业二部署.md": {
-    "sha256": "f885337165b5b982b46591fc00658600e1e32274b09f584b31115148971e203e",
-    "size": 911,
-    "title": "第三课 · GitHub 使用教学与作业二部署",
-    "headings": [
-      "第三课 · GitHub 使用教学与作业二部署",
-      "1. GitHub 使用教学",
-      "2. 人工智能应用笔记",
-      "3. 上传并部署",
-      "本次完成的操作清单"
-    ]
-  },
-  "notes/mahanzhang/课程笔记/README.md": {
-    "sha256": "a52a816b7fe076831b70de8504114c7e32c5a1aa5cba5c1e9392a9291b92586d",
-    "size": 445,
-    "title": "课程笔记文件夹",
-    "headings": [
-      "课程笔记文件夹"
-    ]
-  },
-  "notes/yuanyuanranran/README.md": {
-    "sha256": "d0274fde0252a2d206ebecbb208f9d40fa5d7f5ee047c61de6134c60277cf8c5",
-    "size": 944,
-    "title": "课记 · 课程笔记",
-    "headings": [
-      "课记 · 课程笔记",
-      "使用",
-      "快捷键"
-    ]
-  },
-  "notes/liuwenjun6666/CONVERSATION.md": {
-    "sha256": "f4f3390b0653f2987e42615fe5c269ac14248cfaf36e5f2a318cbbf5abf2e8a0",
-    "size": 1633,
-    "title": "本次对话成果",
-    "headings": [
-      "本次对话成果",
-      "需求",
-      "已完成",
-      "技术方案",
-      "目录说明"
-    ]
-  },
-  "notes/liuwenjun6666/README.md": {
-    "sha256": "094c84043b1cbfa3867699917013bf587c5a9488985f8eed10e720a6bdfceb00",
-    "size": 1773,
-    "title": "人工智能应用 · 课程笔记网站",
-    "headings": [
-      "人工智能应用 · 课程笔记网站",
-      "在线访问",
       "功能",
-      "运行",
-      "目录结构"
-    ]
-  },
-  "notes/SDA-96/index.html": {
-    "sha256": "5fb3f2ffa03052e5ee393bb7e9006a16e187d181a01b3aaec3fad20ebc5aa629",
-    "size": 24968,
-    "title": "人工智能应用｜课程笔记与期末复习",
-    "headings": [
-      "把资料，变成自己的知识资产。",
-      "一条从信息到作品的路线",
-      "先学会向世界要知识",
-      "再把知识留下",
-      "在电脑里打通模型接口"
-    ]
-  },
-  "notes/SDA-96/review.html": {
-    "sha256": "598417a576c79bd864680e638d7d7c92f3c873bdf95e60e3d7341dac9d700acc",
-    "size": 38846,
-    "title": "期末复习｜人工智能应用课程笔记",
-    "headings": [
-      "不背额外内容，先把课上真正学过的讲清楚。",
-      "用三轮复习，避免“看过但不会”",
-      "六个模块，一条从信息到作品的路线",
-      "16 个必会点，要能用自己的话解释",
-      "五组容易混淆的内容"
-    ]
-  },
-  "notes/LuraVoyager/README.md": {
-    "sha256": "ea203a98717b8f34c3974e3a9fa75753be651634ceab2b3387f8ae8b4274c736",
-    "size": 2079,
-    "title": "人工智能应用学习手记",
-    "headings": [
-      "人工智能应用学习手记",
-      "打开网站",
-      "主要功能",
-      "在线发布",
-      "内容边界"
-    ]
-  },
-  "notes/smq-lyh/README.md": {
-    "sha256": "7621b6046c540d58fdace28aeea319a28fba16bc5886aa548906f68daa54b9c8",
-    "size": 429,
-    "title": "ai-learning-notes",
-    "headings": [
-      "ai-learning-notes",
-      "项目简介",
-      "内容结构",
-      "项目特色",
-      "作者"
+      "部署到 GitHub Pages",
+      "数据说明"
     ]
   },
   "notes/GPT-design-123/CONTRIBUTING.md": {
@@ -2462,127 +2468,64 @@
       "项目 1：表格分类基线"
     ]
   },
-  "notes/4277389/AI Applied Notes.md.txt": {
-    "sha256": "97351931af4a5b27cafe85848fcc2e3daf08a6e9af192bc4506797c8b7bbccbf",
-    "size": 5213,
-    "title": "AI Applied Notes - Lesson 1",
+  "notes/jiaZ-huo/README.md": {
+    "sha256": "d24d82548effebac2572a9c9ef78bb8c11c53455a232cfc5d73e7f390eff1a47",
+    "size": 1592,
+    "title": "AI 学习现场",
     "headings": [
-      "AI Applied Notes - Lesson 1",
-      "课题分享与AI研究检索",
-      "一、课程主题",
-      "二、学习目标",
-      "三、课堂内容"
+      "AI 学习现场",
+      "打开方式",
+      "页面内容",
+      "如何改成自己的笔记",
+      "发布到 GitHub Pages"
     ]
   },
-  "notes/4277389/README.md": {
-    "sha256": "e4912f6dda80c263fad36ba538d4c5f4fb148ce0e01cc96d9d5f9094100baf2d",
-    "size": 50,
-    "title": "AI-Applied-notes",
+  "notes/Jyy266/README.md": {
+    "sha256": "8c1bda4c80da4cef67fdcaa9d8acdba2992795f04ef9575e708fe426a4207893",
+    "size": 3984,
+    "title": "人工智能应用 · 高春辉老师课程学习笔记",
     "headings": [
-      "AI-Applied-notes"
-    ]
-  },
-  "notes/mianmiangood/1234/ai-notes-app/README.md": {
-    "sha256": "b85b0986ab3075b8be04e77ef68167a3cc91f0b3bba9e15fde48a9e52eb96427",
-    "size": 3157,
-    "title": "🧠 AI 研习笔记 · 人工智能与应用",
-    "headings": [
-      "🧠 AI 研习笔记 · 人工智能与应用",
-      "✨ 功能特性",
-      "🚀 快速开始",
-      "🌐 部署到 GitHub Pages",
-      "🗂️ 项目结构"
-    ]
-  },
-  "notes/Jyjy-art/README.md": {
-    "sha256": "16f91ce6cfb406cc7e38504a8765a69f0b29067f619f0260a7ccca904e8f1ca3",
-    "size": 1012,
-    "title": "applicableai.notes",
-    "headings": [
-      "applicableai.notes",
-      "本地预览",
-      "部署",
-      "内容原则"
-    ]
-  },
-  "notes/lin-sco03/README.md": {
-    "sha256": "6a2f85a8e9aa3ac1d2074514a753d2735d1c292d0aa1072d5c7dc5260ad7bdeb",
-    "size": 1199,
-    "title": "人工智能课堂笔记本",
-    "headings": [
-      "人工智能课堂笔记本",
-      "在线使用",
-      "功能",
-      "使用",
-      "数据说明"
-    ]
-  },
-  "notes/lin-sco03/使用说明.md": {
-    "sha256": "e4181170364871a18f33cd94f96843f3ebedf27d00705cf72db5298380e1b95d",
-    "size": 891,
-    "title": "人工智能课堂笔记本",
-    "headings": [
-      "人工智能课堂笔记本",
-      "建议的记录方式",
-      "数据与导出"
-    ]
-  },
-  "notes/WHuI66/index.html": {
-    "sha256": "a6c78ba71216fbb026bb2ba5d3d4fb0056f2e839162654763e4341bcd818b89f",
-    "size": 21452,
-    "title": "人工智能应用 · 学习笔记",
-    "headings": [
-      "从理解 AI，到让想法成为作品。",
-      "认识人工智能：从概念到使用场景",
-      "接入 API，让 Codex 协助完成网页",
-      "认识 Skills：把经验写成可复用的方法",
-      "把“用过”变成“理解了”"
-    ]
-  },
-  "notes/134343510/README.md": {
-    "sha256": "6559afc8d80d8ab8e6f7b615a542c0e1aaf6f059a0fbac9b65f2370e144fcafb",
-    "size": 1373,
-    "title": "从模型到公开网页｜人工智能应用课程学习笔记",
-    "headings": [
-      "从模型到公开网页｜人工智能应用课程学习笔记",
-      "文件说明",
-      "发布到 GitHub Pages",
-      "发布前检查",
-      "仓库建议描述"
-    ]
-  },
-  "notes/hjdf1/README.md": {
-    "sha256": "284ca055a6929c65534543b60d9c3a02cadfee3f3a5bcd1a6d6df24b4f27ffe8",
-    "size": 22108,
-    "title": "《人工智能应用》课程笔记",
-    "headings": [
-      "《人工智能应用》课程笔记",
-      "项目特色",
-      "目录",
-      "一、认识 DeepSeek",
-      "1. DeepSeek 是什么"
-    ]
-  },
-  "notes/huyufeng09/index.html": {
-    "sha256": "f851658fc7050180823b51bda77973e99fa00624cc24266b24a6bc43045a9a4c",
-    "size": 103955,
-    "title": "人工智能应用笔记",
-    "headings": [
-      "人工智能应用笔记",
-      "从一篇新笔记开始",
-      "删除这篇笔记？"
-    ]
-  },
-  "notes/cyx033/README.md": {
-    "sha256": "af47bd143deeb2ebbe65a461b7171c06630ba0e6c158a0b4bd5d454558d9a6fb",
-    "size": 2129,
-    "title": "知序 · AI 课堂笔记",
-    "headings": [
-      "知序 · AI 课堂笔记",
+      "人工智能应用 · 高春辉老师课程学习笔记",
       "在线访问",
-      "如何打开",
-      "已包含的功能",
-      "如何换成老师实际讲的内容"
+      "本次扩充内容",
+      "直接使用",
+      "已包含的功能"
+    ]
+  },
+  "notes/Jyy266/docs/课堂原始记录与待确认事项.md": {
+    "sha256": "ad2b6928fa241f848331521a3b15e8ab1afab30ed9e8f3c64183f1cf93134e7e",
+    "size": 1944,
+    "title": "课堂原始记录与待确认事项",
+    "headings": [
+      "课堂原始记录与待确认事项",
+      "已确认事实",
+      "课程信息",
+      "第一节课",
+      "第二节课"
+    ]
+  },
+  "notes/Jyy266/docs/课程学习路线与实践任务.md": {
+    "sha256": "28ec85faeb8ea1cfadc3a6f013645927c2149c9520e4a67d4ab2d0bfd640bf5a",
+    "size": 6980,
+    "title": "课程学习路线与实践任务",
+    "headings": [
+      "课程学习路线与实践任务",
+      "一、学习地图",
+      "二、第一章：AI 工具与任务选择",
+      "核心概念",
+      "工具选择方法"
+    ]
+  },
+  "notes/Jyy266/docs/资料整理与录题指南.md": {
+    "sha256": "043f10f0cfdb15d9d4f2b7b1334b6a77a85157d4354ff841c893f1c16e5f97b1",
+    "size": 3258,
+    "title": "课堂资料整理与录题指南",
+    "headings": [
+      "课堂资料整理与录题指南",
+      "零、内容原则",
+      "一、一章笔记该写什么",
+      "二、题目录入规范",
+      "单选题"
     ]
   },
   "notes/lst-1019/README.md": {
@@ -2597,428 +2540,485 @@
       "1. 创建仓库"
     ]
   },
-  "notes/ZhangDiudiu-jfl/COURSE-MAP.md": {
-    "sha256": "61fa7699999534d5b975cff53d7151c5a52d52a672d9bfecf9feada1ad69a6c3",
-    "size": 3642,
-    "title": "课程地图与学习计划",
+  "notes/Yuua123/CONTENT_GUIDE.md": {
+    "sha256": "48a1243b9bbdfb732a3e59f8c0368920dcc8d8b287e8dee098eaae90c1bb5d99",
+    "size": 2040,
+    "title": "内容与写作规范",
     "headings": [
-      "课程地图与学习计划",
-      "总目标",
-      "模块安排",
-      "每周学习循环",
-      "两种完成路线"
+      "内容与写作规范",
+      "基本原则",
+      "文件命名",
+      "学习状态",
+      "Front Matter"
     ]
   },
-  "notes/ZhangDiudiu-jfl/README.md": {
-    "sha256": "6508d14ff595714b9415169df8e092d3d4aad647149a7662b02ad81597bd5ca9",
-    "size": 4603,
-    "title": "人工智能应用：从提示词到可落地的 AI 产品",
+  "notes/Yuua123/README.md": {
+    "sha256": "c7545de324f013d745eef350814235763937557da2e94b11c025d787d76f765c",
+    "size": 3189,
+    "title": "AI 应用课程学习笔记",
     "headings": [
-      "人工智能应用：从提示词到可落地的 AI 产品",
+      "AI 应用课程学习笔记",
+      "在线浏览",
+      "内容入口",
+      "目录结构",
+      "本地预览"
+    ]
+  },
+  "notes/Yuua123/ROADMAP.md": {
+    "sha256": "338449ee4637f89271520c67230029579fb82fd20fe1e06c50157df309004ddd",
+    "size": 886,
+    "title": "学习路线",
+    "headings": [
+      "学习路线",
+      "总体规划",
+      "学习状态说明"
+    ]
+  },
+  "notes/Yuua123/requirements-docs.txt": {
+    "sha256": "d5965d006a0ae2b3a90bb883c1533d7ac10a35c17187105ce576e2c6840f8a44",
+    "size": 76,
+    "title": "",
+    "headings": []
+  },
+  "notes/Yuua123/templates/lab-note.md": {
+    "sha256": "b72575a42df59c1e3f9dbbe35f5b507ddf43579eb56d39227a24cde6d8f68ddf",
+    "size": 833,
+    "title": "TODO",
+    "headings": [
+      "TODO",
+      "实验目标",
+      "环境要求",
+      "前置条件",
+      "实现步骤"
+    ]
+  },
+  "notes/Yuua123/templates/lecture-note.md": {
+    "sha256": "bcfc530c23909ae9d1b5a03cd8b447f000601bbb5b83775fbe257f313591af13",
+    "size": 954,
+    "title": "TODO",
+    "headings": [
+      "TODO",
+      "一句话总结",
       "学习目标",
-      "课程地图",
-      "推荐学习节奏",
-      "如何使用这套笔记"
+      "核心概念",
+      "概念一"
     ]
   },
-  "notes/ZhangDiudiu-jfl/resources.md": {
-    "sha256": "297997f3ccc2a2ef9f1e774767f34e553c9d1a6b3d9dca11030269fcb6852cc5",
-    "size": 1855,
+  "notes/Yuua123/templates/paper-note.md": {
+    "sha256": "34a011acd3986415e7b7f7eb3067dcb7841a86bc21c23f2be903cb4f11ef3ecd",
+    "size": 722,
+    "title": "TODO",
+    "headings": [
+      "TODO",
+      "论文信息",
+      "研究问题",
+      "核心方法",
+      "关键实验"
+    ]
+  },
+  "notes/Yuua123/templates/project-note.md": {
+    "sha256": "a034d264a9bd0bb2fe2f5eb82ffce5ca699d22237c667f4a45bbf1799a89afb2",
+    "size": 902,
+    "title": "TODO",
+    "headings": [
+      "TODO",
+      "项目背景",
+      "用户需求",
+      "技术方案",
+      "数据与隐私"
+    ]
+  },
+  "notes/Yuua123/templates/weekly-review.md": {
+    "sha256": "26ddb36f9653bf96038809f066b7c70110d5565ff5b25ef1f53d3cc81a73d29c",
+    "size": 404,
+    "title": "本周学习复盘",
+    "headings": [
+      "本周学习复盘",
+      "本周完成内容",
+      "关键收获",
+      "遇到的问题",
+      "尚未理解的概念"
+    ]
+  },
+  "notes/Yuua123/docs/index.md": {
+    "sha256": "7f0d7fdcef5820b16967bebd117bfcb714f33ca6c81bb914013386f8f383f2a3",
+    "size": 781,
+    "title": "AI 应用课程学习笔记",
+    "headings": [
+      "AI 应用课程学习笔记",
+      "从这里开始",
+      "使用方式"
+    ]
+  },
+  "notes/Yuua123/docs/roadmap.md": {
+    "sha256": "98fcad8ea1d83f339124c1a0669761ce5960fbd461e7194bc79510e40a52e3f2",
+    "size": 927,
+    "title": "学习路线",
+    "headings": [
+      "学习路线",
+      "学习进度",
+      "状态说明",
+      "规划建议"
+    ]
+  },
+  "notes/Yuua123/docs/resources/index.md": {
+    "sha256": "297c89fafc1ef5aaae3484ba918e123188834c0646db4369b5dba53d474a3a61",
+    "size": 452,
     "title": "参考资料",
     "headings": [
       "参考资料",
-      "课程与路线图",
-      "技术文档",
-      "评估与安全",
-      "如何选择资料"
+      "当前状态",
+      "记录规范"
     ]
   },
-  "notes/ZhangDiudiu-jfl/project/README.md": {
-    "sha256": "0fb2580f491f73e0ec39510d35d3b3cb621c1aba0e9b3a307768f8b2de7e3e36",
-    "size": 1502,
-    "title": "结课项目模板",
+  "notes/Yuua123/docs/labs/index.md": {
+    "sha256": "f9b29d25fb38265bc70289ef7a1c6b00dbeb6a04d0ec949207fdafbc66d556ac",
+    "size": 521,
+    "title": "代码实验",
     "headings": [
-      "结课项目模板",
-      "项目名称",
-      "一页说明",
-      "用户问题",
-      "产品方案"
+      "代码实验",
+      "当前状态",
+      "添加实验"
     ]
   },
-  "notes/ZhangDiudiu-jfl/notes/01-foundations.md": {
-    "sha256": "0f1a760e02cbc0045651f07d87dc9694220928fa798a78817d14db972577ee0f",
-    "size": 6479,
-    "title": "模块 01：从业务问题到 AI 应用",
+  "notes/Yuua123/docs/notes/index.md": {
+    "sha256": "1a6282dc61c1041d2328176a23e0a360933603f25630de87accd5cc51bd02cf9",
+    "size": 499,
+    "title": "课程笔记",
     "headings": [
-      "模块 01：从业务问题到 AI 应用",
-      "先修检查",
+      "课程笔记",
+      "当前状态",
+      "添加笔记"
+    ]
+  },
+  "notes/Yuua123/docs/projects/index.md": {
+    "sha256": "8d1d05b2436e3191af22198d87b7c9aaa1e1f5a3bae7bc1b71ab78455bfb4d17",
+    "size": 498,
+    "title": "项目记录",
+    "headings": [
+      "项目记录",
+      "当前状态",
+      "添加项目"
+    ]
+  },
+  "notes/huyufeng09/index.html": {
+    "sha256": "f851658fc7050180823b51bda77973e99fa00624cc24266b24a6bc43045a9a4c",
+    "size": 103955,
+    "title": "人工智能应用笔记",
+    "headings": [
+      "人工智能应用笔记",
+      "从一篇新笔记开始",
+      "删除这篇笔记？"
+    ]
+  },
+  "notes/liuhui0207/README.md": {
+    "sha256": "bef71af15113931dc67ea58b0ff956e0e95ad1cfcf285d66e097ef965118e5b1",
+    "size": 1516,
+    "title": "人工智能应用的课程笔记",
+    "headings": [
+      "人工智能应用的课程笔记",
+      "第一次课：Codex 连接 DeepSeek",
       "学习目标",
-      "1. AI 应用不等于聊天框",
-      "2. 常见应用类型"
+      "操作步骤",
+      "重点与难点"
     ]
   },
-  "notes/ZhangDiudiu-jfl/notes/02-prompting.md": {
-    "sha256": "769496b7a7026248e285774cd2b29ec264a3ae9a254f9f4cc1d8a170a5bddeaf",
-    "size": 5911,
-    "title": "模块 02：提示词、上下文与结构化输出",
-    "headings": [
-      "模块 02：提示词、上下文与结构化输出",
-      "先修检查",
-      "学习目标",
-      "1. 提示词的六个组成",
-      "2. 指令应具体且可检验"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/03-rag.md": {
-    "sha256": "a08d621efe6d74e598e6fb460e4bdce9ebbeb78b445290b17e02e6f674602e7c",
-    "size": 6110,
-    "title": "模块 03：RAG 与知识库问答",
-    "headings": [
-      "模块 03：RAG 与知识库问答",
-      "先修检查",
-      "学习目标",
-      "1. RAG 解决什么问题",
-      "2. 完整流程"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/04-agents.md": {
-    "sha256": "fac45f165d6e4750de978822f6e5dfccb49f203828ac981706d9fb42e754d959",
-    "size": 5388,
-    "title": "模块 04：工具调用、工作流与智能体",
-    "headings": [
-      "模块 04：工具调用、工作流与智能体",
-      "先修检查",
-      "学习目标",
-      "1. 三个容易混淆的概念",
-      "函数调用"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/05-multimodal.md": {
-    "sha256": "560ca3d84a39b2180535084bef4456ad4083bf0bc2b715721f11a337fb0ca09a",
-    "size": 5584,
-    "title": "模块 05：多模态与自动化",
-    "headings": [
-      "模块 05：多模态与自动化",
-      "先修检查",
-      "学习目标",
-      "1. 多模态应用的基本结构",
-      "2. 常见场景"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/06-evaluation.md": {
-    "sha256": "e6fdd8f2414853c3bbe576e612177f70282a6fae9c95da76c076be66a798fd92",
-    "size": 6028,
-    "title": "模块 06：评估与可观测性",
-    "headings": [
-      "模块 06：评估与可观测性",
-      "先修检查",
-      "学习目标",
-      "1. 为什么“看起来不错”不够",
-      "2. 评估集的组成"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/07-production.md": {
-    "sha256": "7e173853988c5962afadbfc19e37f21581bb51c8a2cd07cc487e199c3adcabff",
-    "size": 5973,
-    "title": "模块 07：安全、隐私与产品化",
-    "headings": [
-      "模块 07：安全、隐私与产品化",
-      "先修检查",
-      "学习目标",
-      "1. 威胁模型",
-      "提示词注入"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/notes/08-capstone.md": {
-    "sha256": "363f6159fae3ab88ef87ee83503db5eee02ec72b8fc76e22e59f885187cb36f2",
-    "size": 4464,
-    "title": "模块 08：结课项目——企业知识助手",
-    "headings": [
-      "模块 08：结课项目——企业知识助手",
-      "项目目标",
-      "用户故事",
-      "最小功能",
-      "必须完成"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/templates/launch-checklist.md": {
-    "sha256": "6db075372bcb8efb7d695a8b4c14ee8550ef954c877d8007c5f142c3186a3f06",
-    "size": 1715,
-    "title": "AI 应用上线检查清单",
-    "headings": [
-      "AI 应用上线检查清单",
-      "1. 产品边界",
-      "2. 数据",
-      "3. 权限与安全",
-      "4. 质量"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/templates/learning-log.md": {
-    "sha256": "bde4f5a5a428ba8defefcc5402b952f6b3eaef7ecefa5907cd419c5fad55d4e1",
-    "size": 555,
-    "title": "学习日志",
-    "headings": [
-      "学习日志",
-      "模块信息",
-      "学习目标",
-      "已有知识",
-      "关键概念"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/templates/problem-card.md": {
-    "sha256": "ee41ca3aee83a69b6c1e111e5e9d505f3fa5a26fc52ee5df4f834113f3fa5dbd",
-    "size": 1076,
-    "title": "AI 应用问题定义卡",
-    "headings": [
-      "AI 应用问题定义卡",
-      "1. 用户与场景",
-      "2. 任务",
-      "3. 基线",
-      "4. 成功指标"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/templates/prompt-comparison.md": {
-    "sha256": "cf0bf40c248354cb7cfb51e61d4454abf2a78687a406e2ab2eafa4154d683902",
-    "size": 673,
-    "title": "提示词版本对比",
-    "headings": [
-      "提示词版本对比",
-      "任务",
-      "测试集",
-      "错误分类",
-      "下一轮修改"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/templates/workflow-canvas.md": {
-    "sha256": "e9354463854c667728728b287f8ae76dedceee1d66a56485515c65eec2c3d5c9",
-    "size": 733,
-    "title": "AI 工作流画布",
-    "headings": [
-      "AI 工作流画布",
-      "目标",
-      "流程",
-      "步骤",
-      "工具"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/exercises/answer-notes.md": {
-    "sha256": "045666d428cc16fee0970bfbf2c78f74832dac1277d1a4b65124e5f6f2717315",
-    "size": 1583,
-    "title": "综合练习提示",
-    "headings": [
-      "综合练习提示",
-      "A. 问题定义",
-      "B. 提示词设计",
-      "C. RAG 故障定位",
-      "D. 工作流"
-    ]
-  },
-  "notes/ZhangDiudiu-jfl/exercises/quiz.md": {
-    "sha256": "f1ece9c0bcd93ad44743a6187837b040a703c57c9d1b406ca0eede8cd9cf4209",
-    "size": 1511,
-    "title": "综合练习",
-    "headings": [
-      "综合练习",
-      "A. 问题定义",
-      "B. 提示词设计",
-      "C. RAG 故障定位",
-      "D. 工作流与智能体"
-    ]
-  },
-  "notes/sun123026/README.md": {
-    "sha256": "82f915abd8e396c0f38cb716252649110be9500b7f8a7049e0f7120d1a4587a3",
-    "size": 1507,
-    "title": "拾课 · 课程笔记",
-    "headings": [
-      "拾课 · 课程笔记",
-      "当前内容",
-      "功能",
-      "本地预览",
-      "修改笔记"
-    ]
-  },
-  "notes/wzHan489/README.md": {
-    "sha256": "a491920360e66b569f4ef06a8578f9a54ad64f1476d8a21b9b4c54fa9ac829c2",
-    "size": 941,
-    "title": "开放课程笔记",
-    "headings": [
-      "开放课程笔记",
-      "本地查看",
-      "功能",
-      "自定义内容"
-    ]
-  },
-  "notes/pure5200/01-deepseek-api-codex.md": {
-    "sha256": "bdbc3d9c66fcb3a5bef6cc2ae13628acda41764a98eddc6cf5c8e9f853054c72",
-    "size": 3057,
-    "title": "第 1 讲 · 用 DeepSeek API 配置 Codex 构建职业规划网站",
-    "headings": [
-      "第 1 讲 · 用 DeepSeek API 配置 Codex 构建职业规划网站",
-      "一、这节课要解决什么",
-      "二、三个关键概念",
-      "三、配置流程",
-      "四、踩过的坑"
-    ]
-  },
-  "notes/pure5200/02-github-repo.md": {
-    "sha256": "2710ecd87a4a963bbdb23410095fd5effe1a49897d13b054f1c4b1cf93c7c6df",
-    "size": 4840,
-    "title": "第 2 讲 · 建立 GitHub 仓库并归档笔记",
-    "headings": [
-      "第 2 讲 · 建立 GitHub 仓库并归档笔记",
-      "一、这节课要解决什么",
-      "二、关键概念",
-      "三、操作流程（网页端）",
-      "四、Markdown 最小语法"
-    ]
-  },
-  "notes/pure5200/README.md": {
-    "sha256": "8853117b5a28cd20a30dd6a76e03931307631b9e0c1d2f2f0ae6a1803b347bfe",
-    "size": 706,
-    "title": "人工智能应用 · 课程笔记",
-    "headings": [
-      "人工智能应用 · 课程笔记",
-      "目录",
-      "说明"
-    ]
-  },
-  "notes/xt-xt135/README.md": {
-    "sha256": "3aa99f29baab022d872d54471240dd7a3a4ab585b2e22d80d9d2d14aaeb3dc93",
-    "size": 1992,
-    "title": "AI 应用课 · 学习笔记",
-    "headings": [
-      "AI 应用课 · 学习笔记",
-      "内容",
-      "官方参考",
-      "本地预览",
-      "如果本机安装了 Python"
-    ]
-  },
-  "notes/xt-xt135/notes.md": {
-    "sha256": "a81ecc87473227722366d39f8e0e705b7f4c052382f78a91b488007d32c4f192",
-    "size": 11463,
-    "title": "人工智能应用课程笔记",
-    "headings": [
-      "人工智能应用课程笔记",
-      "课程主线",
-      "A1. DeepSeek API Key 接入 Codex",
-      "完成标准",
-      "推荐配置流程"
-    ]
-  },
-  "notes/chengfangli020615/README.md": {
-    "sha256": "15ef69a539d5cf5f02875f7228eab920935620cf7176389adeaec101e9ab7a55",
-    "size": 1523,
-    "title": "AI 时代的知识获取与管理",
-    "headings": [
-      "AI 时代的知识获取与管理",
-      "本地查看",
-      "发布给同学",
-      "安全提醒",
-      "官方资料"
-    ]
-  },
-  "notes/CJY777743/README.md": {
-    "sha256": "11f3ade70124e506aad95bd5368714d1e12e7f663a3218686280b3160795cea7",
-    "size": 1967,
-    "title": "折页：保守型 AI 笔记整理工具",
-    "headings": [
-      "折页：保守型 AI 笔记整理工具",
-      "主要能力",
-      "配置 AI",
-      "防止无中生有",
-      "数据存放"
-    ]
-  },
-  "notes/zhouqihuan0610/README.md": {
-    "sha256": "da94ac41d218bd5448e8dd809be5070d7c5badb94e64f686a07e3691a5643ac0",
-    "size": 1014,
-    "title": "AI 应用实践：Codex 两课教程",
-    "headings": [
-      "AI 应用实践：Codex 两课教程",
-      "文件说明",
-      "本地预览",
-      "发布到 GitHub Pages"
-    ]
-  },
-  "notes/zhouqihuan0610/notes/codex-practical-course.md": {
-    "sha256": "6586f3ada8a95dc9e5fad6150eb1d2e4ba9d24d954e8f59880986155478e54ff",
-    "size": 6846,
-    "title": "AI 应用实践：Codex 两课教程",
-    "headings": [
-      "AI 应用实践：Codex 两课教程",
-      "目录",
-      "实践课一：把 DeepSeek API 接入 Codex",
-      "第 1 步：准备电脑和 Codex",
-      "第 2 步：创建 DeepSeek API Key"
-    ]
-  },
-  "notes/ZOUXINYA/README.md": {
-    "sha256": "ed0308e0f68012ce9b0b6260c1c18ddef886d67048225ef204e1d5cad7ff0b6a",
-    "size": 1290,
-    "title": "人工智能应用 · 课程笔记",
-    "headings": [
-      "人工智能应用 · 课程笔记",
-      "打开方式",
-      "主要内容",
-      "交互功能",
-      "文件结构"
-    ]
-  },
-  "notes/fanzy-CPU/README.md": {
-    "sha256": "fa089dfa936d8c9d1351649c4bd4373b82fb574c8e67d75077d0ecf8edf2bae1",
-    "size": 2129,
+  "notes/WangLexuan111/README.md": {
+    "sha256": "cfd09aaa87d9156c341d48448fd4501bdcaff36b187e5b436df2416c699fe99a",
+    "size": 2479,
     "title": "人工智能应用 · 学习笔记",
     "headings": [
       "人工智能应用 · 学习笔记",
+      "在线访问",
       "内容结构",
-      "技术实现",
-      "本地查看",
-      "更新方式"
+      "全文检索",
+      "本地构建与预览"
     ]
   },
-  "notes/Flora-duomi/README.md": {
-    "sha256": "a5d1938a9e4f464fc6644fafde23ff5b01e30e68df77200ce4e146cf36354a1b",
-    "size": 1279,
+  "notes/yanrui66666/CONVERSATION.md": {
+    "sha256": "f8742b9c504fe1c8d34150e64a8a831f74edfa162fe3be293e3e3c12a452f22c",
+    "size": 2081,
+    "title": "项目开发对话记录",
+    "headings": [
+      "项目开发对话记录",
+      "1. 最初需求",
+      "2. 实现结果",
+      "3. 学习范围调整",
+      "4. 公网发布"
+    ]
+  },
+  "notes/yanrui66666/README.md": {
+    "sha256": "7fe8b931548cd21e6f1a4229a0ca98deea28d82910f9d4e7c4a01dd8dc8938fd",
+    "size": 1641,
+    "title": "知序 · 人工智能应用课程笔记",
+    "headings": [
+      "知序 · 人工智能应用课程笔记",
+      "公开访问",
+      "本地启动",
+      "数据说明"
+    ]
+  },
+  "notes/hjdf1/README.md": {
+    "sha256": "284ca055a6929c65534543b60d9c3a02cadfee3f3a5bcd1a6d6df24b4f27ffe8",
+    "size": 22108,
+    "title": "《人工智能应用》课程笔记",
+    "headings": [
+      "《人工智能应用》课程笔记",
+      "项目特色",
+      "目录",
+      "一、认识 DeepSeek",
+      "1. DeepSeek 是什么"
+    ]
+  },
+  "notes/134343510/README.md": {
+    "sha256": "6559afc8d80d8ab8e6f7b615a542c0e1aaf6f059a0fbac9b65f2370e144fcafb",
+    "size": 1373,
+    "title": "从模型到公开网页｜人工智能应用课程学习笔记",
+    "headings": [
+      "从模型到公开网页｜人工智能应用课程学习笔记",
+      "文件说明",
+      "发布到 GitHub Pages",
+      "发布前检查",
+      "仓库建议描述"
+    ]
+  },
+  "notes/chongying30/README.md": {
+    "sha256": "c0f41e06bcce694d0e39c2ee6c72d91792d6ee8d1d877c0696e0c04606efec39",
+    "size": 1984,
+    "title": "《人工智能应用》学习笔记",
+    "headings": [
+      "《人工智能应用》学习笔记",
+      "内容结构",
+      "技术实现",
+      "本地预览",
+      "打开 http://localhost:8000"
+    ]
+  },
+  "notes/zuomz/01-课题深度研究-土壤氮循环.md": {
+    "sha256": "75156dd1dba18b4cccbfd392152c01b88f97278ff7c691720234279c6452b825",
+    "size": 8403,
+    "title": "课题深度研究：以土壤氮循环为例",
+    "headings": [
+      "课题深度研究：以土壤氮循环为例",
+      "一、选题缘起",
+      "二、核心科学问题",
+      "三、土壤氮循环的主要过程",
+      "1. 氮输入"
+    ]
+  },
+  "notes/zuomz/02-社会热点剖析-人工智能与乡村教育公平.md": {
+    "sha256": "ae7dd6eaf5925d407deacc7171809bbe319c1f2d950059ed9565f85390408e90",
+    "size": 9605,
+    "title": "深入剖析社会热点：以人工智能促进乡村教育公平为例",
+    "headings": [
+      "深入剖析社会热点：以人工智能促进乡村教育公平为例",
+      "一、为什么这一主题值得讨论",
+      "二、从课程视角把握问题性质",
+      "三、人工智能可能带来的积极影响",
+      "四、必须正视的现实风险"
+    ]
+  },
+  "notes/zuomz/03-GitHub使用教程.md": {
+    "sha256": "c0b183b07465a81e4ec90196cbef48cf43c46fb5fd8cd8b70ddbefd5ed8c4abb",
+    "size": 6158,
+    "title": "GitHub 使用教程",
+    "headings": [
+      "GitHub 使用教程",
+      "一、GitHub 是什么",
+      "二、注册、登录与安全设置",
+      "三、创建仓库",
+      "四、在网页中新增文件或文件夹"
+    ]
+  },
+  "notes/zuomz/README.md": {
+    "sha256": "04534a1d75ea69c5876b865702de9f31e50de6f6f7c435d89fed833e5936b470",
+    "size": 752,
+    "title": "AI Notes",
+    "headings": [
+      "AI Notes",
+      "使用说明"
+    ]
+  },
+  "notes/zuomz/作业3.2.md": {
+    "sha256": "3bec9ea4010a83a1ad940d6e175f44c74c46c0f77ef232a7096fd4ad682e962c",
+    "size": 10413,
+    "title": "作业 3.2：钙镁磷肥制备水溶性肥料及其在马铃薯上的施用",
+    "headings": [
+      "作业 3.2：钙镁磷肥制备水溶性肥料及其在马铃薯上的施用",
+      "版本一：不使用 SkillsMP",
+      "1. 先把原料变成可滴灌的磷源",
+      "2. 建议的产品形式",
+      "3. 马铃薯全生育期施用方案"
+    ]
+  },
+  "notes/mahanzhang/README.md": {
+    "sha256": "0b116b7d095d4c578dbdcea8084d768d508a2972b9bd578bd3e5ea15fcae04ad",
+    "size": 1135,
+    "title": "AI 人工智能课程笔记（资源环境主题）",
+    "headings": [
+      "AI 人工智能课程笔记（资源环境主题）",
+      "在线访问",
+      "内容概览",
+      "目录结构"
+    ]
+  },
+  "notes/mahanzhang/课程笔记/01-第一课-理论指导与AI认知.md": {
+    "sha256": "19674333da0fad1c316e47b821d69d30e4c95de9436f1b647544f868efb60863",
+    "size": 1054,
+    "title": "第一课 · 理论指导：认识 AI 与明确方向",
+    "headings": [
+      "第一课 · 理论指导：认识 AI 与明确方向",
+      "课程性质",
+      "认识市面上常见的 AI 及其发展",
+      "结合课题，让 AI 给出研究方向与课程目标",
+      "本课核心要点"
+    ]
+  },
+  "notes/mahanzhang/课程笔记/02-第二课-DeepSeek与Codex协作及GitHub入门.md": {
+    "sha256": "cf7166c2bc79c072544cb168ae02ba5633a47c0fa1d3ef7e333a1b353ada7a3f",
+    "size": 1340,
+    "title": "第二课 · DeepSeek × Codex 与 GitHub 入门",
+    "headings": [
+      "第二课 · DeepSeek × Codex 与 GitHub 入门",
+      "1. 如何将 DeepSeek 与 Codex 联系在一起",
+      "2. 注册 GitHub 并完成作业上交",
+      "3. 制作手账相关内容的网站",
+      "第二课小结"
+    ]
+  },
+  "notes/mahanzhang/课程笔记/03-第三课-GitHub使用教学与作业二部署.md": {
+    "sha256": "f885337165b5b982b46591fc00658600e1e32274b09f584b31115148971e203e",
+    "size": 911,
+    "title": "第三课 · GitHub 使用教学与作业二部署",
+    "headings": [
+      "第三课 · GitHub 使用教学与作业二部署",
+      "1. GitHub 使用教学",
+      "2. 人工智能应用笔记",
+      "3. 上传并部署",
+      "本次完成的操作清单"
+    ]
+  },
+  "notes/mahanzhang/课程笔记/README.md": {
+    "sha256": "a52a816b7fe076831b70de8504114c7e32c5a1aa5cba5c1e9392a9291b92586d",
+    "size": 445,
+    "title": "课程笔记文件夹",
+    "headings": [
+      "课程笔记文件夹"
+    ]
+  },
+  "notes/yuanyuanranran/README.md": {
+    "sha256": "d0274fde0252a2d206ebecbb208f9d40fa5d7f5ee047c61de6134c60277cf8c5",
+    "size": 944,
+    "title": "课记 · 课程笔记",
+    "headings": [
+      "课记 · 课程笔记",
+      "使用",
+      "快捷键"
+    ]
+  },
+  "notes/Luochen-zxj/README.md": {
+    "sha256": "a19a5c826403b364b9228bda2f2e4ceb1f7c32912b3f511c19c47f6c39f099f2",
+    "size": 2906,
+    "title": "AI 学习台",
+    "headings": [
+      "AI 学习台",
+      "功能",
+      "使用",
+      "数据与备份",
+      "快捷键"
+    ]
+  },
+  "notes/1w1016/00-学习总览.md": {
+    "sha256": "cbeba311d5c160c93af527defe922571be8d00e95297d99d8411d3f1e0b054ae",
+    "size": 6106,
+    "title": "从“会点按钮”到“能解释、能复用”",
+    "headings": [
+      "从“会点按钮”到“能解释、能复用”",
+      "三次课，其实在回答三个问题",
+      "我的知识地图",
+      "1. 接口层：让模型进入应用",
+      "2. 工程层：把代码变成别人能打开的作品"
+    ]
+  },
+  "notes/1w1016/01-GitHub使用教学.md": {
+    "sha256": "67d287dd6cea1ac0dfdee287883c2217d98b843c225f5e8f4ec1a59d0471d97e",
+    "size": 16580,
+    "title": "第 2 讲：GitHub 与 Pages 发布",
+    "headings": [
+      "第 2 讲：GitHub 与 Pages 发布",
+      "1. 先分清 Git 和 GitHub",
+      "仓库、提交和分支",
+      "2. 第一次使用前的配置",
+      "3. 创建并管理本地仓库"
+    ]
+  },
+  "notes/1w1016/02-API-Key与安全调用.md": {
+    "sha256": "09ce18d22d4e74eda457475f9f256bcfe2369735cd7a526ece222520a8a7e45c",
+    "size": 9984,
+    "title": "第 1 讲：API Key 与 AI 应用接入",
+    "headings": [
+      "第 1 讲：API Key 与 AI 应用接入",
+      "1. API Key 到底是什么",
+      "2. 从输入到结果：一次调用发生了什么",
+      "为什么不把 Key 放前端",
+      "3. 创建 Key 时应该怎么做"
+    ]
+  },
+  "notes/1w1016/03-Skills与任务编排.md": {
+    "sha256": "68d3bb98f8d6b4f3f296050c999a44d7744849b8b2063ce14f3e62fe93a98b3e",
+    "size": 10567,
+    "title": "第 3 讲：Skills——把经验封装成流程",
+    "headings": [
+      "第 3 讲：Skills——把经验封装成流程",
+      "1. 为什么需要 Skill",
+      "2. Skill、Prompt、Tool 有什么区别",
+      "3. 一个 Skill 的基本结构",
+      "元数据：决定什么时候使用"
+    ]
+  },
+  "notes/1w1016/04-项目复盘.md": {
+    "sha256": "1a793533d461cc776387e8047a64d25e4f821465271fa1f7d8d884a758efad3a",
+    "size": 8357,
+    "title": "实践档案：两个项目，两种问题",
+    "headings": [
+      "实践档案：两个项目，两种问题",
+      "项目一：G.E.M. 声音宇宙",
+      "项目定位",
+      "主要功能",
+      "我遇到的设计问题"
+    ]
+  },
+  "notes/1w1016/README.md": {
+    "sha256": "8ce59f9dc30817bcb9739a071cd7422858a69356dd76e9ef851dc511e3b47069",
+    "size": 1521,
+    "title": "AI 应用学习档案",
+    "headings": [
+      "AI 应用学习档案",
+      "在线访问",
+      "当前内容",
+      "功能",
+      "本地预览"
+    ]
+  },
+  "notes/1w1016/课程笔记目录.md": {
+    "sha256": "5ccb664baffe82a5dfa04bec127ae6dd25a833704caa57da28e8129034624755",
+    "size": 1042,
     "title": "人工智能课程笔记",
     "headings": [
       "人工智能课程笔记",
-      "目录结构",
-      "笔记规范",
-      "查看修改历史",
-      "课程索引"
+      "目录",
+      "项目入口",
+      "笔记约定"
     ]
   },
-  "notes/Flora-duomi/index.md": {
-    "sha256": "bbbe76f3e0d2faf0f8130386c94eed7ac0677ddfe6586786262de01a36738201",
-    "size": 20905,
-    "title": "建立 GitHub 仓库并归档笔记",
+  "notes/1w1016/vendor/NOTICE.md": {
+    "sha256": "b89a34fdae9278571447575fa22fe0e05398879d64ca98e89f546ac7b761df7e",
+    "size": 527,
+    "title": "Vendored browser dependencies",
     "headings": [
-      "建立 GitHub 仓库并归档笔记",
-      "本页导航",
-      "1. 课程要解决的问题",
-      "本课程的目标",
-      "2. GitHub 核心概念"
-    ]
-  },
-  "notes/Flora-duomi/notes/README.md": {
-    "sha256": "b4cff44476066932b0686da79ee6ff65c5ff91f06b55ee2a2d468c75238c1979",
-    "size": 190,
-    "title": "笔记索引",
-    "headings": [
-      "笔记索引"
-    ]
-  },
-  "notes/Flora-duomi/templates/lecture-note.md": {
-    "sha256": "72db3505b0f50b495b2a566501b26357c7988f56b362e053b774c5be3e7958fe",
-    "size": 260,
-    "title": "课程主题",
-    "headings": [
-      "课程主题",
-      "学习目标",
-      "课堂内容",
-      "核心概念",
-      "关键公式与原理"
+      "Vendored browser dependencies",
+      "Marked",
+      "DOMPurify"
     ]
   }
 }
