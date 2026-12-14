@@ -948,6 +948,18 @@
       "产品方案"
     ]
   },
+  "notes/FseanF123/README.md": {
+    "sha256": "6068aa88b1d83f6c3defaf9f889ad2a6acabc5f5024eacc7bb81d6f1774cea01",
+    "size": 12760,
+    "title": "人工智能基础笔记",
+    "headings": [
+      "人工智能基础笔记",
+      "目录",
+      "1. 人工智能是什么",
+      "2. 人工智能、机器学习、深度学习的区别",
+      "3. 常见应用场景"
+    ]
+  },
   "notes/J-Amei/README.md": {
     "sha256": "132eb31e9a2c4ec87129cec2942db40f103694efc2774b62848907e874652236",
     "size": 1407,
@@ -2478,6 +2490,18 @@
       "页面内容",
       "如何改成自己的笔记",
       "发布到 GitHub Pages"
+    ]
+  },
+  "notes/19323195791-ux/README.md": {
+    "sha256": "b1e198324e855dd4a3f1b5456ee4946df5e19497df98206673910af5d656efc1",
+    "size": 2014,
+    "title": "拾章 · 我的学习笔记",
+    "headings": [
+      "拾章 · 我的学习笔记",
+      "功能",
+      "本地预览",
+      "添加自己的笔记",
+      "部署"
     ]
   },
   "notes/Jyy266/README.md": {
