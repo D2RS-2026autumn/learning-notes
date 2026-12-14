@@ -174,7 +174,7 @@ def main():
     if errors:
         raise SystemExit("校验失败:\n" + "\n".join(errors))
 
-    full_path = "exports/长江雨课堂_全量客观题库_80题.xlsx"
+    full_path = "exports/长江雨课堂_全量客观题库.xlsx"
     export_xlsx(questions, full_path)
 
     mock_exam = build_mock_exam(questions)

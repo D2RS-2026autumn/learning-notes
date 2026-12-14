@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Generate self-contained practice.html from quiz-bank.json."""
+"""Generate self-contained index.html from quiz-bank.json and notes/ stats."""
 import json
+import os
 
 with open("quiz-bank.json", "r", encoding="utf-8") as f:
     QUESTIONS = json.load(f)
+
+student_dirs = [d for d in os.listdir("notes") if os.path.isdir(os.path.join("notes", d))] if os.path.isdir("notes") else []
+file_count = sum(len(files) for _, _, files in os.walk("notes")) if os.path.isdir("notes") else 0
+META = {"students": len(student_dirs), "files": file_count}
 
 CHAPTERS = [
     {
@@ -301,7 +306,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <div class="header-top">
       <div>
         <h1>《人工智能应用》课程知识汇总与在线题库平台</h1>
-        <div class="subtitle">汇总自全班 82 位同学、262 份学习笔记 · 8 大章节 · 80 道客观题 · 支持长江雨课堂 Excel 批量导入</div>
+        <div class="subtitle" id="header-subtitle">汇总自全班学习笔记 · 加载中…</div>
       </div>
       <div>
         <button class="btn btn-success" onclick="exportRainClassroom('all')">导出全量题库 (.xlsx)</button>
@@ -320,9 +325,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <!-- Panel 1: Chapters -->
   <section id="panel-chapters" class="panel active">
     <div class="stats-row">
-      <div class="stat-card"><div class="num stat-num">82</div><div class="stat-lbl">位同学笔记仓库</div></div>
-      <div class="stat-card"><div class="num stat-num">8</div><div class="stat-lbl">个核心知识章节</div></div>
-      <div class="stat-card"><div class="num stat-num" id="stat-total-q">80</div><div class="stat-lbl">道客观题（单选40/多选24/判断16）</div></div>
+      <div class="stat-card"><div class="num stat-num" id="stat-students">82</div><div class="stat-lbl">位同学笔记仓库</div></div>
+      <div class="stat-card"><div class="num stat-num" id="stat-chapters">8</div><div class="stat-lbl">个核心知识章节</div></div>
+      <div class="stat-card"><div class="num stat-num" id="stat-total-q">80</div><div class="stat-lbl" id="stat-q-breakdown">道客观题</div></div>
       <div class="stat-card"><div class="num stat-num" id="stat-wrong-q">0</div><div class="stat-lbl">当前错题本数量</div></div>
     </div>
     <div class="chapter-grid" id="chapter-grid"></div>
@@ -332,7 +337,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
   <section id="panel-practice" class="panel">
     <div class="card toolbar">
       <select id="p-chapter">
-        <option value="all">全部章节（80 题）</option>
+        <option value="all" id="p-all-opt">全部章节</option>
       </select>
       <select id="p-type">
         <option value="all">全部题型</option>
@@ -395,7 +400,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
           <option value="judge">仅判断题</option>
         </select>
         <button class="btn btn-primary" onclick="exportRainClassroom('filter')">导出筛选题库 (.xlsx)</button>
-        <button class="btn btn-success" onclick="exportRainClassroom('all')">导出全部 80 题 (.xlsx)</button>
+        <button class="btn btn-success" id="btn-export-all" onclick="exportRainClassroom('all')">导出全部题库 (.xlsx)</button>
         <button class="btn btn-warn" onclick="exportRainClassroom('exam')">导出当前模拟试卷 40 题 (.xlsx)</button>
       </div>
       <div id="export-preview" style="font-size:13px;color:var(--muted);"></div>
@@ -404,8 +409,9 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 </main>
 
 <script>
+const META = __META_JSON__;
 const CHAPTERS = __CHAPTERS_JSON__;
-const QUESTIONS = __QUESTIONS_JSON__;
+let QUESTIONS = __QUESTIONS_JSON__;
 
 const TYPE_LABEL = { single: "单选题", multiple: "多选题", judge: "判断题" };
 const TYPE_BADGE = { single: "b-single", multiple: "b-multiple", judge: "b-judge" };
@@ -431,31 +437,48 @@ function switchTab(name) {
   document.querySelector(`.tab-btn[data-tab="${name}"]`).click();
 }
 
-// Populate chapter selects & cards
 const pChapterSel = document.getElementById("p-chapter");
 const expChapterSel = document.getElementById("exp-chapter");
 const chGrid = document.getElementById("chapter-grid");
 
-CHAPTERS.forEach(ch => {
-  const opt1 = new Option(ch.title, ch.id);
-  const opt2 = new Option(ch.title, ch.id);
-  pChapterSel.add(opt1);
-  expChapterSel.add(opt2);
+function renderDashboard() {
+  const totalQ = QUESTIONS.length;
+  const sCnt = QUESTIONS.filter(q => q.type === "single").length;
+  const mCnt = QUESTIONS.filter(q => q.type === "multiple").length;
+  const jCnt = QUESTIONS.filter(q => q.type === "judge").length;
 
-  const count = QUESTIONS.filter(q => q.chapterId === ch.id).length;
-  const card = document.createElement("div");
-  card.className = "card chapter-card";
-  card.innerHTML = `
-    <h3>${ch.title}</h3>
-    <div class="chapter-src">代表笔记：${ch.sources} · 共 ${count} 道练习题</div>
-    <ul class="chapter-pts">${ch.points.map(p => `<li>${p}</li>`).join("")}</ul>
-    <div class="chapter-actions">
-      <button class="btn btn-primary btn-sm" onclick="practiceChapter('${ch.id}')">练习本章题目</button>
-      <button class="btn btn-sm" onclick="exportChapter('${ch.id}')">导出本章 (.xlsx)</button>
-    </div>
-  `;
-  chGrid.appendChild(card);
-});
+  document.getElementById("header-subtitle").textContent =
+    `汇总自全班 ${META.students} 位同学、${META.files} 份学习笔记 · ${CHAPTERS.length} 大章节 · ${totalQ} 道客观题 · 支持长江雨课堂 Excel 批量导入`;
+  document.getElementById("stat-students").textContent = META.students;
+  document.getElementById("stat-chapters").textContent = CHAPTERS.length;
+  document.getElementById("stat-total-q").textContent = totalQ;
+  document.getElementById("stat-q-breakdown").textContent = `道客观题（单选${sCnt}/多选${mCnt}/判断${jCnt}）`;
+  document.getElementById("p-all-opt").textContent = `全部章节（${totalQ} 题）`;
+  document.getElementById("btn-export-all").textContent = `导出全部 ${totalQ} 题 (.xlsx)`;
+
+  pChapterSel.length = 1;
+  expChapterSel.length = 1;
+  chGrid.innerHTML = "";
+
+  CHAPTERS.forEach(ch => {
+    pChapterSel.add(new Option(ch.title, ch.id));
+    expChapterSel.add(new Option(ch.title, ch.id));
+
+    const count = QUESTIONS.filter(q => q.chapterId === ch.id).length;
+    const card = document.createElement("div");
+    card.className = "card chapter-card";
+    card.innerHTML = `
+      <h3>${ch.title}</h3>
+      <div class="chapter-src">代表笔记：${ch.sources} · 共 ${count} 道练习题</div>
+      <ul class="chapter-pts">${ch.points.map(p => `<li>${p}</li>`).join("")}</ul>
+      <div class="chapter-actions">
+        <button class="btn btn-primary btn-sm" onclick="practiceChapter('${ch.id}')">练习本章题目</button>
+        <button class="btn btn-sm" onclick="exportChapter('${ch.id}')">导出本章 (.xlsx)</button>
+      </div>
+    `;
+    chGrid.appendChild(card);
+  });
+}
 
 function practiceChapter(chId) {
   pChapterSel.value = chId;
@@ -759,7 +782,7 @@ function exportRainClassroom(mode) {
   let filename = "长江雨课堂_学习笔记客观题库.xlsx";
   if (mode === "all") {
     list = QUESTIONS;
-    filename = "长江雨课堂_全量客观题库_80题.xlsx";
+    filename = `长江雨课堂_全量客观题库_${QUESTIONS.length}题.xlsx`;
   } else if (mode === "exam") {
     list = examList.length ? examList : generateExamPaper();
     filename = "长江雨课堂_模拟考试试卷_40题_100分.xlsx";
@@ -823,14 +846,28 @@ function exportRainClassroom(mode) {
   }
 }
 
-startPractice();
-startExam();
+async function initApp() {
+  if (location.protocol.startsWith("http")) {
+    try {
+      const res = await fetch("./quiz-bank.json?t=" + Date.now());
+      if (res.ok) {
+        const live = await res.json();
+        if (Array.isArray(live) && live.length) QUESTIONS = live;
+      }
+    } catch (e) {}
+  }
+  renderDashboard();
+  startPractice();
+  startExam();
+}
+initApp();
 </script>
 </body>
 </html>
 """
 
-html = HTML_TEMPLATE.replace("__CHAPTERS_JSON__", json.dumps(CHAPTERS, ensure_ascii=False))
+html = HTML_TEMPLATE.replace("__META_JSON__", json.dumps(META, ensure_ascii=False))
+html = html.replace("__CHAPTERS_JSON__", json.dumps(CHAPTERS, ensure_ascii=False))
 html = html.replace("__QUESTIONS_JSON__", json.dumps(QUESTIONS, ensure_ascii=False))
 
 with open("index.html", "w", encoding="utf-8") as f:

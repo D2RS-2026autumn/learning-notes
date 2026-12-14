@@ -1,0 +1,46 @@
+name: 自动同步笔记与更新题库
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "notes/**"
+      - "quiz-bank.json"
+      - "build_practice_html.py"
+      - "export_rain_classroom.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-build:
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 安装依赖
+        run: pip install --no-cache-dir openpyxl
+
+      - name: 扫描笔记变化并重建题库与网页
+        run: python3 sync_notes.py
+
+      - name: 提交更新后的题库与导出文件
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html notes-manifest.json exports/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: 自动更新在线练习题库与雨课堂导出文件 [skip ci]"
+            git push
+          else
+            echo "题库与导出文件已是最新，无需提交。"
+          fi
