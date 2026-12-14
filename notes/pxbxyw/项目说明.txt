@@ -1,0 +1,9 @@
+知补 AI 学习笔记
+GitHub 仓库：https://github.com/pxbxyw/ai-learning-notes
+在线地址：https://pxbxyw.github.io/ai-learning-notes/
+
+内容版本：2026 秋季课程版（七章：认识 AI / 深度研究 / Codex+DeepSeek / Codex 项目 / GitHub 交作业 / Pages 部署 / Skill）
+笔记正文在 js/app.js 的 createSeedNotes() 里；改完记得把 SEED_VERSION 加一，浏览器中的旧示例笔记会被替换。
+
+本地运行：powershell -ExecutionPolicy Bypass -File .\serve.ps1
+打开：http://localhost:4173

@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="只依据原课程笔记与两次作业整理的期末复习页：AI 调研、RAG、知识库、Codex 环境、GitHub 发布与作业案例。">
+  <meta name="theme-color" content="#f3efe5">
+  <title>期末复习｜人工智能应用课程笔记</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      const saved = localStorage.getItem("course-notes-theme");
+      const preferred = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = saved || preferred;
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="review.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="返回课程笔记首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-copy">
+        <strong>期末复习</strong>
+        <small>ORIGINAL NOTES ONLY / 2026</small>
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="复习页面导航">
+      <a href="#review-plan">复习路线</a>
+      <a href="#exam-map">课程地图</a>
+      <a href="#must-know">必会内容</a>
+      <a href="#compare">易混点</a>
+      <a href="#qa">问答</a>
+      <a href="#quiz">自测</a>
+      <a href="index.html">返回笔记</a>
+    </nav>
+
+    <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="切换深色模式">
+      <span aria-hidden="true">◐</span>
+    </button>
+  </header>
+
+  <main id="main-content">
+    <section class="review-hero shell" id="top">
+      <div class="review-hero-copy">
+        <p class="eyebrow"><span></span> FINAL REVIEW · 原笔记复习版</p>
+        <h1>不背额外内容，<br><em>先把课上真正学过的讲清楚。</em></h1>
+        <p class="hero-lead">
+          本页只依据你原来的课程笔记和两次作业整理：AI 调研、八维度地图、RAG、Obsidian、Codex / API 安全、GitHub 发布，以及两份作业案例。
+          没有在笔记中出现的通用 AI 知识，不再放进复习范围。
+        </p>
+        <div class="review-actions">
+          <a class="button button-primary" href="#review-plan">开始复习 <span aria-hidden="true">↓</span></a>
+          <button class="button button-quiet" id="print-review" type="button">打印 / 保存 PDF</button>
+        </div>
+        <div class="hero-meta review-hero-meta" aria-label="复习内容摘要">
+          <span><strong>06</strong> 课程模块</span>
+          <span><strong>16</strong> 必会点</span>
+          <span><strong>10</strong> 自测题</span>
+        </div>
+      </div>
+
+      <aside class="review-board" aria-label="复习优先级">
+        <div class="review-board-head">
+          <span>REVIEW PRIORITY</span>
+          <span>01—03</span>
+        </div>
+        <ol class="review-board-list">
+          <li>
+            <span>01</span>
+            <div><strong>先串起课程主线</strong><small>调研 → 知识库 → 环境 → 实践 → 发布</small></div>
+          </li>
+          <li>
+            <span>02</span>
+            <div><strong>再掌握高频重点</strong><small>Prompt 公式、RAG、API Key、GitHub Pages</small></div>
+          </li>
+          <li>
+            <span>03</span>
+            <div><strong>最后复述作业</strong><small>问题、方法、结论、局限四部分</small></div>
+          </li>
+        </ol>
+        <p class="review-board-foot">只复习有依据的内容</p>
+      </aside>
+    </section>
+
+    <section class="section shell review-section" id="review-plan">
+      <header class="section-heading">
+        <p class="section-index">00 / REVIEW PLAN</p>
+        <div>
+          <h2>用三轮复习，避免“看过但不会”</h2>
+          <p>每一轮只做一件明确的事：建立课程结构，抓住高频重点，最后用自己的话输出。</p>
+        </div>
+      </header>
+
+      <div class="review-plan-grid">
+        <article class="review-plan-card">
+          <span class="review-plan-number">01</span>
+          <p class="card-kicker">30 MIN · 建框架</p>
+          <h3>先看六张课程卡</h3>
+          <p>把课程从调研、知识库、环境、实践到发布的主线串起来，知道每一站解决什么问题。</p>
+          <span class="review-time">目标：能说出完整课程链路</span>
+        </article>
+        <article class="review-plan-card">
+          <span class="review-plan-number">02</span>
+          <p class="card-kicker">60 MIN · 攻重点</p>
+          <h3>掌握原笔记中的高频点</h3>
+          <p>重点看 Prompt 公式、八维度待补提醒、RAG 三步流程、API Key 安全和仓库 / 网站区别。</p>
+          <span class="review-time">目标：能解释“是什么和为什么”</span>
+        </article>
+        <article class="review-plan-card">
+          <span class="review-plan-number">03</span>
+          <p class="card-kicker">30 MIN · 做输出</p>
+          <h3>问答 + 自测 + 复述作业</h3>
+          <p>先合上答案回答问题，再做自测；最后用“问题—方法—结论—局限”复述两份作业。</p>
+          <span class="review-time">目标：自测正确率达到 8 / 10</span>
+        </article>
+      </div>
+
+      <div class="priority-band" aria-label="考前优先掌握的四组内容">
+        <div><span>01</span><strong>Prompt 公式</strong><small>我是谁 + 交付物 + 八维度</small></div>
+        <div><span>02</span><strong>RAG 三步</strong><small>资料 → 检索 → 结合上下文生成</small></div>
+        <div><span>03</span><strong>API Key</strong><small>不公开、不截图、泄露后重建</small></div>
+        <div><span>04</span><strong>发布区别</strong><small>仓库保存代码，网站用于访问</small></div>
+      </div>
+
+      <div class="callout">
+        <strong>重要：资料边界</strong>
+        <p>原笔记明确写着“八维框架的准确名称尚未记录”，所以本页不会编造八个名称。复习时应以老师课件上的原词为准；拿到课件后再补齐这一块。</p>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="exam-map">
+      <header class="section-heading">
+        <p class="section-index">01 / COURSE MAP</p>
+        <div>
+          <h2>六个模块，一条从信息到作品的路线</h2>
+          <p>每个模块只保留原笔记中已有的内容。它们共同回答一个问题：怎样把查到的东西变成能交付、能分享的作品。</p>
+        </div>
+      </header>
+
+      <div class="exam-topic-grid">
+        <article class="exam-topic-card" id="module-research">
+          <div class="exam-topic-head"><span class="exam-topic-number">01</span><span class="exam-topic-code">DEEP RESEARCH</span></div>
+          <h3>AI 调研</h3>
+          <p>围绕一个问题持续搜索、比较多个来源，并生成有层次和线索的调研报告。</p>
+          <ul>
+            <li>梳理背景、概念、案例与争议</li>
+            <li>建立继续查证的知识框架</li>
+            <li>把资料转化为自己的理解</li>
+          </ul>
+          <div class="exam-memory"><span>必记</span><p>AI 负责扩大信息来源；人负责定义问题、判断证据和形成结论。</p></div>
+        </article>
+
+        <article class="exam-topic-card" id="module-domain-map">
+          <div class="exam-topic-head"><span class="exam-topic-number">02</span><span class="exam-topic-code">DOMAIN MAP</span></div>
+          <h3>八维度领域地图</h3>
+          <p>课堂用八个维度约束调研覆盖面，帮助从“是什么”走向“怎么学”。</p>
+          <ul>
+            <li>Prompt 公式：我是谁 + 交付物 + 八维度</li>
+            <li>身份提供背景，交付物定义结果</li>
+            <li>八维度约束报告覆盖面</li>
+          </ul>
+          <div class="exam-memory"><span>待补</span><p>原笔记没有记录八个维度的准确名称，复习时以课件原词为准，不自行编造。</p></div>
+        </article>
+
+        <article class="exam-topic-card" id="module-rag">
+          <div class="exam-topic-head"><span class="exam-topic-number">03</span><span class="exam-topic-code">RAG</span></div>
+          <h3>RAG 与个人知识库</h3>
+          <p>先从个人知识库检索相关内容，再把它们作为上下文交给模型生成回答。</p>
+          <ul>
+            <li>个人资料：整理与保存</li>
+            <li>相关内容：检索与筛选</li>
+            <li>模型回答：结合上下文生成</li>
+          </ul>
+          <div class="exam-memory"><span>必记</span><p>RAG 不是永久“记住”资料；资料质量、检索范围和来源标注都会影响回答。</p></div>
+        </article>
+
+        <article class="exam-topic-card" id="module-obsidian">
+          <div class="exam-topic-head"><span class="exam-topic-number">04</span><span class="exam-topic-code">OBSIDIAN</span></div>
+          <h3>Obsidian 与个人 Vault</h3>
+          <p>用长期保存的笔记文件夹整理资料、主题和项目，再通过链接与标签建立关系。</p>
+          <ul>
+            <li>创建长期保存的笔记文件夹</li>
+            <li>整理资料、主题与项目</li>
+            <li>用链接和标签建立关系</li>
+          </ul>
+          <div class="exam-memory"><span>必记</span><p>Obsidian 是知识组织工具；完整 RAG 还需要相应的 AI 能力或检索工作流。</p></div>
+        </article>
+
+        <article class="exam-topic-card" id="module-environment">
+          <div class="exam-topic-head"><span class="exam-topic-number">05</span><span class="exam-topic-code">CODEX + API</span></div>
+          <h3>Codex 环境与 API Key</h3>
+          <p>在机房完成 Codex 配置，再用它完成调研和作品。</p>
+          <ul>
+            <li>查阅接口文档并安装 Codex</li>
+            <li>创建 API Key 并完成客户端登录</li>
+            <li>密钥只保存在安全位置</li>
+          </ul>
+          <div class="exam-memory"><span>必记</span><p>API Key 不上传 GitHub、不写进笔记或源码、不放进截图和聊天；泄露后撤销并重建。</p></div>
+        </article>
+
+        <article class="exam-topic-card" id="module-publish">
+          <div class="exam-topic-head"><span class="exam-topic-number">06</span><span class="exam-topic-code">GITHUB PAGES</span></div>
+          <h3>GitHub 发布</h3>
+          <p>GitHub 保存项目文件，网页托管服务再把文件呈现为可以分享的网站。</p>
+          <ul>
+            <li>配置环境 → 编写网站 → 上传仓库</li>
+            <li>启用网页 → 检查公开链接</li>
+            <li>仓库地址与网站地址不是一回事</li>
+          </ul>
+          <div class="exam-memory"><span>必记</span><p>上传代码不等于自动上线；发布前还要检查密钥、密码、.env 和未经授权的个人资料。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="must-know">
+      <header class="section-heading">
+        <p class="section-index">02 / MUST KNOW</p>
+        <div>
+          <h2>16 个必会点，要能用自己的话解释</h2>
+          <p>这里不是额外教材，而是把原笔记中的关键词集中起来，方便考前快速回忆。</p>
+        </div>
+      </header>
+
+      <div class="definition-grid">
+        <article class="definition-card">
+          <p class="card-kicker">RESEARCH &amp; PROMPT</p>
+          <h3>调研与提示词组</h3>
+          <dl>
+            <div><dt>Deep Research</dt><dd>围绕一个问题持续搜索、比较多个来源，并形成有层次和线索的调研报告。</dd></div>
+            <div><dt>Prompt 公式</dt><dd>我是谁 + 交付物 + 八维度，分别提供背景、结果和覆盖面。</dd></div>
+            <div><dt>交叉验证</dt><dd>回到原始来源核对信息，而不是直接相信一次生成结果。</dd></div>
+            <div><dt>人的职责</dt><dd>定义问题、判断证据、形成结论，并对最终输出负责。</dd></div>
+            <div><dt>调研交付物</dt><dd>能说明背景、概念、案例、争议与继续查证线索的结构化报告。</dd></div>
+          </dl>
+        </article>
+
+        <article class="definition-card">
+          <p class="card-kicker">KNOWLEDGE</p>
+          <h3>知识库与 RAG 组</h3>
+          <dl>
+            <div><dt>RAG</dt><dd>先从个人知识库检索相关内容，再把它作为上下文交给模型生成回答。</dd></div>
+            <div><dt>检索</dt><dd>从资料中找到与当前问题相关的内容，并筛选可用部分。</dd></div>
+            <div><dt>上下文</dt><dd>交给模型参考的本次资料，不等同于把资料写入模型参数。</dd></div>
+            <div><dt>Obsidian Vault</dt><dd>长期保存资料、主题和项目，并用链接、标签组织关系的个人知识库。</dd></div>
+            <div><dt>知识资产</dt><dd>可检索、可关联、可再次调用并重新组织成新输出的内容。</dd></div>
+          </dl>
+        </article>
+
+        <article class="definition-card">
+          <p class="card-kicker">ENVIRONMENT &amp; SECURITY</p>
+          <h3>环境与安全组</h3>
+          <dl>
+            <div><dt>API Key</dt><dd>调用模型接口的访问钥匙，需要像密码一样保护。</dd></div>
+            <div><dt>泄露处置</dt><dd>一旦发现 API Key 泄露，应立即撤销并重新创建。</dd></div>
+          </dl>
+        </article>
+
+        <article class="definition-card">
+          <p class="card-kicker">PUBLISH &amp; DELIVERY</p>
+          <h3>发布与交付组</h3>
+          <dl>
+            <div><dt>仓库地址</dt><dd>用于查看代码、文件历史和版本。</dd></div>
+            <div><dt>网站地址</dt><dd>用于访问已经部署的网页。</dd></div>
+            <div><dt>GitHub Pages</dt><dd>把仓库中的网页文件呈现为可分享网站的托管服务。</dd></div>
+            <div><dt>发布前检查</dt><dd>确认没有 API Key、密码、.env 文件或未经授权的个人资料。</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="compare">
+      <header class="section-heading">
+        <p class="section-index">03 / COMPARE</p>
+        <div>
+          <h2>五组容易混淆的内容</h2>
+          <p>比较题不要只写“哪个更好”，而要说清各自的作用、边界和适用场景。</p>
+        </div>
+      </header>
+
+      <div class="compare-grid">
+        <article class="compare-card">
+          <header><span>01</span><h3>AI 扩大来源 vs 人做判断</h3></header>
+          <div class="compare-row"><strong>AI</strong><p>帮助扩大搜索范围、比较多个来源，并生成有层次的调研草稿。</p></div>
+          <div class="compare-row"><strong>人</strong><p>定义问题、判断证据、处理冲突信息，并对最终结论负责。</p></div>
+          <div class="compare-row"><strong>复习提醒</strong><p>答案重要，动作更重要；不能把生成结果直接当成最终结论。</p></div>
+        </article>
+
+        <article class="compare-card">
+          <header><span>02</span><h3>文件收藏夹 vs 知识库</h3></header>
+          <div class="compare-row"><strong>收藏夹</strong><p>只把文件放在一起，不代表能够理解、检索和再次调用。</p></div>
+          <div class="compare-row"><strong>知识库</strong><p>帮助找到观点、判断来源、看见关系，并重新组织成新的输出。</p></div>
+          <div class="compare-row"><strong>复习提醒</strong><p>知识库的价值在于“可检索、可关联、可调用”。</p></div>
+        </article>
+
+        <article class="compare-card">
+          <header><span>03</span><h3>RAG vs 模型永久记忆</h3></header>
+          <div class="compare-row"><strong>RAG</strong><p>每次先检索外部资料，再结合检索结果生成回答。</p></div>
+          <div class="compare-row"><strong>模型记忆</strong><p>通常来自训练过程，不会因为放进知识库就自动进入模型参数。</p></div>
+          <div class="compare-row"><strong>复习提醒</strong><p>RAG 更像“开卷查资料”；检索质量和来源标注决定回答质量。</p></div>
+        </article>
+
+        <article class="compare-card">
+          <header><span>04</span><h3>Obsidian vs 完整 RAG</h3></header>
+          <div class="compare-row"><strong>Obsidian</strong><p>负责组织和关联个人资料，是知识组织工具。</p></div>
+          <div class="compare-row"><strong>完整 RAG</strong><p>还需要相应的 AI 能力或检索工作流，把相关资料交给模型使用。</p></div>
+          <div class="compare-row"><strong>复习提醒</strong><p>有 Vault 不等于自动拥有完整 RAG。</p></div>
+        </article>
+
+        <article class="compare-card">
+          <header><span>05</span><h3>仓库地址 vs 网站地址</h3></header>
+          <div class="compare-row"><strong>仓库地址</strong><p>用于查看代码、文件历史和版本。</p></div>
+          <div class="compare-row"><strong>网站地址</strong><p>用于访问已经部署的网页，供其他人打开。</p></div>
+          <div class="compare-row"><strong>复习提醒</strong><p>上传代码不等于自动上线；还需要启用并检查网页托管。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="qa">
+      <header class="section-heading">
+        <p class="section-index">04 / RECALL</p>
+        <div>
+          <h2>10 个问答，先自己回答再展开</h2>
+          <p>这些问题的答案都能回到原笔记或两次作业中。能脱离页面讲清楚，再准备考试。</p>
+        </div>
+      </header>
+
+      <div class="qa-list">
+        <details class="qa-item">
+          <summary><span>01</span><strong>Deep Research 在课程中用来做什么？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>用来快速进入陌生领域：围绕一个问题持续搜索、比较多个来源，梳理背景、概念、案例与争议，最后形成有层次和线索的调研报告。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>02</span><strong>AI 调研中，AI 和人分别负责什么？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>AI 负责扩大信息来源、帮助比较和生成草稿；人负责定义问题、判断证据、处理不确定信息并形成最终结论。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>03</span><strong>课堂中的 Prompt 公式是什么？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>“我是谁 + 交付物 + 八维度”。身份提供背景，交付物定义最终结果，八维度约束调研报告的覆盖面。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>04</span><strong>八个维度的准确名称可以直接猜吗？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>不能。原笔记明确写着准确名称尚未记录，复习时应以老师课件上的原词为准。考试前需要从课件补齐，不能用自行编造的名称代替。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>05</span><strong>RAG 的基本流程是什么？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>先把个人资料整理并保存；再检索和筛选与问题相关的内容；最后把相关内容作为上下文交给模型生成回答。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>06</span><strong>RAG 会让模型永久记住资料吗？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>不会。RAG 不是永久“记住”资料，它主要是在生成回答时调用检索结果。资料质量、检索范围与来源标注都会直接影响回答质量。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>07</span><strong>Obsidian 和 RAG 是什么关系？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>Obsidian 是知识组织工具，负责整理资料、主题、项目以及它们之间的链接和标签；完整 RAG 还需要相应的 AI 能力或检索工作流。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>08</span><strong>API Key 怎样配置，为什么必须保密？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>按课堂流程查看接口文档、安装 Codex、创建密钥、配置并登录客户端。API Key 就像钥匙，不要上传 GitHub、不写进笔记或源码、不放进截图和聊天，也不要运行来源不明的脚本；泄露后应撤销并重建。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>09</span><strong>GitHub 仓库和网站地址有什么区别？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>仓库用于查看代码、文件历史和版本；网站用于访问已经部署的网页。上传代码不等于自动上线，还需要启用网页托管并检查公开链接。</p></div>
+        </details>
+        <details class="qa-item">
+          <summary><span>10</span><strong>网页发布前必须检查什么？</strong><i>展开答案</i></summary>
+          <div class="qa-answer"><p>确认项目中不能出现 API Key、密码、.env 文件或未经授权的个人资料，同时检查 GitHub Pages 的可用范围和仓库设置，最后打开公开链接确认访问正常。</p></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="cases">
+      <header class="section-heading">
+        <p class="section-index">05 / CASE TRANSFER</p>
+        <div>
+          <h2>两份作业，按“问题—方法—结论—局限”复述</h2>
+          <p>这里的内容来自你的两次作业，不是额外的课程理论。答题时先给结构，再补具体数字和关键词。</p>
+        </div>
+      </header>
+
+      <div class="case-review-grid">
+        <article class="case-review-card">
+          <div class="case-review-head">
+            <span>01</span>
+            <div><p class="card-kicker">DEEP RESEARCH</p><h3>果园巡田机器人调研</h3></div>
+          </div>
+          <dl>
+            <div><dt>问题</dt><dd>窄行距、低冠层、GNSS 遮挡下，如何设计低成本、可制造、易维护的巡田机器人？</dd></div>
+            <div><dt>方法</dt><dd>检索 OpenAlex、Crossref、Semantic Scholar，初筛约 40 条；按相关性、田间验证和可靠性保留 4 篇；核验题名、期刊、年份及 DOI。</dd></div>
+            <div><dt>结论</dt><dd>首版聚焦巡田；采用低速轻量底盘与 LiDAR-IMU-RTK 融合；用模块化、快换、IP65、DFMA 和分级产品控制成本与维护难度。</dd></div>
+            <div><dt>局限</dt><dd>仍需单一树种样机、田间对照验证，并由农艺师复核异常。</dd></div>
+          </dl>
+        </article>
+
+        <article class="case-review-card">
+          <div class="case-review-head">
+            <span>02</span>
+            <div><p class="card-kicker">DATA ANALYSIS</p><h3>洛川气象可作业窗口</h3></div>
+          </div>
+          <dl>
+            <div><dt>问题</dt><dd>洛川 2021—2025 年哪些月份适合巡田机器人开展田间试验？</dd></div>
+            <div><dt>方法</dt><dd>使用 Open-Meteo 历史天气 API，共 1826 日；按降水 &lt; 1 mm、风速 ≤ 20 km/h、最低温 ≥ 0℃、最高温 ≤ 35℃ 判定可作业日，再按月汇总。</dd></div>
+            <div><dt>结论</dt><dd>641 日可作业，全年可作业率 35.1%；6 月最高 60.7%，10 月 58.7%，冬季接近关闭。</dd></div>
+            <div><dt>局限</dt><dd>单网格点气象不等于实机出勤率，仍需结合园内微气候、坡度和样机数据复核。</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="case-takeaway">
+        <strong>案例题复述结构</strong>
+        <p>研究问题 → 数据 / 资料来源 → 处理方法 → 关键结论 → 局限与下一步。两份作业都可以按这个顺序复述，不要从头背整篇报告。</p>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="quiz">
+      <header class="section-heading">
+        <p class="section-index">06 / SELF TEST</p>
+        <div>
+          <h2>10 道题，检查原笔记是否真的掌握</h2>
+          <p>所有题目都来自本页已有的课程笔记或作业内容。先独立选择，再提交看结果。</p>
+        </div>
+      </header>
+
+      <div class="quiz-layout">
+        <form class="quiz-form" id="quiz-form">
+          <fieldset class="quiz-question" data-answer="b">
+            <legend><span>01</span>Deep Research 的主要作用是？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q1" value="a"><span>A. 直接给出不用核验的唯一答案</span></label>
+              <label><input type="radio" name="q1" value="b"><span>B. 持续搜索、比较多个来源并形成结构化报告</span></label>
+              <label><input type="radio" name="q1" value="c"><span>C. 只负责保存本地文件</span></label>
+              <label><input type="radio" name="q1" value="d"><span>D. 只负责生成网页样式</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 B。Deep Research 用来扩大信息来源并形成有层次和线索的调研报告。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="c">
+            <legend><span>02</span>AI 调研中，最终判断证据和形成结论应由谁负责？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q2" value="a"><span>A. 只由 AI 负责</span></label>
+              <label><input type="radio" name="q2" value="b"><span>B. 只由搜索引擎负责</span></label>
+              <label><input type="radio" name="q2" value="c"><span>C. 由人负责</span></label>
+              <label><input type="radio" name="q2" value="d"><span>D. 不需要任何人负责</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 C。AI 扩大来源，人负责定义问题、判断证据和形成结论。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="a">
+            <legend><span>03</span>课堂中的 Prompt 公式包括哪三项？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q3" value="a"><span>A. 我是谁 + 交付物 + 八维度</span></label>
+              <label><input type="radio" name="q3" value="b"><span>B. 数据 + 算法 + 算力</span></label>
+              <label><input type="radio" name="q3" value="c"><span>C. 仓库 + 网站 + 域名</span></label>
+              <label><input type="radio" name="q3" value="d"><span>D. 资料 + 标签 + 截图</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 A。身份提供背景，交付物定义结果，八维度约束覆盖面。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="d">
+            <legend><span>04</span>原笔记没有记录八维度的准确名称，正确做法是？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q4" value="a"><span>A. 随便编八个常见词</span></label>
+              <label><input type="radio" name="q4" value="b"><span>B. 用其他课程的章节名称代替</span></label>
+              <label><input type="radio" name="q4" value="c"><span>C. 认为八维度不重要，直接删掉</span></label>
+              <label><input type="radio" name="q4" value="d"><span>D. 以老师课件的原词为准，补齐后再背</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 D。未确认的课程内容不能自行编造，应以课件为准。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="b">
+            <legend><span>05</span>RAG 的正确流程是？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q5" value="a"><span>A. 直接训练一个全新模型</span></label>
+              <label><input type="radio" name="q5" value="b"><span>B. 整理资料 → 检索相关内容 → 结合上下文生成</span></label>
+              <label><input type="radio" name="q5" value="c"><span>C. 只给文件改名</span></label>
+              <label><input type="radio" name="q5" value="d"><span>D. 只上传网页，不进行检索</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 B。RAG 先从个人知识库检索，再把相关内容交给模型。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="c">
+            <legend><span>06</span>关于 RAG，哪句话正确？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q6" value="a"><span>A. 它会把资料永久写进模型参数</span></label>
+              <label><input type="radio" name="q6" value="b"><span>B. 只要放进知识库就一定回答正确</span></label>
+              <label><input type="radio" name="q6" value="c"><span>C. 资料质量、检索范围和来源标注都会影响回答</span></label>
+              <label><input type="radio" name="q6" value="d"><span>D. 它不需要任何资料</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 C。RAG 不是永久记住资料，回答质量受检索和资料质量影响。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="a">
+            <legend><span>07</span>Obsidian 在课程中的定位是？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q7" value="a"><span>A. 知识组织工具，不等于完整 RAG</span></label>
+              <label><input type="radio" name="q7" value="b"><span>B. 模型训练平台</span></label>
+              <label><input type="radio" name="q7" value="c"><span>C. 网页托管服务</span></label>
+              <label><input type="radio" name="q7" value="d"><span>D. API Key 管理工具</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 A。Obsidian 负责组织和关联资料；完整 RAG 还需要 AI 能力或检索工作流。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="d">
+            <legend><span>08</span>发现 API Key 泄露后应该怎么做？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q8" value="a"><span>A. 发到群里让大家帮忙保管</span></label>
+              <label><input type="radio" name="q8" value="b"><span>B. 写进源代码防止忘记</span></label>
+              <label><input type="radio" name="q8" value="c"><span>C. 截图保存到作业中</span></label>
+              <label><input type="radio" name="q8" value="d"><span>D. 立即撤销并重新创建</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 D。API Key 泄露后应立即撤销并重新创建。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="b">
+            <legend><span>09</span>关于仓库地址和网站地址，哪句话正确？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q9" value="a"><span>A. 两者完全相同</span></label>
+              <label><input type="radio" name="q9" value="b"><span>B. 仓库用于查看代码和版本，网站用于访问部署后的网页</span></label>
+              <label><input type="radio" name="q9" value="c"><span>C. 上传代码后网页一定会自动上线</span></label>
+              <label><input type="radio" name="q9" value="d"><span>D. 网站地址只能自己查看</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 B。上传代码不等于自动上线，还需要网页托管设置。</p>
+          </fieldset>
+
+          <fieldset class="quiz-question" data-answer="c">
+            <legend><span>10</span>网页发布前最重要的安全检查是？</legend>
+            <div class="quiz-options">
+              <label><input type="radio" name="q10" value="a"><span>A. 确认页面颜色足够多</span></label>
+              <label><input type="radio" name="q10" value="b"><span>B. 确认文件名足够长</span></label>
+              <label><input type="radio" name="q10" value="c"><span>C. 确认没有 API Key、密码、.env 和未经授权的个人资料</span></label>
+              <label><input type="radio" name="q10" value="d"><span>D. 确认所有截图都带有密钥</span></label>
+            </div>
+            <p class="quiz-explanation" hidden>正确答案 C。发布前必须排除密钥、密码、.env 文件和未经授权的个人资料。</p>
+          </fieldset>
+
+          <div class="quiz-actions">
+            <button class="button button-primary" type="submit">提交并查看得分</button>
+            <button class="button button-quiet" type="reset">重新作答</button>
+          </div>
+          <p class="quiz-result" id="quiz-result" aria-live="polite">尚未提交。建议先完成全部 10 题。</p>
+        </form>
+
+        <aside class="quiz-side">
+          <p class="card-kicker">SCORING</p>
+          <h3>得分标准</h3>
+          <div class="score-scale">
+            <div><strong>9—10</strong><span>掌握扎实，回看错题即可</span></div>
+            <div><strong>7—8</strong><span>基础过关，重点补易混点</span></div>
+            <div><strong>0—6</strong><span>回到课程地图重新梳理</span></div>
+          </div>
+          <div class="quiz-tip">
+            <span>复习提醒</span>
+            <p>答错不是结束。回到对应知识卡，用自己的话重新解释一遍，再回来作答。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section shell review-section" id="review-checklist">
+      <header class="section-heading">
+        <p class="section-index">07 / FINAL CHECK</p>
+        <div>
+          <h2>考前清单：确认这些都已经会</h2>
+          <p>勾选后会自动保存进度。全部完成后，再做一轮自测和作业复述。</p>
+        </div>
+      </header>
+
+      <div class="final-check-layout">
+        <article class="final-check-card">
+          <div class="final-check-head">
+            <div><p class="card-kicker">READY CHECK</p><h3>复习完成度</h3></div>
+            <strong id="review-task-count">0 / 7</strong>
+          </div>
+          <div class="task-progress" role="progressbar" aria-label="期末复习完成进度" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0">
+            <span id="review-task-progress-bar"></span>
+          </div>
+          <div class="review-check-list">
+            <label><input type="checkbox" data-review-task="map"><span>能说出六个课程模块和完整课程链路</span></label>
+            <label><input type="checkbox" data-review-task="prompt"><span>能写出 Prompt 公式，并从课件补齐八维度名称</span></label>
+            <label><input type="checkbox" data-review-task="rag"><span>能说清 RAG 三步流程，并解释它不是永久记忆</span></label>
+            <label><input type="checkbox" data-review-task="obsidian"><span>能解释 Obsidian 与完整 RAG 的区别</span></label>
+            <label><input type="checkbox" data-review-task="security"><span>能说出 API Key 的保密要求和泄露处置</span></label>
+            <label><input type="checkbox" data-review-task="publish"><span>能区分仓库和网站，并说出发布前安全检查</span></label>
+            <label><input type="checkbox" data-review-task="cases"><span>能用“问题—方法—结论—局限”复述两份作业</span></label>
+          </div>
+          <p class="review-ready-message" id="review-ready-message" aria-live="polite">继续完成上面的检查项。</p>
+        </article>
+
+        <aside class="last-minute-card">
+          <p class="card-kicker">LAST 5 MINUTES</p>
+          <h3>进考场前再看一遍</h3>
+          <ul>
+            <li><strong>主线：</strong>调研 → 知识库 → 环境 → 实践 → 发布</li>
+            <li><strong>Prompt：</strong>我是谁 + 交付物 + 八维度</li>
+            <li><strong>RAG：</strong>资料 → 检索 → 结合上下文生成</li>
+            <li><strong>RAG 边界：</strong>不是永久记忆，检索质量决定回答</li>
+            <li><strong>API Key：</strong>保密；泄露后撤销并重建</li>
+            <li><strong>发布：</strong>仓库 ≠ 网站；上传不等于自动上线</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section shell review-closing" id="summary">
+      <p class="section-index">FINAL MESSAGE</p>
+      <h2>复习的目标不是背更多，<br>而是把学过的内容讲清楚。</h2>
+      <p>本页只覆盖原笔记和两份作业中已有的内容。八维度准确名称、关键动作和评分规则仍需以老师课件或课堂说明为准。</p>
+      <div class="review-closing-actions">
+        <a class="button button-primary" href="index.html">返回完整课程笔记</a>
+        <a class="button button-quiet" href="#top">回到顶部 ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <p><span class="brand-mark small">AI</span> 人工智能应用课程笔记 · 原笔记复习版</p>
+    <p>整理日期 2026-12-08 · <a href="index.html#top">课程主页 ↑</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="review.js"></script>
+</body>
+</html>

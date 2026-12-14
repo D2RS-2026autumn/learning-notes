@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>AI 实操手册 · 人工智能应用</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1060px;padding:0 5% 80px;background:#f7f6ef;color:#143d35;font:16px/1.8 system-ui,sans-serif}nav,header{display:flex;align-items:center;justify-content:space-between;gap:12px}nav{padding:22px 0;border-bottom:1px solid #bbc9bb}a{color:#176b58}small,b{letter-spacing:1px}h1{font-size:clamp(34px,5vw,62px);line-height:1.18;letter-spacing:-2px;margin:14px 0}header{padding:40px 0}section{background:#113f37;color:white;padding:clamp(18px,4vw,40px);border-radius:24px}h2{line-height:1.45}button{font:inherit;color:inherit;cursor:pointer;border:1px solid #72958b;border-radius:12px;background:transparent;padding:12px 18px;margin:4px}button:hover:enabled,button.good{background:#dafa88;color:#163c31}button.bad{background:#ffc19d;color:#44251a}#answers{display:flex;flex-wrap:wrap}#answers button{flex:1;min-width:150px}#status{color:#dafa88}details{border-bottom:1px solid #c6d0c6;padding:16px 0}summary{font-weight:650;cursor:pointer}article{margin-top:44px}p{margin:10px 0}svg{width:38%;flex-shrink:0}@media(max-width:650px){header{display:block;padding:24px 0}svg{width:100%;height:165px}nav{font-size:14px}}
+</style>
+<nav><b>◉ 人工智能应用</b><a href="#quiz">实操挑战 ↓</a><a href="#notes">热岛案例</a></nav>
+<style>header{background:linear-gradient(110deg,#153f36,#236e5a);color:white;border-radius:24px;margin:24px 0;padding:5%}header small{color:#dcfa8d}header a{display:inline-block;background:#dcfa8d;padding:8px 18px;border-radius:30px;text-decoration:none;margin-top:14px}summary{font-size:19px}details[open] summary{color:#187961}li{margin:10px 0}code,pre{background:#e6eee3;padding:3px 6px;overflow-wrap:anywhere}pre{white-space:pre-wrap;padding:16px;border-radius:12px}section{margin-top:32px}#notes summary{font-size:16px}nav{flex-wrap:wrap}svg{display:block;margin:auto;width:min(300px,100%)}</style>
+<header><div><small>AI LAB　 /　 期末复习手册</small><h1>接入 DeepSeek<br>用 GitHub 发布网站</h1><p>先练三个配置框，再复习建仓、上传和发布。</p><a href="#learn">开始复习 ↓</a></div></header>
+<main id="learn"><h2>期末复习 · 三项课堂操作</h2>
+<details open><summary>01　把 DeepSeek 接入 GPT 客户端</summary>
+<p>先记住三个框。Base URL 是请求发往的地址，API Key 是调用凭证，Model 决定使用哪个模型。客户端负责显示对话，实际回答可以来自 DeepSeek。</p>
+<ol><li>登录 <a href="https://platform.deepseek.com/api_keys">DeepSeek 开放平台</a>，进入 API Keys，创建新密钥，命名后复制并妥善保管。</li>
+<li>打开支持自定义接口的 GPT 客户端，进入设置里的模型服务，添加服务商，选择 OpenAI 兼容接口。不同客户端的菜单名称可能略有差异。</li>
+<li>按下面三行填写。只在可信客户端的密钥栏粘贴真实密钥。</li></ol>
+<pre>Base URL　https://api.deepseek.com
+API Key　 刚复制的 DeepSeek 密钥
+Model　　 从模型列表选课堂使用的 DeepSeek 模型</pre>
+<p>保存并启用服务 → 新建对话 → 切换到刚配置的模型 → 发送“用一句话解释 GitHub” → 到开放平台核对调用记录。若需要手填模型名，按<a href="https://api-docs.deepseek.com/zh-cn/">官方示例</a>核对拼写。</p>
+<p><b>易错点</b>　认证失败先检查密钥，找不到模型先检查模型名和接口地址。密钥不能写进公开网页、仓库或截图。本站仅供复习，无需输入密钥。</p></details>
+<details><summary>02　认识 GitHub · 网页、客户端和仓库</summary>
+<p>GitHub 是存放和协作修改项目的平台。网页版可直接创建仓库、上传文件、设置网站。GitHub Desktop 是装在电脑上的客户端，方便同步本地文件。用网页建站可以不装客户端。</p>
+<p><b>Repository（仓库）</b>　存放项目文件和修改记录。本站仓库叫 <a href="https://github.com/Molly-C26/ai-course-notes">ai-course-notes</a>。</p>
+<p><b>Commit（提交）</b>　保存一次修改记录。main 是本站使用的主分支。index.html 是浏览器打开网站时显示的首页。</p>
+<p><b>GitHub Pages</b>　把仓库里的网页发布成可以访问的网站。看代码发仓库链接，给同学游玩发<a href="https://molly-c26.github.io/ai-course-notes/">网站链接</a>。</p></details>
+<details><summary>03　创建仓库 → 发布网站 → 更新网页</summary>
+<ol><li><b>建仓库</b>　登录 GitHub → 右上角 ＋ → New repository → 填写 Repository name → 选择 Public（公开）→ Create repository。</li>
+<li><b>传首页</b>　空仓库点 uploading an existing file，已有文件时点 Add file → Upload files。选择 index.html，放在仓库最外层，点 Commit changes。</li>
+<li><b>开网站</b>　进入该仓库的 Settings → Pages → Build and deployment → Source 选 Deploy from a branch → 分支选 main，目录选 / (root) → Save。</li>
+<li><b>检查</b>　等发布完成，点 Visit site。项目网址通常是 https://用户名.github.io/仓库名/ 。若打不开，先核对文件名、分支和目录。</li>
+<li><b>更新</b>　把新版 index.html 上传到原仓库同一位置，提交修改。等 Pages 重新发布，再刷新原网址，不用再建仓库。</li></ol></details></main><section id="quiz"><b id="status"></b><h2 id="question"></h2><div id="answers"></div><p aria-live="polite" id="feedback"></p><button id="next" hidden></button></section>
+<article id="notes"><small>WEEK 01　/　上次作业回顾 · 选读</small><h2>卫星图上最热的地方，走过去也最热吗？</h2><svg viewBox="0 0 320 208" role="img" aria-label="模拟校园热图，树林33度，操场42度"><defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0V16" fill="none" stroke="white" opacity=".35"/></pattern></defs><rect width="320" height="208" rx="22" fill="#e6d67c"/><path d="M0 22Q0 0 22 0H163L104 208H22Q0 208 0 186Z" fill="#69b493"/><path d="M170 0L109 208M0 124L320 154" stroke="#fff6d8" stroke-width="12"/><g fill="#27816c"><circle cx="57" cy="56" r="38"/><circle cx="101" cy="42" r="29"/><circle cx="45" cy="91" r="29"/></g><rect x="174" y="13" width="128" height="182" rx="64" fill="#ee754b"/><rect x="186" y="25" width="104" height="158" rx="52" fill="none" stroke="white" stroke-width="2"/><rect width="320" height="208" fill="url(#grid)"/><g fill="#113f37"><rect x="14" y="54" width="110" height="35" rx="17"/><rect x="183" y="86" width="110" height="35" rx="17"/></g><g fill="white" font-size="16" text-anchor="middle"><text x="69" y="77">树林 33℃</text><text x="238" y="109">操场 42℃</text></g><text x="14" y="187" fill="#113f37">模拟地表温度</text></svg><details><summary>研究问题</summary><p></p><p>同一次卫星过境时，按地表温度从高到低排列的校园步道，在行人高度测得的气温排序是否一致？如果两种排序不同，遮阴和地表覆盖能否帮助解释差异？</p><p></p><p>一张校园热图把操场涂成红色、林荫道涂成蓝色。它能帮助我们决定去哪里测温，却不能单凭颜色回答“午后走哪条路更凉快”。原因藏在温度的测量对象、观测时间和比较基准里。</p></details>
+<details><summary>一、概念：卫星看见哪一种热岛？</summary><p></p><p>地表热岛描述路面、屋顶和植被冠层等表面的温度差。大气热岛关注空气温度差。前者可以从卫星俯视观测，后者需要对应高度的空气观测。校园内操场与树林的差值属于校内地表温差；要讨论城市相对郊区的热岛强度，还需要定义郊区参照范围。 <a href="https://www.epa.gov/heatislands/what-are-heat-islands">美国环保署对两类热岛的定义 ↗</a></p></details>
+<details><summary>二、形成机制：阳光照在树冠和操场上有什么不同？</summary><p></p><p>阳光下，裸露铺装吸收太阳能并升温。树木遮挡部分阳光，植被还通过蒸散消耗能量。卫星在林荫道上空主要看见冠层，行人则站在冠层下。即使两者在地图上坐标相同，接受的辐射也不同。风还会搬运热量，因此地表温差不能按固定比例换算为行人高度的气温差。 <a href="https://www.epa.gov/heatislands/what-are-heat-islands">美国环保署热岛成因与特征 ↗</a></p></details>
+<details><summary>三、数据与参与机构：谁把辐射信号变成温度？</summary><p></p><p>美国地质调查局（USGS）发布 Landsat Collection 2 二级地表温度产品。传感器记录到达卫星的辐射，处理系统结合大气资料和地表发射率估算温度。发射率描述同温度下材料发射热辐射的能力。由此可见，同一套温度产品同时依赖当次观测和其他时期建立的辅助资料。 <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS 产品说明 ↗</a></p></details>
+<details><summary>四、分析方法：怎样让一幅温度图可以复算？</summary><p></p><p>选取同时覆盖校园及参照区的一景影像，记录产品编号、日期和过境时间。先按质量标记排除云、云影和填充值，再换算有效像元。该产品的摄氏温度等于数字值 × 0.00341802 + 149 − 273.15。例如假设数字值为 45000，结果约为 29.66 ℃。分区汇总时同时报告中位数、四分位距和有效像元比例，避免少数异常高值决定结论。 <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS 换算公式 ↗</a></p></details>
+<details><summary>五、上次作业回顾 · 选读：如何选择校园实测点？</summary><p></p><p>一个可执行的设计是同时选取开阔操场、成片树林和硬化广场，各选多个点。用卫星图筛出反复出现的热点，再在过境时段同步记录表面温度、遮阳通风条件下的空气温度和现场遮阴情况。假设操场与树林地表中位数分别为 42 ℃ 和 33 ℃，可以报告该时段两区地表相差 9 ℃。要回答步行问题，还要比较路线上的空气、风和辐射暴露。这些数值仅用于演示，没有采集校园实测数据。</p></details>
+<details><summary>六、误差与验证：换一张晴天影像能补齐空白吗？</summary><p></p><p>未必。USGS 展示了 2021 年 8 月 26 日 Landsat 8 影像中的缺口。部分位置缺少有效的 ASTER 地表发射率输入，即便当次有热红外观测，最终温度图仍会留白。这类缺口可以跨日期持续出现。合理的验证步骤是先检查质量标记，再对照发射率覆盖情况，最后报告遗漏了哪些地类。把空白填成零会拉低区域均值。 <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature-data-gaps-due-missing-aster-ged">USGS 缺测原因及配图 ↗</a></p></details>
+<details><summary>七、实际决策：学校该优先在哪里增加遮阴？</summary><p></p><p>若目标是改善步行体验，屋顶即使是全图最热的像元，也可能与行人路线无关。可以将反复出现的地表热点与上课时段的人流、连续无遮阴路段叠加，再实测核对。若两条路面的温度相似，但只有一条在午后有树荫，则应分别记录人在两条路线上受到的日晒。这样才有依据说明有限的遮阴设施优先服务哪段路。</p></details>
+<details><summary>八、后续研究：怎样检验一次改造是否有效？</summary><p></p><p>选一段准备增加遮阴的步道，并选朝向、路面和人流相近的未改造步道作对照。在改造前后多个相似天气日、相同时段同步测量。分别计算两条路线的温度变化，再比较变化量。如果两路都因天气转凉而降温，直接把改造路段的全部降温归功于遮阴就会高估效果。卫星可追踪较大区域的背景变化，狭窄步道的验证应以现场测量为主。</p></details>
+<details><summary>调研提示词（可用于课程指定的 Deep Research 模式）</summary><p>我是修读《人工智能应用》的学生，初次学习热红外遥感。请用中文写一篇可以收入 Obsidian 的调研报告，回答“卫星图上最热的地方，走过去也最热吗？”从概念、机制、数据与机构、分析方法、校园案例、误差与验证、决策应用、后续研究八个维度展开。给出一个可复算的数字例子，说明哪些是资料结论、哪些是研究设计；优先引用产品发布机构和原始研究。保留可打开的来源，统计类型，最后抽查至少两条会改变判断的引用。</p></details>
+<details><summary>检索与核验</summary><p></p><p>本次使用 Codex 联网检索。先以 EPA、surface 和 atmospheric heat islands 查找测量定义，再以 USGS、Landsat、scale factor、ASTER emissivity 和 missing pixels 核对换算与误差。按独立网页去重，正文采用 3 项来源，来自 2 家机构：1 项环境科学解释材料、1 项产品技术说明、1 项配有影像实例的技术说明。两份 USGS 文档来自同一产品发布方，不能算作两项独立实地验证。</p><p></p><p> 抽查的判断  ·  原文定位与结果  ·  可信度及适用范围 </p><p></p><p> 地表和空气热岛需要分别测量  ·  EPA 页面 Characteristics of Heat Islands 分别定义两类热岛，支持第一节的区分  ·  适用于概念判断，无法据此估算某校园气温 </p><p> 45000 对应约 29.66 ℃  ·  USGS 产品页 Scaling Factor 给出的结果以 K 计；代入得到 302.8109 K，再减 273.15 得 29.6609 ℃  ·  产品发布方给出规格，仅用于相应版本的有效地表温度像元 </p><p> 晴天影像也可能存在持续缺测  ·  USGS 缺测说明在实例配图前解释了静态发射率输入如何导致同位置长期缺测  ·  支持这一缺测机制；具体像元仍须检查质量信息 </p></details>
+<details><summary>关键发现与课题启示</summary><p></p><p>卫星记录的热点与人走过的热点可能错位。一条林荫道上，卫星看到的是树冠，行人处在树下。即使准确换算了像元温度，也还缺少树下空气温度和行人受到的辐射这两项信息。因此，现有资料支持用卫星图筛选测点；校园里两种温度的排序有多一致，仍是待测的问题。</p><p></p><p>可以把课题缩小到“同样是硬化步道，有树荫的一段和无遮阴的一段如何升温”。选取铺装、宽度相近的成对路段，在多个晴天的卫星过境时段同步记录路面温度、同一高度的气温、遮阴和风况，再逐日比较每对路段的温差。对照影像时标出被树冠覆盖或缺测的位置。这样既能检验地表热点能否指示行人高度的高气温，也能分辨哪些路段需要依靠现场观测来决定是否增设遮阴。</p></details>
+</article><script>
+const data=[
+['哪个框填写接口地址？','API Key','Base URL','Model',1,'地址填 Base URL，密钥填 API Key，模型名填 Model。'],
+['为本地客户端配置 DeepSeek，密钥放在哪里？','客户端的安全密钥栏','公开网页的脚本','作业截图',0,'网页源码对访客可见。密钥泄露后要撤销并换新。'],
+['连接时显示身份验证失败，先检查什么？','网页配色','提示词长短','密钥是否有效、复制是否完整',2,'先核对提供商和密钥，排错时也不要公开密钥。'],
+['新建公开仓库应选择哪项？','Private','Public','Pages',1,'Public 表示公开，上传前检查文件中有没有密钥。'],
+['网站首页应该叫什么？','index.html','notes.txt','home.docx',0,'把 index.html 放在所选发布目录的最外层。'],
+['本站 Pages 发布时选哪个分支和目录？','main 和 docs','任意分支','main 和 / (root)',2,'首页在 main 分支的根目录，所以选择 / (root)。'],
+['同学想直接游玩，发哪个链接？','Pages 公开网址','本地磁盘路径','仓库设置页',0,'Pages 托管网页，分享前先打开网址检查交互。']]
+const el=id=>document.getElementById(id),next=el('next')
+let i=0,score=0
+function show(){
+next.hidden=true
+el('answers').replaceChildren()
+el('feedback').textContent=''
+el('status').textContent='实操挑战　'+Math.min(i+1,7)+' / 7　·　答对 '+score+' 题'
+if(i===7){el('question').textContent='挑战完成！你答对了 '+score+' / 7 题';el('feedback').textContent='回看课堂操作笔记，或展开下方热岛案例，检查 AI 给出的证据。';next.hidden=false;next.textContent='再挑战一次';return}
+const q=data[i]
+el('question').textContent=q[0]
+q.slice(1,4).forEach((v,j)=>{
+let btn=document.createElement('button');btn.textContent=v;el('answers').append(btn)
+btn.onclick=()=>{
+const ok=j===q[4];if(ok)score++
+Array.from(el('answers').children).forEach((b,k)=>{b.disabled=true;b.className=k===q[4]?'good':k===j?'bad':''})
+el('feedback').textContent=(ok?'答对了！':'正确答案是“'+q[q[4]+1]+'”。')+q[5]
+el('status').textContent='实操挑战　'+(i+1)+' / 7　·　答对 '+score+' 题'
+next.hidden=false;next.textContent=i===6?'查看成绩':'下一题 →'
+}})
+}
+next.onclick=()=>{if(++i>7)i=score=0;show()};show()
+</script></html>
+
+
