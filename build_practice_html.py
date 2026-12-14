@@ -833,7 +833,22 @@ startExam();
 html = HTML_TEMPLATE.replace("__CHAPTERS_JSON__", json.dumps(CHAPTERS, ensure_ascii=False))
 html = html.replace("__QUESTIONS_JSON__", json.dumps(QUESTIONS, ensure_ascii=False))
 
-with open("practice.html", "w", encoding="utf-8") as f:
+with open("index.html", "w", encoding="utf-8") as f:
     f.write(html)
 
-print(f"Generated practice.html ({len(html)} bytes, {len(QUESTIONS)} questions)")
+redirect_html = """<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="refresh" content="0; url=./" />
+<title>跳转中…</title>
+</head>
+<body>
+<p>正在跳转到学习笔记与在线练习平台：<a href="./">点击进入</a></p>
+</body>
+</html>
+"""
+with open("practice.html", "w", encoding="utf-8") as f:
+    f.write(redirect_html)
+
+print(f"Generated index.html ({len(html)} bytes, {len(QUESTIONS)} questions) and practice.html redirect")
